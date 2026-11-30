@@ -46,3 +46,16 @@ Clasificación: O = original del curso · D = derivado · I = ilustrativo/concep
 ## Contacto
 
 `01_Identidad_DG/recursos_extraidos/LEEME.txt` incluye un correo y un LinkedIn. El plan solo admite contacto si Dylan confirma un canal público. **Decide Dylan.**
+
+## Decisiones de Dylan (30/11/2026, en el hilo del proyecto)
+
+| Tema | Respuesta | Efecto |
+|---|---|---|
+| Foto personal | Sí publicar | `dylan_foto_personal.png` pasa a Publicable (perfil) |
+| Pausa Café: crédito de equipo, parte de Dylan, procedencia del clip de café, derechos de la foto del cartel | **Sin respuesta** | Cartel y clip siguen como «Publicable con condición» / «Decide Dylan». Usar el logo; el cartel solo con crédito genérico «trabajo en equipo» y sin afirmar su procedencia. El clip de café queda fuera |
+| Bolígrafos | En el vídeo solo aparece Dylan | MP4 Publicable (comprimir) |
+| Masterclass | Hay consentimiento de los compañeros. Rol de Dylan: explicar el uso correcto de la IA | Vídeo grupal Publicable (comprimir mucho, 97 MB); describir solo ese rol |
+| Error 404 | Ilustraciones generadas con Gemini | Crédito «ilustraciones generadas con IA (Gemini)» en la ficha |
+| Calculated Motion | Dylan comprobó que los términos de Gemini permiten publicar | MP3 Publicable |
+| Videocurrículum | Pregunta pendiente de aclarar (ver abajo) | MP4 sigue bloqueado |
+| Contacto | Correo y LinkedIn: contacdylang@gmail.com · https://www.linkedin.com/in/dylan-gil-157029340 | Mostrar en el cierre/perfil |
