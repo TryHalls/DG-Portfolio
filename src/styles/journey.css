@@ -112,7 +112,9 @@
 .film-notes span:nth-child(2) {top:63%;right:auto;left:4%;transform:translateY(calc((1 - var(--show,0)) * 22px)) rotate(-4deg);}
 .film-notes span:nth-child(3) {top:44%;}
 .journey-ready .story-note p {position:absolute;top:100%;z-index:5;box-shadow:0 8px 20px #0004;}
-.journey-ready .method-title {position:absolute;top:43%;left:0;width:100%;transform:translateY(calc(-1 * var(--dock) * 33svh)) scale(calc(1 - var(--dock) * .54));transform-origin:top center;}
+.journey-ready .method-title {--shrink:calc(1 - var(--dock) * .54);position:absolute;top:43%;left:0;width:100%;transform:translateY(calc(-1 * var(--dock) * 33svh)) scale(var(--shrink));transform-origin:top center;}
+/* The docked title shrinks as a block; the kicker is counter-scaled so it keeps its 12 px reading size. */
+.journey-ready .method-title .eyebrow {transform:scale(calc(1 / var(--shrink)));transform-origin:bottom center;}
 .journey-ready .brief {position:absolute;left:50%;bottom:5%;height:72%;width:min(73%,62rem);transform:translate(-50%,calc((1 - var(--dock)) * 100svh));}
 .journey-ready .brief-prompt {opacity:var(--brief);transform:translateY(calc((1 - var(--sent)) * 4svh));}
 .journey-ready .brief-wait {display:flex;position:absolute;top:44%;gap:.35rem;opacity:var(--wait,0);}
@@ -148,7 +150,7 @@
   .journey-ready .film-board {width:min(57vw,29svh);}
   .story-note {margin:auto;}
   .journey-ready .brief {width:calc(100% - 2rem);height:73%;}
-  .journey-ready .method-title {padding-inline:1rem;top:44%;transform:translateY(calc(-1 * var(--dock) * 32svh)) scale(calc(1 - var(--dock) * .32));}
+  .journey-ready .method-title {--shrink:calc(1 - var(--dock) * .32);padding-inline:1rem;top:44%;transform:translateY(calc(-1 * var(--dock) * 32svh)) scale(var(--shrink));}
   .method-title h2 {font-size:clamp(2.75rem,9vw,5rem);}
   .journey-ready .archive-detail {left:5%;bottom:4%;top:auto;width:90%;max-width:none;text-align:center;}
   .journey-ready .archive-detail h3 {font-size:1.55rem;}

@@ -52,10 +52,10 @@ Entorno: Debian 13, Node 24.22.3, Chromium headless shell 156.0.8078.4. `npm ci`
 
 | ID | Defecto | Reproducción | Causa | Estado |
 |---|---|---|---|---|
-| D1 | Recargar vuelve al inicio de la portada | `#metodo` a 0,61 (1440: y=13492; 390: y=12562) y recargar: y=0. 10/10 | VERIFICADO: `history.replaceState` en `pagehide` (`journey.ts:112`) no persiste tras recarga en este Chromium; ocurre también en una página mínima. Atrás sí restaura. Navegador real: DESCONOCIDO | Sin corregir |
-| D2 | Cambiar el ancho en emulación móvil pierde la posición | 390×844 → 768×748: 0,61 → 0,9998. → 844×390: acaba en -4,13. 3/3. Puntero fino 390→768 correcto | VERIFICADO: el navegador mueve `scrollY` antes de que el controlador restaure; `layout()` (`journey.ts:74`) lo toma como scroll del usuario y `configure()` calcula la posición con medidas antiguas. No es scroll anchoring (`overflow-anchor:none` no cambia). Dispositivo físico: DESCONOCIDO | Sin corregir |
+| D1 | Recargar vuelve al inicio de la portada | `#metodo` a 0,61 (1440: y=13492; 390: y=12562) y recargar: y=0. 10/10 | VERIFICADO: `history.replaceState` en `pagehide` (`journey.ts:112`) no persiste tras recarga en este Chromium; ocurre también en una página mínima. Atrás sí restaura. Navegador real: DESCONOCIDO | Sin corregir; **Corregido 30/11 15:45 UTC**: la posición se guarda además en `sessionStorage` (debounce 200 ms y `pagehide`) y se lee en recargas. Comprobado: 0,610 → 0,610 en 1440 y 390 |
+| D2 | Cambiar el ancho en emulación móvil pierde la posición | 390×844 → 768×748: 0,61 → 0,9998. → 844×390: acaba en -4,13. 3/3. Puntero fino 390→768 correcto | VERIFICADO: el navegador mueve `scrollY` antes de que el controlador restaure; `layout()` (`journey.ts:74`) lo toma como scroll del usuario y `configure()` calcula la posición con medidas antiguas. No es scroll anchoring (`overflow-anchor:none` no cambia). Dispositivo físico: DESCONOCIDO | Sin corregir; **Corregido**: `configure()` ancla en la última posición pintada, y `layout()` restaura salvo que hubiera entrada del usuario (rueda, tacto, teclado, puntero) tras el cambio. Comprobado en emulación táctil con 768×748, 844×390, 390×844 y 1024×768: la fracción se mantiene (0,61; 0,59 tras pasar por el modo apaisado, donde el movimiento se desactiva por `min-height:540px`) |
 | D3 | `journey-ready` seguía activo 250 ms tras activar movimiento reducido | 1 fallo en la secuencia completa a 1440; no reproducido en ejecuciones posteriores | DESCONOCIDO | Intermitente |
-| V1 | Antetítulo de Método ilegible | y=13076 (1440): 12 px × 0,46 ≈ 5,5 px. 390: ≈ 8 px | VERIFICADO: `.method-title` escala todo el bloque (`journey.css:115`, `:151`) | Decide Dylan |
+| V1 | Antetítulo de Método ilegible | y=13076 (1440): 12 px × 0,46 ≈ 5,5 px. 390: ≈ 8 px | VERIFICADO: `.method-title` escala todo el bloque (`journey.css:115`, `:151`) | Decide Dylan; **Corregido**: el antetítulo se contra-escala (`journey.css`), tamaño efectivo 12,1 px en 1440 y 390 en todos los estados |
 | V2 | Dos textos superpuestos si el scroll se detiene en un cambio | Hero 0,65–0,68 (1440 y=1544); Pausa Café (y=5357) y Error 404: franjas de unos 70–90 px | VERIFICADO: fundido cruzado ligado al scroll. Si es intencionado, DESCONOCIDO | Decide Dylan |
 | V3 | El disco tapa «Calculated Motion» en la carátula | Archivo a 0,50 (1440 y=17576; 390 y=16393) | VERIFICADO en captura; composición de maqueta | Decide Dylan |
 
@@ -63,3 +63,13 @@ Resto de comprobaciones: con una copia temporal del script que guarda la posici�
 
 Capturas y scripts de reproducción: `evidence/phase-03-aprobacion/`.
 
+
+
+## Revisión tras correcciones (30/11/2026 15:50 UTC)
+
+- Cambios solo en `src/scripts/journey.ts` y `src/styles/journey.css`.
+- `npm run check`: 0 errores. `npm run build`: 8 páginas.
+- `scripts/verify-phase-03.mjs` sin modificar, Chromium (`/opt/pw-browsers/chromium`, Node 22): 6 tamaños OK, incluida la recarga.
+- Capturas nuevas en `verification/evidence/phase-03-correccion/` (45 por tamaño). Las de `phase-03` y `phase-03-aprobacion` no se han tocado. Sin la hoja de comparación con Symmetry: faltaba `research/evidence` en el entorno de prueba.
+- **No verificado:** WebKit (no se pudo descargar en el entorno remoto; falta ejecutarlo en tu equipo), D3 (intermitente, no reproducido), navegador y móvil reales.
+- V2 y V3 siguen abiertos por decisión de Dylan.

@@ -16,6 +16,11 @@ export function startJourney() {
   let dirty = false;
   let active = false;
   let lastY = window.scrollY;
+  // Time of the last user scroll input. Scroll offsets the browser applies while relayouting
+  // (resize, rotation, toolbar) are not user intent and must not replace the saved anchor.
+  let lastInput = 0;
+  let dirtyAt = 0;
+  const SAVE_KEY = 'dg:position:' + location.pathname;
 
   function measure() {
     return panels.map(el => {
@@ -71,16 +76,18 @@ export function startJourney() {
         hero.measure();
         lenis?.resize();
         // A scroll that arrived after the resize takes precedence over the old anchor.
-        if (active && Math.abs(scrollY - lastY) < 2 && (old.start !== now.start || old.distance !== now.distance)) restore(pos);
+        const userScrolled = lastInput > dirtyAt;
+        if (active && !userScrolled && (Math.abs(scrollY - lastY) >= 2 || old.start !== now.start || old.distance !== now.distance)) restore(pos);
         dirty = false;
         painted.length = 0;
       }
       paint();
     });
   }
-  function layout() { dirty = true; schedule(); }
+  function layout() { if (!dirty) dirtyAt = performance.now(); dirty = true; schedule(); }
   function configure(first = false) {
-    const pos = position(scrollY);
+    // lastY is the last position painted with the current boxes; scrollY may already be shifted by the browser.
+    const pos = position(first ? scrollY : lastY);
     const old = active;
     active = motion.matches;
     hero.enable(active);
@@ -104,19 +111,32 @@ export function startJourney() {
   history.scrollRestoration = 'manual';
   configure(true);
   const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
-  const saved = history.state?.dgPosition;
+  let saved = history.state?.dgPosition;
+  if (!saved && navigation?.type === 'reload') {
+    try { saved = JSON.parse(sessionStorage.getItem(SAVE_KEY) || 'null'); } catch { saved = null; }
+  }
   if (saved && (navigation?.type === 'back_forward' || navigation?.type === 'reload')) restore(saved);
   else alignFragment();
   window.addEventListener('hashchange', alignFragment);
   paint();
-  window.addEventListener('pagehide', () => {
-    history.replaceState({ ...history.state, dgPosition: position(scrollY) }, '');
-  });
-  window.addEventListener('scroll', schedule, { passive: true });
+  let saveTimer = 0;
+  function save() {
+    const pos = position(scrollY);
+    history.replaceState({ ...history.state, dgPosition: pos }, '');
+    try { sessionStorage.setItem(SAVE_KEY, JSON.stringify(pos)); } catch { /* storage may be unavailable */ }
+  }
+  window.addEventListener('pagehide', save);
+  window.addEventListener('scroll', () => {
+    schedule();
+    clearTimeout(saveTimer);
+    saveTimer = window.setTimeout(save, 200);
+  }, { passive: true });
+  const markInput = () => { lastInput = performance.now(); };
+  for (const type of ['wheel', 'touchmove', 'keydown', 'pointerdown'] as const) window.addEventListener(type, markInput, { passive: true, capture: true });
   window.addEventListener('resize', layout);
   window.addEventListener('pageshow', event => {
-    if ((event.persisted || navigation?.type === 'back_forward' || navigation?.type === 'reload') && history.state?.dgPosition) {
-      restore(history.state.dgPosition);
+    if ((event.persisted || navigation?.type === 'back_forward' || navigation?.type === 'reload') && saved) {
+      restore(event.persisted && history.state?.dgPosition ? history.state.dgPosition : saved);
       paint();
     }
     layout();
