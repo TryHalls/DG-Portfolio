@@ -1,0 +1,13 @@
+# Secuencia ejecutable para fase 02
+
+| Paso | Trabajo y dependencia | Criterio de salida |
+|---|---|---|
+| 1 · Selección | Fijar identidad DG, campaña Pausa Café y narrativa Error 404. Extraer el monograma ya identificado; seleccionar dos piezas de campaña y dos planos vinculados al guion. Completar ficha de origen, autor, contribución y permiso. | Lista privada de aprobados y pendientes. Recursos dudosos permanecen fuera de la salida. El trabajo estructural puede comenzar con geometría reservada. |
+| 2 · Base estática | Crear el proyecto Astro en esta raíz, adaptar la configuración para publicar solo dist, establecer tokens, fuentes con licencia y colecciones. Construir portada semántica y una ficha real. | Build local reproducible; navegación profunda y vuelta funcionan sin JS. Ninguna evidencia ni ruta de Drive en dist. |
+| 3 · Corte vertical | Header + training DG desde 0 a 1, en ambos tamaños. Hacer scroll para fusionar láminas y cambiar texto. Incorporar reduce desde la primera versión. | Comparativa de 3 posiciones por tamaño, rueda y tacto, más teclado y lectura en flujo. Corregir antes de duplicar el patrón. |
+| 4 · Portada editorial | Implementar campaña, narrativa y pausa de tarjetas. Después, panel de método, mosaico, índice y cierre. Usar los mismos slugs en portada y fichas. | Los seis capítulos alcanzan sus estados al avanzar, retroceder, cruzar un capítulo de golpe o redimensionar. Las dos pausas conservan lectura natural. |
+| 5 · Medios | Panel de trabajo grupal con crédito revisado. Audio bajo demanda, MP4 con póster, subtítulos y transcripción, imágenes adaptativas y tamaños explícitos. | Reproducción controlable, ficha accesible sin autoplay, textos fieles a las fuentes; ningún contador comercial ni testimonio inventado. |
+| 6 · Comparación | Ejecutar Playwright sobre DG con los puntos de control de RECONSTRUCTION. Comparar vídeos y geometría por escena contra la evidencia fechada. Medir tres cargas por tamaño en el mismo host. | Informe de diferencias justificadas, verificación a 320, 390, 768, 1280, 1440 y 1920 px, prueba en dispositivo real y revisión de foco y contraste. |
+| 7 · Entrega de implementación | Revisar índice de salida, enlaces, permisos y contenido. Comprobar despliegue sirviendo dist localmente y abriendo rutas directas. | Paquete estático publicable con selección aprobada. La publicación externa se decide en su fase. |
+
+El primer entregable implementable es el corte vertical del paso 3. Para juzgarlo usar el hero asentado, training-0.5, training-1 y el vídeo a cada tamaño. Las tareas pendientes de archivos complementarios no condicionan ese inicio. [Contrato de comparación](RECONSTRUCTION.md)

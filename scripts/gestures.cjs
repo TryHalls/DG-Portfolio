@@ -1,0 +1,20 @@
+const path=require('node:path');
+const {chromium,out,save}=require('./browser.cjs');
+(async()=>{const b=await chromium.launch();try{
+ const ctx=await b.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true,locale:'es-ES'});
+ const p=await ctx.newPage(),cdp=await ctx.newCDPSession(p);
+ await p.goto('https://symmetry.club/es',{waitUntil:'load'});await p.getByRole('button',{name:'Solo esenciales'}).click();
+ const list=p.locator('ul.snap-x').first();
+ await list.evaluate(e=>scrollTo({top:scrollY+e.getBoundingClientRect().top-180,behavior:'instant'}));await p.waitForTimeout(900);
+ const get=()=>list.evaluate(e=>({width:e.clientWidth,scrollWidth:e.scrollWidth,x:e.scrollLeft,card:e.firstElementChild.offsetWidth,gap:getComputedStyle(e).gap,snap:getComputedStyle(e).scrollSnapType}));
+ const before=await get();const rect=await list.boundingBox();const y=Math.max(110,Math.min(650,rect.y+70));const touch=(type,points)=>cdp.send('Input.dispatchTouchEvent',{type,touchPoints:points});
+ await touch('touchStart',[{x:330,y}]);for(let i=0;i<9;i++){await touch('touchMove',[{x:305-i*29,y}]);await p.waitForTimeout(30)}await touch('touchEnd',[]);await p.waitForTimeout(850);
+ const after=await get();await p.screenshot({path:path.join(out,'variants','swipe.jpg'),quality:85});save('gestures.json',{before,after});
+ await ctx.close();
+ const page=await b.newPage({viewport:{width:1440,height:900},locale:'es-ES'});await page.goto('https://symmetry.club/es',{waitUntil:'load'});await page.getByRole('button',{name:'Solo esenciales'}).click();
+ await page.evaluate(()=>{const e=document.querySelector('#social');scrollTo({top:e.offsetTop+(e.offsetHeight-innerHeight)*.5,behavior:'instant'})});await page.waitForTimeout(1200);
+ const layers=()=>page.locator('#social [style*="rotateY"]').evaluateAll(es=>es.slice(0,4).map(e=>getComputedStyle(e).transform));
+ await page.mouse.move(120,440);await page.waitForTimeout(1000);const left=await layers();await page.mouse.move(1320,440);await page.waitForTimeout(1000);const right=await layers();
+ await page.getByRole('button',{name:'View this page in English'}).click();await page.waitForFunction(()=>document.documentElement.lang==='en'&&!/mejora/i.test(document.querySelector('main h1')?.textContent??'mejora'),{},{timeout:18000});
+ save('gestures.json',{before,after,left,right,language:[page.url(),await page.locator('main h1').innerText()]});
+}finally{await b.close()}})().catch(e=>{console.error(e);process.exitCode=1});
