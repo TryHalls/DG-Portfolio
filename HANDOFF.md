@@ -1,6 +1,6 @@
 # Transferencia · fase 03 (recorrido completo)
 
-**Estado a 30/11/2026:** la fase 03 está implementada en el árbol de trabajo pero **no está en commit**. HEAD = `9e9abb1` (`main`). El remoto `origin` (privado) solo tiene `9e9abb1`. Antes de seguir: crear rama `phase-03-motion` y hacer commit de este estado como punto de restauración.
+**Estado a 30/11/2026:** fase 03 en commit `ea80c7f`, rama `phase-03-motion` (sin push; `main` y `origin` siguen en `9e9abb1`). `check` y `build` pasan. `verify-phase-03.mjs` **falla** (recarga y redimensionado móvil): ver [defectos D1–D3 y V1–V3](verification/PHASE-03.md). Fase 04 detenida hasta que Dylan apruebe el recorrido o confirme qué defectos corregir.
 
 La portada tiene seis escenas fijadas y dos bloques de lectura: Identidad DG, Pausa Café, Error 404, notas, Método, Archivo, catálogo y Perfil. Siete fichas en `src/content/trabajos/`. [Validación](verification/PHASE-03.md) · [Reglas](AGENTS.md) · [Plan maestro](DG_PORTFOLIO_PLAN_MAESTRO.md)
 
