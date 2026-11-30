@@ -112,8 +112,10 @@ export function startJourney() {
   configure(true);
   const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
   let saved = history.state?.dgPosition;
-  if (!saved && navigation?.type === 'reload') {
-    try { saved = JSON.parse(sessionStorage.getItem(SAVE_KEY) || 'null'); } catch { saved = null; }
+  // A reload can drop the pagehide replaceState and leave history.state at the last idle
+  // position, so the copy in sessionStorage wins. Back/forward keeps the per-entry state.
+  if (navigation?.type === 'reload') {
+    try { saved = JSON.parse(sessionStorage.getItem(SAVE_KEY) || 'null') ?? saved; } catch { /* keep history.state */ }
   }
   if (saved && (navigation?.type === 'back_forward' || navigation?.type === 'reload')) restore(saved);
   else alignFragment();

@@ -73,3 +73,12 @@ Capturas y scripts de reproducción: `evidence/phase-03-aprobacion/`.
 - Capturas nuevas en `verification/evidence/phase-03-correccion/` (45 por tamaño). Las de `phase-03` y `phase-03-aprobacion` no se han tocado. Sin la hoja de comparación con Symmetry: faltaba `research/evidence` en el entorno de prueba.
 - **No verificado:** WebKit (no se pudo descargar en el entorno remoto; falta ejecutarlo en tu equipo), D3 (intermitente, no reproducido), navegador y móvil reales.
 - V2 y V3 siguen abiertos por decisión de Dylan.
+
+## Defecto D4 (30/11/2026, al iniciar la fase 04)
+
+Entorno: Debian 13, Node 24.22.3, Chromium headless shell 156.0.8078.4. `verify-phase-03.mjs` sin modificar fallaba en `535a8b6` (progreso 0,61 → 1,69 tras recargar).
+
+- **Reproducción:** reposar en `#archivo`, saltar a `#metodo` 0,61 (1440: y=13492; 390: y=12562) y recargar antes de 200 ms: se vuelve a `#archivo` (1440: y=17576; 390: y=16393). 5 de 6 ejecuciones. Capturas en `evidence/phase-04/d4/`.
+- **Causa (VERIFICADO):** el `replaceState` de `pagehide` no persiste en la recarga, así que `history.state` conserva el último reposo y tenía prioridad sobre `sessionStorage`, que sí recibe la posición final.
+- **Corrección:** en recargas manda `sessionStorage`; Atrás sigue usando `history.state` (`journey.ts`).
+- **Regresión:** 12 de 12 recargas correctas; `verify-phase-03.mjs` pasa en los seis tamaños.
