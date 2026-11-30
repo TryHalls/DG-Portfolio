@@ -80,18 +80,6 @@
 }
 .scene__phase h2 { margin-block: .4rem .6rem; font-size: clamp(1.65rem, 3.5vw, 3rem); font-weight: 760; }
 .scene__phase > p:last-child { color: var(--muted); font-size: clamp(.9rem, 1.3vw, 1.06rem); }
-.case-lead {
-  position: relative; background: var(--surface); border-block: 1px solid var(--line);
-}
-.case-lead__inner {
-  display: grid; grid-template-columns: minmax(0, 1fr) .55fr; align-items: center; gap: 2rem;
-  max-width: var(--content-width); min-height: calc(100svh - 6rem); margin-inline: auto; padding: 5rem var(--gutter);
-}
-.case-lead h2 { font-size: clamp(3rem, 8vw, 7.5rem); font-weight: 900; margin-block: .3rem .7rem; }
-.case-lead p:not(.eyebrow) { max-width: 33rem; color: var(--muted); margin-bottom: 1.5rem; }
-.case-lead__swatches { display: flex; min-height: 8rem; border: 1px solid #8d9194; border-radius: .55rem; overflow: hidden; }
-.case-lead__swatches span { flex: 1; background: var(--swatch); }
-
 @media (prefers-reduced-motion: no-preference) {
   .scene--ready { height: 360svh; }
   .scene--ready .scene__pin {
@@ -155,13 +143,6 @@
   .scene__actions { margin-top: 1rem; }
   .scene__actions .button { padding-inline: .85rem; font-size: .8rem; }
   .scene__narrative { padding-top: 1.7rem; }
-  .case-lead__inner { grid-template-columns: 1fr; gap: 2rem; padding-block: 3.75rem; }
-  .case-lead__swatches { min-height: 3.5rem; width: min(100%, 21rem); }
-}
-
-.case-lead--ready .case-lead__inner {
-  transform: translateY(var(--enter-y, 0px));
-  opacity: var(--enter-alpha, 1);
 }
 
 .scene:not(.scene--ready) .identity-plates { height: calc(var(--plate-width) * 1.82 + 1.5rem); }
@@ -169,5 +150,8 @@
 .scene:not(.scene--ready) .plate--palette { transform: translate3d(-48%, .6rem, -12px); }
 @media (max-width: 300px) {
   .scene { --plate-width: min(10.5rem, 75vw); }
-  .scene__intro h1, .case-lead h2 { font-size: clamp(1.7rem, 13vw, 2.1rem); }
+  .scene__intro h1 { font-size: clamp(1.7rem, 13vw, 2.1rem); }
 }
+.mark-verbal {display:none;}
+.scene--ready .mark-verbal {display:block;position:absolute;bottom:9%;left:9%;font:800 11cqw/.95 var(--heading-font);letter-spacing:-.06em;color:var(--ink);opacity:var(--phase-b);transform:translateY(calc((1 - var(--phase-b)) * 15%));}
+.scene--ready .mark-field img {transform:translateY(calc(-32% * var(--phase-b))) scale(calc(1 - .42 * var(--phase-b)));}

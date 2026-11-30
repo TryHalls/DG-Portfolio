@@ -1,16 +1,25 @@
-# Transferencia · incremento técnico de fase 02
+# Transferencia · fase 03 (recorrido completo)
 
-La portada y /trabajos/identidad-dg/ se generan con Astro estático. La ficha de Identidad DG se edita en src/content/trabajos/identidad-dg.md. Los dos mensajes del hero y la paleta están en src/data/home.ts. La evidencia local de verificación y los originales privados se conservan fuera de Git y de la salida de Astro. [Reglas del proyecto](AGENTS.md) · [Instrucciones de ejecución](README.md)
+**Estado a 30/11/2026:** la fase 03 está implementada en el árbol de trabajo pero **no está en commit**. HEAD = `9e9abb1` (`main`). El remoto `origin` (privado) solo tiene `9e9abb1`. Antes de seguir: crear rama `phase-03-motion` y hacer commit de este estado como punto de restauración.
+
+La portada tiene seis escenas fijadas y dos bloques de lectura: Identidad DG, Pausa Café, Error 404, notas, Método, Archivo, catálogo y Perfil. Siete fichas en `src/content/trabajos/`. [Validación](verification/PHASE-03.md) · [Reglas](AGENTS.md) · [Plan maestro](DG_PORTFOLIO_PLAN_MAESTRO.md)
 
 | Archivo | Responsabilidad |
 |---|---|
-| src/components/Scene.astro | Contenedor y viewport de la escena fijada. |
-| src/components/IdentityPlates.astro | Dos láminas persistentes. La lámina frontal contiene el único monograma del escenario. El objeto posterior aporta el canto champán cuando converge. |
-| src/scripts/identity-scene.ts | Medición, progreso, fusión, cambio de mensajes y salida. Aplica los estados en función de scrollY y conserva la fracción durante resize. Lenis suaviza la rueda con puntero fino. |
-| src/styles/identity-scene.css | Composición, escalas, capas visuales y lectura sin pin. |
-| src/components/Header.astro | Navegación por enlaces y menús disclosure accesibles. |
-| scripts/verify-phase-02.mjs | Pruebas de seis viewports, rutas, retorno, teclado, tacto, movimiento reducido y grabaciones. |
+| src/scripts/journey.ts | Controlador único: mide secciones, calcula progreso, restaura posición (recarga, Atrás, resize), Lenis, foco por teclado. |
+| src/scripts/identity-scene.ts | Escena de identidad (fase 02). |
+| src/scripts/chapter-motion.ts | Estados por capítulo (`pausa-cafe`, `error-404`, `metodo`, `archivo`, `perfil`) y máscara de entrada/salida. |
+| src/scripts/progress.ts | clamp, ramp, mix, ease. |
+| src/components/Chapter.astro | Sección con altura `--span` y pin sticky. |
+| src/components/{Campaign,Story,Method,Archive,Profile,Reading}.astro | Composición de cada capítulo. |
+| src/components/Print.astro | Piezas gráficas CSS («maquetas DG») que ocupan el lugar de la evidencia real. |
+| src/styles/journey.css, prints.css | Estilos de capítulos y maquetas. |
+| scripts/verify-phase-03.mjs | Seis viewports, recarga, resize, Atrás, rueda, tacto, carrusel, anclas, reduce. `--webkit` para WebKit. |
 
-Para continuar, partir del mismo patrón de sección y construir la escena de Pausa Café cuando sus derivados y atribución estén aprobados. La transición actual desemboca en el acceso a Identidad DG, que sirve como destino funcional de este incremento. La siguiente escena debe preservar el ritmo de salida y entrada medido. Usar un controlador para la escena activa y sus adyacentes al incorporar más capítulos. [Asignación editorial](specification/CONTENT-MAPPING.md) · [Movimiento de la referencia](research/MOTION-SYSTEM.md)
+## Siguiente tarea
 
-Las comparaciones lado a lado documentan la escala y los anclajes de DG. Mantener como regresiones los estados de .29, .50 y 1, la inversión, el resize durante el pin y la navegación al fragmento desde la ficha. En fase 02 se probó con Chromium headless. El rendimiento físico, Safari iOS y tecnologías asistivas reales quedan por validar. [Validación del incremento](verification/PHASE-02.md)
+1. Dylan revisa el recorrido (escritorio y móvil) y aprueba o lista defectos concretos.
+2. Fase 04: sustituir las maquetas por evidencia real autorizada. Requiere que Dylan exporte los materiales de Drive/Canva a una carpeta privada (p. ej. `~/Proyectos/DG-Brand-Source/`) y confirme permisos y créditos. Lista exacta en `specification/ASSETS-REQUIRED.md`.
+3. Mantener como regresiones: estados .29/.50/1 del hero, inversión, resize durante pin, recarga a mitad, Atrás desde ficha.
+
+Encargo listo para Claude Code: [PROMPT-CLAUDE-CODE.md](PROMPT-CLAUDE-CODE.md).

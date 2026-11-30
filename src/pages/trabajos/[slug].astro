@@ -21,6 +21,7 @@ const { title, summary, type, discipline } = entry.data;
         <h1>{title}</h1>
         <p>{summary}</p>
       </header>
+      {entry.id === 'identidad-dg' && <>
       <figure class="case-page__figure">
         <img src={mark.src} width={mark.width} height={mark.height} alt="Monograma oficial DG en champán y jade" fetchpriority="high" />
         <figcaption class="eyebrow">Monograma oficial · {discipline}</figcaption>
@@ -30,6 +31,7 @@ const { title, summary, type, discipline } = entry.data;
           <li><span style={{ '--swatch': color }}></span><strong>{name}</strong><code>{color}</code></li>
         ))}
       </ul>
+      </>}
       <div class="case-page__prose"><Content /></div>
     </article>
     <a class="return-link" href="/#trabajo"><span aria-hidden="true">←</span> Volver al trabajo</a>

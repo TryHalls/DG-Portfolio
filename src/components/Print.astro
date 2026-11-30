@@ -1,0 +1,14 @@
+---
+import mark from '../assets/dg-mark.webp';
+interface Props { kind: 'cafe'|'error'|'sound'|'strategy'|'dg'|'profile'; label?: string }
+const { kind, label } = Astro.props;
+---
+<div class:list={['print', 'print--' + kind]} aria-hidden="true">
+  {kind === 'dg' ? <img src={mark.src} alt="" width={mark.width} height={mark.height}/> :
+    kind === 'cafe' ? <div class="coffeecup"><i></i></div> :
+    kind === 'error' ? <div class="passage"><i></i><b></b></div> :
+    kind === 'sound' ? <div class="grooves"><i></i></div> :
+    kind === 'strategy' ? <div class="plot"><i></i><b></b></div> :
+    <div class="iris"><i></i></div>}
+  {label && <span class="print__title">{label}</span>}
+</div>

@@ -1,0 +1,15 @@
+---
+import Chapter from './Chapter.astro';
+import Print from './Print.astro';
+import mark from '../assets/dg-mark.webp';
+const kinds = ['cafe','error','strategy','sound','profile','dg'] as const;
+---
+<Chapter id="perfil" span={150} label="Perfil de Dylan Gil">
+  <div class="profile-stage">
+    <div class="orbit" aria-hidden="true">
+      {kinds.map(kind=><div class="orbit-item"><Print kind={kind}/></div>)}
+      <img src={mark.src} width={mark.width} height={mark.height} alt=""/>
+    </div>
+    <div class="profile-copy"><p class="eyebrow">Perfil académico</p><h2>Dylan Gil</h2><p>Marketing Digital en Educar Sin Fronteras.</p><a class="button" href="/trabajos/videocurriculum/">Ficha del videocurrículum ↗</a></div>
+  </div>
+</Chapter>

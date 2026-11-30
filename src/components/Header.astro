@@ -17,20 +17,26 @@ const workHref = caseHref(home.caseId);
         <div class="menu-panel">
           <a href="/#trabajo">Trabajo académico</a>
           <a href={workHref}>Identidad DG</a>
+          <a href="/trabajos/pausa-cafe/">Pausa Café</a>
+          <a href="/trabajos/error-404/">Error 404</a>
         </div>
       </details>
-      <a class="nav-link" href="/#proceso">Proceso</a>
+      <a class="nav-link" href="/#metodo">Método</a>
+      <a class="nav-link" href="/#perfil">Perfil</a>
     </nav>
     <a class="button button--compact masthead__case" href={workHref}>Ver ficha <span aria-hidden="true">↗</span></a>
     <details class="masthead__mobile" data-disclosure>
       <summary><span class="sr-only">Menú de navegación</span><span class="menu-icon" aria-hidden="true"></span></summary>
       <nav class="menu-panel" aria-label="Navegación principal">
         <a href="/" aria-current={isHome ? 'page' : undefined}>Inicio</a>
-        <a href="/#proceso">Proceso</a>
+        <a href="/#metodo">Método</a>
+      <a class="nav-link" href="/#perfil">Perfil</a>
         <details data-disclosure>
           <summary>Trabajo <span class="chevron" aria-hidden="true"></span></summary>
           <a href="/#trabajo">Trabajo académico</a>
           <a href={workHref}>Identidad DG</a>
+          <a href="/trabajos/pausa-cafe/">Pausa Café</a>
+          <a href="/trabajos/error-404/">Error 404</a>
         </details>
       </nav>
     </details>

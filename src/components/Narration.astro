@@ -1,0 +1,11 @@
+---
+interface Props { title: string; states: readonly (readonly [string,string])[] }
+const { title, states } = Astro.props;
+---
+<div class="narration">
+  <h2 class="eyebrow">{title}</h2>
+  <div class="narration__steps">
+    {states.map(([heading, body]) => <div class="narration__step" data-step><h3 aria-label={heading}>{heading.split(' ').map((word,i)=><span class="word-mask" aria-hidden="true"><span style={{'--word':i}}>{word}</span></span>)}</h3><p>{body}</p></div>)}
+  </div>
+  <slot />
+</div>
