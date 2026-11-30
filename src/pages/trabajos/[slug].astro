@@ -1,0 +1,37 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import mark from '../../assets/dg-mark.webp';
+import { palette } from '../../data/home';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('trabajos');
+  return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const { title, summary, type, discipline } = entry.data;
+---
+<Base title={title + ' — Dylan Gil'} description={summary}>
+  <main id="contenido" class="case-page" tabindex="-1">
+    <a class="return-link" href="/#trabajo"><span aria-hidden="true">←</span> Volver al trabajo</a>
+    <article>
+      <header class="case-page__heading">
+        <p class="eyebrow">{type}</p>
+        <h1>{title}</h1>
+        <p>{summary}</p>
+      </header>
+      <figure class="case-page__figure">
+        <img src={mark.src} width={mark.width} height={mark.height} alt="Monograma oficial DG en champán y jade" fetchpriority="high" />
+        <figcaption class="eyebrow">Monograma oficial · {discipline}</figcaption>
+      </figure>
+      <ul class="case-page__palette" aria-label="Paleta de identidad">
+        {palette.map(({ name, color }) => (
+          <li><span style={{ '--swatch': color }}></span><strong>{name}</strong><code>{color}</code></li>
+        ))}
+      </ul>
+      <div class="case-page__prose"><Content /></div>
+    </article>
+    <a class="return-link" href="/#trabajo"><span aria-hidden="true">←</span> Volver al trabajo</a>
+  </main>
+</Base>

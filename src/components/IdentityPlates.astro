@@ -1,0 +1,28 @@
+---
+import mark from '../assets/dg-mark.webp';
+import { palette } from '../data/home';
+---
+<div class="identity-plates" aria-hidden="true" data-plates>
+  <div class="plate plate--palette" data-back-plate>
+    <div class="plate__surface">
+      <div class="plate__edge"><span>DG / Sistema de color</span><i></i></div>
+      <div class="palette-field">
+        <div class="palette-field__colors">
+          {palette.map(({ color }) => <span style={{ '--swatch': color }}></span>)}
+        </div>
+        <div class="palette-field__name">Paleta<br />estratégica.</div>
+      </div>
+      <div class="plate__edge plate__foot"><span>Identidad visual</span><i></i></div>
+    </div>
+  </div>
+  <div class="plate plate--mark" data-front-plate>
+    <div class="plate__surface">
+      <div class="plate__edge"><span>DG / Identidad visual</span><i></i></div>
+      <div class="mark-field">
+        <img src={mark.src} width={mark.width} height={mark.height} alt="" fetchpriority="high" />
+      </div>
+      <div class="plate__caption"><strong>Dylan Gil</strong><span>Marca personal</span></div>
+      <div class="plate__edge plate__foot"><span>Champán · Jade</span><i></i></div>
+    </div>
+  </div>
+</div>

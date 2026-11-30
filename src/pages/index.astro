@@ -1,0 +1,65 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Scene from '../components/Scene.astro';
+import IdentityPlates from '../components/IdentityPlates.astro';
+import { home, caseHref, palette } from '../data/home';
+import '../styles/identity-scene.css';
+
+const work = await getEntry('trabajos', home.caseId);
+if (!work) throw new Error('Falta el trabajo de portada: ' + home.caseId);
+const href = caseHref(work.id);
+---
+<Base title="DG — Dylan Gil · Marketing Digital" description={home.summary} isHome>
+  <main id="contenido" tabindex="-1">
+    <Scene>
+      <div class="scene__light" aria-hidden="true"></div>
+      <div class="scene__intro" data-intro>
+        <h1 id="hero-title">{home.heading}</h1>
+        <p>{home.summary}</p>
+        <div class="scene__actions" data-intro-actions>
+          <a class="button" href="#proceso">Explorar el proceso <span aria-hidden="true">↓</span></a>
+          <a class="button button--outline" href={href}>Ver ficha <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="scene__specs" aria-hidden="true">
+        <div class="scene__spec scene__spec--gold"><span></span><strong>Identidad</strong><small>Monograma DG</small></div>
+        <div class="scene__spec scene__spec--jade"><span></span><strong>Sistema</strong><small>Paleta estratégica</small></div>
+      </div>
+      <IdentityPlates />
+      <div class="scene__colors" aria-hidden="true">
+        {palette.slice(-2).map(({ name, color }) => (
+          <div class="scene__color" style={{ '--swatch': color }}>
+            <strong>{name}</strong><span>{color}</span>
+          </div>
+        ))}
+      </div>
+      <div class="scene__narrative" id="proceso" tabindex="-1">
+        {home.phases.map(({ label, title, text }, index) => (
+          <div class="scene__phase" data-phase={index}>
+            <p class="eyebrow">{label}</p>
+            <h2>{title}</h2>
+            <p>{text}</p>
+          </div>
+        ))}
+      </div>
+    </Scene>
+    <section id="trabajo" class="case-lead" aria-labelledby="work-title" data-next-section>
+      <div class="case-lead__inner">
+        <div>
+          <p class="eyebrow">{work.data.type}</p>
+          <h2 id="work-title">{work.data.title}</h2>
+          <p>{work.data.summary}</p>
+          <a class="button" href={href}>Abrir ficha académica <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="case-lead__swatches" aria-hidden="true">
+          {palette.map(({ color }) => <span style={{ '--swatch': color }}></span>)}
+        </div>
+      </div>
+    </section>
+  </main>
+</Base>
+<script>
+  import { startIdentityScene } from '../scripts/identity-scene';
+  startIdentityScene();
+</script>
