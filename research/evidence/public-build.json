@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-27T10:45:17.069283+00:00",
+  "url": "https://symmetry.club/es",
+  "status": 200,
+  "htmlBytes": 272132,
+  "sha256": "211ffd238f336032b9b0ca06b6dea134faf0af4174ed0b6b2525e51a4ccdeb7c",
+  "root": {
+    "id": "root",
+    "data-prerender-path": "/es",
+    "data-pages": "src/features/home/cinematic/CinematicHomePage.tsx"
+  },
+  "sections": [
+    "training",
+    "ranks",
+    "social",
+    null,
+    "intelligence",
+    "library",
+    null,
+    "download"
+  ],
+  "resources": [
+    {
+      "path": "/assets/index-DImcWVJp.js",
+      "link": "script",
+      "bytes": 267570,
+      "sha256": "2fd1a0d97ad4f151666e935de7beef1c33e6c12ea355a5f7ca930c153f419384",
+      "markers": {
+        "@license React": 4759,
+        "18.3.1": 11520,
+        "@remix-run/router v1.23.0": 146517,
+        "React Router v6.30.1": 155623,
+        "__vite__mapDeps": 6,
+        "lucide-react v0.344.0": 242841,
+        "createRoot": 144477,
+        "hydrateRoot": 145184,
+        "prerenderPath": 204593,
+        "requestAnimationFrame": 178612
+      },
+      "parameters": [],
+      "fonts": []
+    },
+    {
+      "path": "/assets/index-xxrZor44.css",
+      "link": "stylesheet",
+      "bytes": 142985,
+      "sha256": "360b4a89b35afcccf77e84980c0bd2566cd2ea76b3a8707e33b22a09ec37edca",
+      "markers": {
+        "--tw-ring": 458,
+        "prefers-reduced-motion": 86675
+      },
+      "parameters": [],
+      "fonts": [
+        "albert-sans-400-CMju5bjy.woff2",
+        "albert-sans-500-B7rnu2LM.woff2",
+        "albert-sans-600-BDkT3ReV.woff2",
+        "albert-sans-700-D_VJs8eY.woff2",
+        "albert-sans-800-CQeRPhxB.woff2",
+        "suse-mono-500-YsWhA1Dy.woff2",
+        "suse-mono-600-0hzDCFWs.woff2",
+        "dm-sans-900-Bps1_O_i.woff2"
+      ]
+    },
+    {
+      "path": "/assets/CinematicHomePage-IdOiGdN4.js",
+      "link": "modulepreload",
+      "bytes": 143684,
+      "sha256": "1da1ff097b024d57c0b080ac4bde4aa133362a7b36c8e231cd06c7e74a8d6ac8",
+      "markers": {
+        "window.lenisVersion": 115806,
+        "1.3.26": 105181,
+        "new ResizeObserver": 24605,
+        "requestAnimationFrame": 115771,
+        "prefers-reduced-motion": 111094
+      },
+      "parameters": [
+        {
+          "offset": 97762,
+          "value": "beats:[0,.24,.84],lightFrom:.03,lightTo:.2,climbFrom:.24,climbTo:.86"
+        },
+        {
+          "offset": 128551,
+          "value": "facing:.24,beats:[0,.42,.68],live:[.3,.9],gained:544,notifications:[.36,.45,.52,.58,.63,.67,.71,.74],flyers:30"
+        },
+        {
+          "offset": 43829,
+          "value": "part:[.28,.42],expand:[.66,.74]"
+        }
+      ],
+      "fonts": []
+    },
+    {
+      "path": "/assets/Footer-C_OKmUIk.js",
+      "link": "modulepreload",
+      "bytes": 7130,
+      "sha256": "97de13b03d0c75c153a1b96837873fdbfc3e51f3ca0032d1267240922530d278",
+      "markers": {
+        "lucide-react v0.344.0": 91
+      },
+      "parameters": [],
+      "fonts": []
+    },
+    {
+      "path": "/assets/RankFloat-DLvy7kNo.js",
+      "link": "modulepreload",
+      "bytes": 189610,
+      "sha256": "411eed2cb5cc8b05efc6693c56c685718e6a0ed9644a16971f09ffb24d479fb3",
+      "markers": {
+        "data-framer-portal-id": 113763,
+        "MotionHandoffAnimation": 47537,
+        "lucide-react v0.344.0": 367,
+        "new ResizeObserver": 58022,
+        "requestAnimationFrame": 13487,
+        "prefers-reduced-motion": 59947
+      },
+      "parameters": [
+        {
+          "offset": 167718,
+          "value": "merged:.29,beats:[.33,.66],setsDone:[.4,.52],streak:.68"
+        },
+        {
+          "offset": 171826,
+          "value": "intro:.16,beats:[.18,.44,.7],typing:[.24,.36],swap:[.38,.44],loading:[.44,.5],answer:[.5,.74],card:[.74,.8]"
+        },
+        {
+          "offset": 159439,
+          "value": "width:300,height:640,depth:22,bezel:10,radius:54,logicalWidth:393"
+        },
+        {
+          "offset": 159421,
+          "value": "[.22,1,.36,1]"
+        }
+      ],
+      "fonts": []
+    },
+    {
+      "path": "/assets/StoreDownloadLink-CKfx-vcr.js",
+      "link": "modulepreload",
+      "bytes": 2318,
+      "sha256": "28d3dc88e7cc19fef5f0cec729eaae6ed77b3501c66a75d600186cfe14e63502",
+      "markers": {},
+      "parameters": [],
+      "fonts": []
+    },
+    {
+      "path": "/assets/device-DsfimU7a.js",
+      "link": "modulepreload",
+      "bytes": 367,
+      "sha256": "8df6d422257a7c8735f8513eef8f58f4af5f8d11ab0e2feb133206d71fd225aa",
+      "markers": {},
+      "parameters": [],
+      "fonts": []
+    },
+    {
+      "path": "/assets/index-qDymzU6J.js",
+      "link": "modulepreload",
+      "bytes": 11737,
+      "sha256": "7007cdf3a7e3f1b45710c737f93cdc45f7d2abcf2c957ce86e311b5d64c47dea",
+      "markers": {},
+      "parameters": [],
+      "fonts": []
+    },
+    {
+      "path": "/assets/appStats-Baz9ILNg.js",
+      "link": "modulepreload",
+      "bytes": 490,
+      "sha256": "608719331e43052d73169bdb7270498cb4e323c744edaadbe0bc5e495add0179",
+      "markers": {},
+      "parameters": [],
+      "fonts": []
+    },
+    {
+      "path": "/assets/facts-DpXAChx-.js",
+      "link": "modulepreload",
+      "bytes": 2157,
+      "sha256": "1195d9dd5d6cee8491a5b7136579c75f6725dc6c4e83d65fdc61eb471dd15e82",
+      "markers": {},
+      "parameters": [],
+      "fonts": []
+    },
+    {
+      "path": "/assets/storeButtons-CecIwMT9.js",
+      "link": "modulepreload",
+      "bytes": 1759,
+      "sha256": "b9e0fe6650dc3b83c3dd9cdcf7758dab2d8387a765c34ad1cd6316ca5db5958a",
+      "markers": {},
+      "parameters": [],
+      "fonts": []
+    },
+    {
+      "path": "/assets/arrow-right-DaE84WJy.js",
+      "link": "modulepreload",
+      "bytes": 333,
+      "sha256": "f027378794563ed810890210440820584417fa71e523ca3b572d021080b9f3f5",
+      "markers": {
+        "lucide-react v0.344.0": 56
+      },
+      "parameters": [],
+      "fonts": []
+    },
+    {
+      "path": "/assets/TrustBadge-BdolNkNx.js",
+      "link": "modulepreload",
+      "bytes": 658,
+      "sha256": "b2f9816ceab6a7c3fa437d7a464dcac57cee63516f95bc3664370ff0bb7060b0",
+      "markers": {},
+      "parameters": [],
+      "fonts": []
+    },
+    {
+      "path": "/assets/award-cdHnvn62.js",
+      "link": "modulepreload",
+      "bytes": 359,
+      "sha256": "e2abab157c025e0709222eccd39bc0adb10629b9b6afad93d4bc3673a4a2cec5",
+      "markers": {
+        "lucide-react v0.344.0": 51
+      },
+      "parameters": [],
+      "fonts": []
+    }
+  ]
+}

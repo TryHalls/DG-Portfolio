@@ -1,0 +1,438 @@
+{
+  "url": "https://symmetry.club/es",
+  "viewport": [
+    390,
+    844
+  ],
+  "pageWidth": 390,
+  "lenis": "1.3.26",
+  "root": "mono-chrome lenis",
+  "sections": [
+    {
+      "id": "training",
+      "box": [
+        0,
+        0,
+        390,
+        3038
+      ],
+      "pin": "sticky",
+      "headings": [
+        {
+          "text": "Que la mejora sea la norma",
+          "box": [
+            20,
+            116,
+            350,
+            88
+          ],
+          "font": "\"DM Sans\", system-ui, sans-serif",
+          "size": "48px",
+          "weight": "900",
+          "leading": "44.16px",
+          "tracking": "-1.2px",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        },
+        {
+          "text": "Te dice exactamente qué levantar.",
+          "box": [
+            20,
+            689,
+            350,
+            60
+          ],
+          "font": "\"Albert Sans\", system-ui, sans-serif",
+          "size": "24px",
+          "weight": "600",
+          "leading": "30px",
+          "tracking": "-0.6px",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        },
+        {
+          "text": "Mantén viva la racha.",
+          "box": [
+            20,
+            689,
+            350,
+            30
+          ],
+          "font": "\"Albert Sans\", system-ui, sans-serif",
+          "size": "24px",
+          "weight": "600",
+          "leading": "30px",
+          "tracking": "-0.6px",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        }
+      ]
+    },
+    {
+      "id": "ranks",
+      "box": [
+        0,
+        3038,
+        390,
+        3207
+      ],
+      "pin": "sticky",
+      "headings": [
+        {
+          "text": "Cada músculo tiene su rango.",
+          "box": [
+            20,
+            3606,
+            350,
+            30
+          ],
+          "font": "\"Albert Sans\", system-ui, sans-serif",
+          "size": "24px",
+          "weight": "600",
+          "leading": "30px",
+          "tracking": "-0.6px",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        },
+        {
+          "text": "Entrena y mira cómo crece.",
+          "box": [
+            20,
+            3634,
+            350,
+            30
+          ],
+          "font": "\"Albert Sans\", system-ui, sans-serif",
+          "size": "24px",
+          "weight": "600",
+          "leading": "30px",
+          "tracking": "-0.6px",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        },
+        {
+          "text": "Próxima parada: Simétrico.",
+          "box": [
+            20,
+            3634,
+            350,
+            30
+          ],
+          "font": "\"Albert Sans\", system-ui, sans-serif",
+          "size": "24px",
+          "weight": "600",
+          "leading": "30px",
+          "tracking": "-0.6px",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "box": [
+        0,
+        6246,
+        390,
+        3545
+      ],
+      "pin": "sticky",
+      "headings": [
+        {
+          "text": "Cada entreno, a la vista.",
+          "box": [
+            16,
+            6372,
+            358,
+            30
+          ],
+          "font": "\"Albert Sans\", system-ui, sans-serif",
+          "size": "24px",
+          "weight": "600",
+          "leading": "30px",
+          "tracking": "-0.6px",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        },
+        {
+          "text": "Respetos que empujan.",
+          "box": [
+            16,
+            6400,
+            358,
+            30
+          ],
+          "font": "\"Albert Sans\", system-ui, sans-serif",
+          "size": "24px",
+          "weight": "600",
+          "leading": "30px",
+          "tracking": "-0.6px",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        },
+        {
+          "text": "No vuelvas a entrenar solo.",
+          "box": [
+            16,
+            6400,
+            358,
+            30
+          ],
+          "font": "\"Albert Sans\", system-ui, sans-serif",
+          "size": "24px",
+          "weight": "600",
+          "leading": "30px",
+          "tracking": "-0.6px",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        }
+      ]
+    },
+    {
+      "id": "flow-3",
+      "box": [
+        0,
+        9790,
+        390,
+        747
+      ],
+      "pin": "static",
+      "headings": [
+        {
+          "text": "Más de 1 millón de personas entrenan con Symmetry",
+          "box": [
+            20,
+            9860,
+            350,
+            64
+          ],
+          "font": "\"DM Sans\", system-ui, sans-serif",
+          "size": "24px",
+          "weight": "900",
+          "leading": "32px",
+          "tracking": "-0.6px",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        }
+      ]
+    },
+    {
+      "id": "intelligence",
+      "box": [
+        0,
+        10537,
+        390,
+        4389
+      ],
+      "pin": "sticky",
+      "headings": [
+        {
+          "text": "Symmetry Intelligence",
+          "box": [
+            20,
+            10899,
+            350,
+            120
+          ],
+          "font": "\"Albert Sans\", system-ui, sans-serif",
+          "size": "16px",
+          "weight": "400",
+          "leading": "15.2px",
+          "tracking": "normal",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "box": [
+        0,
+        14926,
+        390,
+        4051
+      ],
+      "pin": "sticky",
+      "headings": [
+        {
+          "text": "Un plan para donde entrenes.",
+          "box": [
+            20,
+            15240,
+            350,
+            137
+          ],
+          "font": "\"DM Sans\", system-ui, sans-serif",
+          "size": "48px",
+          "weight": "900",
+          "leading": "45.6px",
+          "tracking": "-1.2px",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        }
+      ]
+    },
+    {
+      "id": "flow-6",
+      "box": [
+        0,
+        18977,
+        390,
+        2236
+      ],
+      "pin": "static",
+      "headings": [
+        {
+          "text": "Una app de gimnasio con IA que planifica cada sesión",
+          "box": [
+            20,
+            19073,
+            350,
+            160
+          ],
+          "font": "\"DM Sans\", system-ui, sans-serif",
+          "size": "36px",
+          "weight": "900",
+          "leading": "40px",
+          "tracking": "-0.9px",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        }
+      ]
+    },
+    {
+      "id": "download",
+      "box": [
+        0,
+        21213,
+        390,
+        1266
+      ],
+      "pin": "sticky",
+      "headings": [
+        {
+          "text": "Descarga Symmetry",
+          "box": [
+            20,
+            21694,
+            350,
+            91
+          ],
+          "font": "\"DM Sans\", system-ui, sans-serif",
+          "size": "48px",
+          "weight": "900",
+          "leading": "45.6px",
+          "tracking": "-1.2px",
+          "color": "rgb(249, 250, 251)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "shadow": "none",
+          "filter": "none"
+        }
+      ]
+    }
+  ],
+  "header": {
+    "box": [
+      0,
+      0,
+      390,
+      76
+    ],
+    "font": "\"Albert Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "leading": "24px",
+    "tracking": "normal",
+    "color": "rgb(255, 255, 255)",
+    "background": "rgba(0, 0, 0, 0)",
+    "border": "0px",
+    "shadow": "none",
+    "filter": "none"
+  },
+  "media": {
+    "svg": 41
+  },
+  "fonts": [
+    {
+      "family": "Albert Sans",
+      "weight": "400",
+      "status": "loaded"
+    },
+    {
+      "family": "Albert Sans",
+      "weight": "500",
+      "status": "loaded"
+    },
+    {
+      "family": "Albert Sans",
+      "weight": "600",
+      "status": "loaded"
+    },
+    {
+      "family": "Albert Sans",
+      "weight": "700",
+      "status": "loaded"
+    },
+    {
+      "family": "Albert Sans",
+      "weight": "800",
+      "status": "unloaded"
+    },
+    {
+      "family": "SUSE Mono",
+      "weight": "500",
+      "status": "loaded"
+    },
+    {
+      "family": "SUSE Mono",
+      "weight": "600",
+      "status": "unloaded"
+    },
+    {
+      "family": "DM Sans",
+      "weight": "900",
+      "status": "loaded"
+    }
+  ],
+  "palette": []
+}

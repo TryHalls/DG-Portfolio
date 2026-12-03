@@ -1,0 +1,108 @@
+[
+  {
+    "reduced": true,
+    "layout": {
+      "lenis": null,
+      "match": true,
+      "scenes": [
+        [
+          "training",
+          3240
+        ],
+        [
+          "ranks",
+          3420
+        ],
+        [
+          "social",
+          900
+        ],
+        [
+          "",
+          831
+        ],
+        [
+          "intelligence",
+          4680
+        ],
+        [
+          "library",
+          4320
+        ],
+        [
+          "",
+          956
+        ],
+        [
+          "download",
+          900
+        ]
+      ],
+      "root": "mono-chrome",
+      "live": true,
+      "heroStyles": null
+    }
+  },
+  {
+    "reduced": false,
+    "layout": {
+      "lenis": "1.3.26",
+      "match": false,
+      "scenes": [
+        [
+          "training",
+          3240
+        ],
+        [
+          "ranks",
+          3420
+        ],
+        [
+          "social",
+          3780
+        ],
+        [
+          "",
+          831
+        ],
+        [
+          "intelligence",
+          4680
+        ],
+        [
+          "library",
+          4320
+        ],
+        [
+          "",
+          956
+        ],
+        [
+          "download",
+          1350
+        ]
+      ],
+      "root": "mono-chrome lenis",
+      "live": true,
+      "heroStyles": null
+    },
+    "language": [
+      "https://symmetry.club/en",
+      "Que la mejora sea la norma",
+      true
+    ],
+    "overlay": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "before": [
+      "2099\nrespetos"
+    ],
+    "after": [
+      "2100\nrespetos"
+    ],
+    "particles": 1
+  }
+]

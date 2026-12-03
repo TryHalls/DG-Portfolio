@@ -1,0 +1,119 @@
+{
+  "at": "2026-11-30T16:56:07.256Z",
+  "engine": "Chromium",
+  "version": "156.0.8078.4",
+  "views": [
+    {
+      "width": 1440,
+      "height": 900,
+      "errors": [],
+      "cases": {
+        "identidad-dg": true,
+        "pausa-cafe": true,
+        "error-404": true,
+        "calculated-motion": true,
+        "anuncio-de-boligrafos": true,
+        "estrategia": true,
+        "videocurriculum": true
+      },
+      "homeAudio": "teclado",
+      "singlePlayer": true,
+      "html": true,
+      "reduce": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "cases": {
+        "identidad-dg": true,
+        "pausa-cafe": true,
+        "error-404": true,
+        "calculated-motion": true,
+        "anuncio-de-boligrafos": true,
+        "estrategia": true,
+        "videocurriculum": true
+      },
+      "homeAudio": "tacto",
+      "singlePlayer": true,
+      "html": true,
+      "reduce": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "errors": [],
+      "cases": {
+        "identidad-dg": true,
+        "pausa-cafe": true,
+        "error-404": true,
+        "calculated-motion": true,
+        "anuncio-de-boligrafos": true,
+        "estrategia": true,
+        "videocurriculum": true
+      },
+      "homeAudio": "teclado",
+      "singlePlayer": true,
+      "html": true,
+      "reduce": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "errors": [],
+      "cases": {
+        "identidad-dg": true,
+        "pausa-cafe": true,
+        "error-404": true,
+        "calculated-motion": true,
+        "anuncio-de-boligrafos": true,
+        "estrategia": true,
+        "videocurriculum": true
+      },
+      "homeAudio": "teclado",
+      "singlePlayer": true,
+      "html": true,
+      "reduce": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "errors": [],
+      "cases": {
+        "identidad-dg": true,
+        "pausa-cafe": true,
+        "error-404": true,
+        "calculated-motion": true,
+        "anuncio-de-boligrafos": true,
+        "estrategia": true,
+        "videocurriculum": true
+      },
+      "homeAudio": "teclado",
+      "singlePlayer": true,
+      "html": true,
+      "reduce": true
+    },
+    {
+      "width": 320,
+      "height": 720,
+      "errors": [],
+      "cases": {
+        "identidad-dg": true,
+        "pausa-cafe": true,
+        "error-404": true,
+        "calculated-motion": true,
+        "anuncio-de-boligrafos": true,
+        "estrategia": true,
+        "videocurriculum": true
+      },
+      "homeAudio": "tacto",
+      "singlePlayer": true,
+      "html": true,
+      "reduce": true
+    }
+  ],
+  "dist": {
+    "files": 83,
+    "bytes": 24269455
+  }
+}

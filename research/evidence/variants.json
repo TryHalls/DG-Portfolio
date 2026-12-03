@@ -1,0 +1,782 @@
+[
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "reduced": false,
+    "docWidth": 1920,
+    "docHeight": 27253,
+    "body": {
+      "bounds": [
+        0,
+        0,
+        1920,
+        27253
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(0, 0, 0)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "hero": {
+      "bounds": [
+        448,
+        96,
+        1024,
+        192
+      ],
+      "size": "96px",
+      "line": "96px",
+      "color": "rgb(249, 250, 251)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "headerInner": {
+      "bounds": [
+        384,
+        16,
+        1152,
+        58
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(10, 10, 10, 0.25)",
+      "radius": "9999px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "24px",
+      "padding": "10px 20px",
+      "display": "flex",
+      "backdrop": "blur(12px) saturate(1.5)"
+    },
+    "nav": {
+      "bounds": [
+        736,
+        26,
+        470,
+        38
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "hamburger": false,
+    "pinned": [
+      [
+        "training",
+        3888,
+        "sticky"
+      ],
+      [
+        "ranks",
+        4104,
+        "sticky"
+      ],
+      [
+        "social",
+        4536,
+        "sticky"
+      ],
+      [
+        "",
+        831,
+        "static"
+      ],
+      [
+        "intelligence",
+        5616,
+        "sticky"
+      ],
+      [
+        "library",
+        5184,
+        "sticky"
+      ],
+      [
+        "",
+        956,
+        "static"
+      ],
+      [
+        "download",
+        1620,
+        "sticky"
+      ]
+    ],
+    "lenis": false,
+    "media": []
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "reduced": false,
+    "docWidth": 1280,
+    "docHeight": 18937,
+    "body": {
+      "bounds": [
+        0,
+        0,
+        1280,
+        18937
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(0, 0, 0)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "hero": {
+      "bounds": [
+        256,
+        96,
+        768,
+        144
+      ],
+      "size": "72px",
+      "line": "72px",
+      "color": "rgb(249, 250, 251)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "headerInner": {
+      "bounds": [
+        64,
+        16,
+        1152,
+        58
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(10, 10, 10, 0.25)",
+      "radius": "9999px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "24px",
+      "padding": "10px 20px",
+      "display": "flex",
+      "backdrop": "blur(12px) saturate(1.5)"
+    },
+    "nav": {
+      "bounds": [
+        416,
+        26,
+        470,
+        38
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "hamburger": false,
+    "pinned": [
+      [
+        "training",
+        2592,
+        "sticky"
+      ],
+      [
+        "ranks",
+        2736,
+        "sticky"
+      ],
+      [
+        "social",
+        3024,
+        "sticky"
+      ],
+      [
+        "",
+        831,
+        "static"
+      ],
+      [
+        "intelligence",
+        3744,
+        "sticky"
+      ],
+      [
+        "library",
+        3456,
+        "sticky"
+      ],
+      [
+        "",
+        956,
+        "static"
+      ],
+      [
+        "download",
+        1080,
+        "sticky"
+      ]
+    ],
+    "lenis": true,
+    "media": []
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "reduced": false,
+    "docWidth": 768,
+    "docHeight": 26684,
+    "body": {
+      "bounds": [
+        0,
+        0,
+        768,
+        26684
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(0, 0, 0)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "hero": {
+      "bounds": [
+        20,
+        112,
+        728,
+        144
+      ],
+      "size": "72px",
+      "line": "72px",
+      "color": "rgb(249, 250, 251)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "headerInner": {
+      "bounds": [
+        20,
+        16,
+        728,
+        58
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(10, 10, 10, 0.25)",
+      "radius": "9999px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "24px",
+      "padding": "10px 20px",
+      "display": "flex",
+      "backdrop": "blur(12px) saturate(1.5)"
+    },
+    "nav": {
+      "bounds": [
+        257,
+        26,
+        470,
+        38
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "hamburger": false,
+    "pinned": [
+      [
+        "training",
+        3686,
+        "sticky"
+      ],
+      [
+        "ranks",
+        3891,
+        "sticky"
+      ],
+      [
+        "social",
+        4301,
+        "sticky"
+      ],
+      [
+        "",
+        925,
+        "static"
+      ],
+      [
+        "intelligence",
+        5325,
+        "sticky"
+      ],
+      [
+        "library",
+        4915,
+        "sticky"
+      ],
+      [
+        "",
+        1388,
+        "static"
+      ],
+      [
+        "download",
+        1536,
+        "sticky"
+      ]
+    ],
+    "lenis": true,
+    "media": []
+  },
+  {
+    "viewport": [
+      320,
+      720
+    ],
+    "reduced": false,
+    "docWidth": 320,
+    "docHeight": 21187,
+    "body": {
+      "bounds": [
+        0,
+        0,
+        320,
+        21187
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(0, 0, 0)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "hero": {
+      "bounds": [
+        20,
+        112,
+        280,
+        132
+      ],
+      "size": "48px",
+      "line": "44.16px",
+      "color": "rgb(249, 250, 251)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "headerInner": {
+      "bounds": [
+        12,
+        12,
+        296,
+        64
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(10, 10, 10, 0.25)",
+      "radius": "9999px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "24px",
+      "padding": "10px 16px",
+      "display": "flex",
+      "backdrop": "blur(12px) saturate(1.5)"
+    },
+    "nav": {
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "none",
+      "backdrop": "none"
+    },
+    "hamburger": true,
+    "pinned": [
+      [
+        "training",
+        2592,
+        "sticky"
+      ],
+      [
+        "ranks",
+        2736,
+        "sticky"
+      ],
+      [
+        "social",
+        3024,
+        "sticky"
+      ],
+      [
+        "",
+        864,
+        "static"
+      ],
+      [
+        "intelligence",
+        3744,
+        "sticky"
+      ],
+      [
+        "library",
+        3456,
+        "sticky"
+      ],
+      [
+        "",
+        2474,
+        "static"
+      ],
+      [
+        "download",
+        1080,
+        "sticky"
+      ]
+    ],
+    "lenis": true,
+    "media": []
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "reduced": true,
+    "docWidth": 390,
+    "docHeight": 23510,
+    "body": {
+      "bounds": [
+        0,
+        0,
+        390,
+        23510
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(0, 0, 0)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "hero": {
+      "bounds": [
+        20,
+        116,
+        350,
+        88
+      ],
+      "size": "48px",
+      "line": "44.16px",
+      "color": "rgb(249, 250, 251)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "headerInner": {
+      "bounds": [
+        12,
+        12,
+        366,
+        64
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(10, 10, 10, 0.25)",
+      "radius": "9999px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "24px",
+      "padding": "10px 16px",
+      "display": "flex",
+      "backdrop": "blur(12px) saturate(1.5)"
+    },
+    "nav": {
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "none",
+      "backdrop": "none"
+    },
+    "hamburger": true,
+    "pinned": [
+      [
+        "training",
+        3038,
+        "sticky"
+      ],
+      [
+        "ranks",
+        3207,
+        "sticky"
+      ],
+      [
+        "social",
+        3545,
+        "sticky"
+      ],
+      [
+        "",
+        747,
+        "static"
+      ],
+      [
+        "intelligence",
+        4389,
+        "sticky"
+      ],
+      [
+        "library",
+        4051,
+        "sticky"
+      ],
+      [
+        "",
+        2236,
+        "static"
+      ],
+      [
+        "download",
+        1266,
+        "sticky"
+      ]
+    ],
+    "lenis": false,
+    "media": []
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "reduced": true,
+    "docWidth": 1440,
+    "docHeight": 23095,
+    "body": {
+      "bounds": [
+        0,
+        0,
+        1440,
+        23095
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(0, 0, 0)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "hero": {
+      "bounds": [
+        208,
+        96,
+        1024,
+        192
+      ],
+      "size": "96px",
+      "line": "96px",
+      "color": "rgb(249, 250, 251)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "headerInner": {
+      "bounds": [
+        144,
+        16,
+        1152,
+        58
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(10, 10, 10, 0.25)",
+      "radius": "9999px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "24px",
+      "padding": "10px 20px",
+      "display": "flex",
+      "backdrop": "blur(12px) saturate(1.5)"
+    },
+    "nav": {
+      "bounds": [
+        496,
+        26,
+        470,
+        38
+      ],
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "border": "rgb(229, 231, 235)",
+      "shadow": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "display": "block",
+      "backdrop": "none"
+    },
+    "hamburger": false,
+    "pinned": [
+      [
+        "training",
+        3240,
+        "sticky"
+      ],
+      [
+        "ranks",
+        3420,
+        "sticky"
+      ],
+      [
+        "social",
+        3780,
+        "sticky"
+      ],
+      [
+        "",
+        831,
+        "static"
+      ],
+      [
+        "intelligence",
+        4680,
+        "sticky"
+      ],
+      [
+        "library",
+        4320,
+        "sticky"
+      ],
+      [
+        "",
+        956,
+        "static"
+      ],
+      [
+        "download",
+        1350,
+        "sticky"
+      ]
+    ],
+    "lenis": false,
+    "media": []
+  }
+]

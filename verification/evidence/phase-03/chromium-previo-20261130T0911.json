@@ -1,0 +1,860 @@
+{
+  "at": "2026-11-30T09:11:31.455Z",
+  "engine": "Chromium",
+  "version": "156.0.8078.4",
+  "views": [
+    {
+      "width": 1440,
+      "height": 900,
+      "errors": [],
+      "chapters": [
+        {
+          "id": ".scene",
+          "center": {
+            "y": 1170,
+            "progress": 0.5,
+            "transform": "matrix(1.06, 0, 0, 1.06, -129.594, 204.3)",
+            "opacity": [
+              "1",
+              "0"
+            ],
+            "x": 582.630615234375,
+            "top": 190.1484375,
+            "w": 274.73870849609375,
+            "h": 500.0218505859375,
+            "pin": "sticky",
+            "mask": "none",
+            "vars": "--front-transform: translate3d(calc(-50% - 0px), 204.3px, 0) rotateZ(0deg) rotateY(0deg) scale(1.06); --back-transform: translate3d(calc(-50% + 6px), 207.3px, -12px) rotateZ(0deg) rotateY(0deg) scale(1.06); --intro-y: -120px; --intro-alpha: 0; --spec-alpha: 0; --color-alpha: 1; --phase-a: 1; --phase-b: 0; --exit-clip: none; --exit-alpha: 1;",
+            "scrollWidth": 1440
+          },
+          "reverse": true
+        },
+        {
+          "id": "#pausa-cafe",
+          "center": {
+            "y": 4500,
+            "progress": 0.5,
+            "transform": "matrix3d(0.987357, 0.0871557, -0.132405, 0, -0.0863825, 0.996195, 0.0115839, 0, 0.13291, 0, 0.991128, 0, -16.7373, 13.9855, 15.204, 1)",
+            "opacity": [
+              "0",
+              "1",
+              "0"
+            ],
+            "x": 946.8809814453125,
+            "top": 232.89816284179688,
+            "w": 298.927734375,
+            "h": 403.3706970214844,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 380svh; --wash: 1.0000; --build: 0.3801; --mask: 0.0000;",
+            "scrollWidth": 1440
+          },
+          "reverse": true
+        },
+        {
+          "id": "#error-404",
+          "center": {
+            "y": 8100,
+            "progress": 0.5,
+            "transform": "matrix3d(0.997766, -0.0348995, 0.05697, 0, 0.0348427, 0.999391, 0.00198944, 0, -0.0570047, 0, 0.998374, 0, 0, 0, 0, 1)",
+            "opacity": [
+              "0",
+              "1",
+              "0"
+            ],
+            "x": 836.352294921875,
+            "top": 225.5491943359375,
+            "w": 331.6507568359375,
+            "h": 508.1553955078125,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 420svh; --turn: -3.2679; --land: 1.0000; --travel: 0.3226; --mask: 0.0000;",
+            "scrollWidth": 1440
+          },
+          "reverse": true
+        },
+        {
+          "id": "#metodo",
+          "center": {
+            "y": 13076,
+            "progress": 0.4999545304232804,
+            "transform": "matrix(1, 0, 0, 1, -496, 0)",
+            "opacity": [],
+            "x": 224,
+            "top": 207,
+            "w": 992,
+            "h": 648,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 520svh; --dock: 1.0000; --brief: 1.0000; --sent: 1.0000; --wait: 0.5023; --review: 0.0000; --result: 0.0000; --mask: 0.0000;",
+            "text": "Brief¿Cómo presentar una cafetería de barrio y su oferta de desayuno?Revisión humanaAplicaciónUna identidad y un cartel para una cafetería ficticia.",
+            "scrollWidth": 1440
+          },
+          "reverse": true
+        },
+        {
+          "id": "#archivo",
+          "center": {
+            "y": 17576,
+            "progress": 0.4999497441520468,
+            "transform": "matrix(0.94, 0, 0, 0.94, -162, -237.93)",
+            "opacity": [],
+            "x": 596.516845703125,
+            "top": 226.34609985351562,
+            "w": 304.55999755859375,
+            "h": 447.3078308105469,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 480svh; --open: 1.0000; --detail: 1.0000; --expand: 0.0000; --mask: 0.0000;",
+            "scrollWidth": 1440
+          },
+          "reverse": true
+        },
+        {
+          "id": "#perfil",
+          "center": {
+            "y": 21163,
+            "progress": 0.5010069444444445,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacity": [],
+            "x": 656,
+            "top": 237.75,
+            "w": 128,
+            "h": 128,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 150svh; --arrive: 1.0000; --call: 0.9914; --mask: 0.0000;",
+            "scrollWidth": 1440
+          },
+          "reverse": true
+        }
+      ],
+      "reload": 0.6100074404761905,
+      "resized": 0.6100227642878294,
+      "back": 0.5,
+      "wheelDelta": 359,
+      "anchorDetail": {
+        "hash": "#proceso",
+        "st": null,
+        "y": 840,
+        "anchor": {
+          "x": 0,
+          "y": 96,
+          "width": 0,
+          "height": 0,
+          "top": 96,
+          "right": 0,
+          "bottom": 96,
+          "left": 0
+        },
+        "kind": "back_forward"
+      },
+      "anchor": 0.358974358974359,
+      "reducedChapter": true,
+      "reduce": true,
+      "html": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "chapters": [
+        {
+          "id": ".scene",
+          "center": {
+            "y": 1097,
+            "progress": 0.5,
+            "transform": "matrix(1.19, 0, 0, 1.19, -101.398, 143.48)",
+            "opacity": [
+              "1",
+              "0"
+            ],
+            "x": 74.33585357666016,
+            "top": 108.41754150390625,
+            "w": 241.32830810546875,
+            "h": 439.2030029296875,
+            "pin": "sticky",
+            "mask": "none",
+            "vars": "--front-transform: translate3d(calc(-50% - 0px), 143.48000000000002px, 0) rotateZ(0deg) rotateY(0deg) scale(1.19); --back-transform: translate3d(calc(-50% + 6px), 146.48000000000002px, -12px) rotateZ(0deg) rotateY(0deg) scale(1.19); --intro-y: -120px; --intro-alpha: 0; --spec-alpha: 0; --color-alpha: 1; --phase-a: 1; --phase-b: 0; --exit-clip: none; --exit-alpha: 1;",
+            "scrollWidth": 390
+          },
+          "reverse": true
+        },
+        {
+          "id": "#pausa-cafe",
+          "center": {
+            "y": 4220,
+            "progress": 0.5000462865002115,
+            "transform": "matrix3d(0.987362, 0.0871557, -0.132367, 0, -0.0863829, 0.996195, 0.0115806, 0, 0.132872, 0, 0.991133, 0, -11.5292, 9.56603, 15.208, 1)",
+            "opacity": [
+              "0",
+              "1",
+              "0"
+            ],
+            "x": 107.98812866210938,
+            "top": 176.55113220214844,
+            "w": 208.335205078125,
+            "h": 276.12158203125,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 380svh; --wash: 1.0000; --build: 0.3802; --mask: 0.0000;",
+            "scrollWidth": 390
+          },
+          "reverse": true
+        },
+        {
+          "id": "#error-404",
+          "center": {
+            "y": 7596,
+            "progress": 0.49997107552758235,
+            "transform": "matrix3d(0.997766, -0.0348995, 0.0569595, 0, 0.0348428, 0.999391, 0.00198907, 0, -0.0569942, 0, 0.998375, 0, 0, 0, 0, 1)",
+            "opacity": [
+              "0",
+              "1",
+              "0"
+            ],
+            "x": 62.47457504272461,
+            "top": 373.5462646484375,
+            "w": 266.8177795410156,
+            "h": 406.759521484375,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 420svh; --turn: -3.2673; --land: 1.0000; --travel: 0.3225; --mask: 0.0000;",
+            "scrollWidth": 390
+          },
+          "reverse": true
+        },
+        {
+          "id": "#metodo",
+          "center": {
+            "y": 12173,
+            "progress": 0.5000881523272215,
+            "transform": "matrix(1, 0, 0, 1, -179, 0)",
+            "opacity": [],
+            "x": 16,
+            "top": 185.703125,
+            "w": 358,
+            "h": 616.109375,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 520svh; --dock: 1.0000; --brief: 1.0000; --sent: 1.0000; --wait: 0.4956; --review: 0.0000; --result: 0.0000; --mask: 0.0000;",
+            "text": "Brief¿Cómo presentar una cafetería de barrio y su oferta de desayuno?Revisión humanaAplicaciónUna identidad y un cartel para una cafetería ficticia.",
+            "scrollWidth": 390
+          },
+          "reverse": true
+        },
+        {
+          "id": "#archivo",
+          "center": {
+            "y": 16392,
+            "progress": 0.499848963205488,
+            "transform": "matrix(0.94, 0, 0, 0.94, -126.75, -198.32)",
+            "opacity": [],
+            "x": 75.8550033569336,
+            "top": 201.8132781982422,
+            "w": 238.28997802734375,
+            "h": 372.8421630859375,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 480svh; --open: 1.0000; --detail: 1.0000; --expand: 0.0000; --mask: 0.0000;",
+            "scrollWidth": 390
+          },
+          "reverse": true
+        },
+        {
+          "id": "#perfil",
+          "center": {
+            "y": 20418,
+            "progress": 0.49911137440758296,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacity": [],
+            "x": 159,
+            "top": 272.5625,
+            "w": 72,
+            "h": 72,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 150svh; --arrive: 1.0000; --call: 0.9908; --mask: 0.0000;",
+            "scrollWidth": 390
+          },
+          "reverse": true
+        }
+      ],
+      "reload": 0.6101022566995769,
+      "resized": 0.6099518618714195,
+      "back": 0.5000462865002115,
+      "touchDelta": 315,
+      "carousel": 303,
+      "anchorDetail": {
+        "hash": "#proceso",
+        "st": null,
+        "y": 782,
+        "anchor": {
+          "x": 0,
+          "y": 95.75,
+          "width": 0,
+          "height": 0,
+          "top": 95.75,
+          "right": 0,
+          "bottom": 95.75,
+          "left": 0
+        },
+        "kind": "back_forward"
+      },
+      "anchor": 0.35642661804922515,
+      "reducedChapter": true,
+      "reduce": true,
+      "html": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "errors": [],
+      "chapters": [
+        {
+          "id": ".scene",
+          "center": {
+            "y": 1404,
+            "progress": 0.5,
+            "transform": "matrix(1.06, 0, 0, 1.06, -136, 245.16)",
+            "opacity": [
+              "1",
+              "0"
+            ],
+            "x": 815.8400268554688,
+            "top": 230.30908203125,
+            "w": 288.32000732421875,
+            "h": 524.7330932617188,
+            "pin": "sticky",
+            "mask": "none",
+            "vars": "--front-transform: translate3d(calc(-50% - 0px), 245.15999999999997px, 0) rotateZ(0deg) rotateY(0deg) scale(1.06); --back-transform: translate3d(calc(-50% + 6px), 248.15999999999997px, -12px) rotateZ(0deg) rotateY(0deg) scale(1.06); --intro-y: -120px; --intro-alpha: 0; --spec-alpha: 0; --color-alpha: 1; --phase-a: 1; --phase-b: 0; --exit-clip: none; --exit-alpha: 1;",
+            "scrollWidth": 1920
+          },
+          "reverse": true
+        },
+        {
+          "id": "#pausa-cafe",
+          "center": {
+            "y": 5400,
+            "progress": 0.5,
+            "transform": "matrix3d(0.987357, 0.0871557, -0.132405, 0, -0.0863825, 0.996195, 0.0115839, 0, 0.13291, 0, 0.991128, 0, -20.0848, 16.8268, 15.204, 1)",
+            "opacity": [
+              "0",
+              "1",
+              "0"
+            ],
+            "x": 1266.610107421875,
+            "top": 281.13189697265625,
+            "w": 357.8052978515625,
+            "h": 485.18963623046875,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 380svh; --wash: 1.0000; --build: 0.3801; --mask: 0.0000;",
+            "scrollWidth": 1920
+          },
+          "reverse": true
+        },
+        {
+          "id": "#error-404",
+          "center": {
+            "y": 9720,
+            "progress": 0.5,
+            "transform": "matrix3d(0.997766, -0.0348995, 0.05697, 0, 0.0348427, 0.999391, 0.00198944, 0, -0.0570047, 0, 0.998374, 0, 0, 0, 0, 1)",
+            "opacity": [
+              "0",
+              "1",
+              "0"
+            ],
+            "x": 1154.9228515625,
+            "top": 297.5791931152344,
+            "w": 362.2236328125,
+            "h": 555.9599609375,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 420svh; --turn: -3.2679; --land: 1.0000; --travel: 0.3226; --mask: 0.0000;",
+            "scrollWidth": 1920
+          },
+          "reverse": true
+        },
+        {
+          "id": "#metodo",
+          "center": {
+            "y": 15585,
+            "progress": 0.49992077270723106,
+            "transform": "matrix(1, 0, 0, 1, -496, 0)",
+            "opacity": [],
+            "x": 464,
+            "top": 248.40625,
+            "w": 992,
+            "h": 777.59375,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 520svh; --dock: 1.0000; --brief: 1.0000; --sent: 1.0000; --wait: 0.5040; --review: 0.0000; --result: 0.0000; --mask: 0.0000;",
+            "text": "Brief¿Cómo presentar una cafetería de barrio y su oferta de desayuno?Revisión humanaAplicaciónUna identidad y un cartel para una cafetería ficticia.",
+            "scrollWidth": 1920
+          },
+          "reverse": true
+        },
+        {
+          "id": "#archivo",
+          "center": {
+            "y": 20985,
+            "progress": 0.4999124329922027,
+            "transform": "matrix(0.94, 0, 0, 0.94, -176, -254.32)",
+            "opacity": [],
+            "x": 832.9506225585938,
+            "top": 300.93890380859375,
+            "w": 330.87994384765625,
+            "h": 478.1221923828125,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 480svh; --open: 1.0000; --detail: 1.0000; --expand: 0.0000; --mask: 0.0000;",
+            "scrollWidth": 1920
+          },
+          "reverse": true
+        },
+        {
+          "id": "#perfil",
+          "center": {
+            "y": 25182,
+            "progress": 0.5001446759259259,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacity": [],
+            "x": 896,
+            "top": 316.546875,
+            "w": 128,
+            "h": 128,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 150svh; --arrive: 1.0000; --call: 0.9911; --mask: 0.0000;",
+            "scrollWidth": 1920
+          },
+          "reverse": true
+        }
+      ],
+      "reduce": true,
+      "html": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "errors": [],
+      "chapters": [
+        {
+          "id": ".scene",
+          "center": {
+            "y": 936,
+            "progress": 0.5,
+            "transform": "matrix(1.03103, 0, 0, 1.03103, -115.195, 163.44)",
+            "opacity": [
+              "1",
+              "0"
+            ],
+            "x": 521.2305908203125,
+            "top": 156.93539428710938,
+            "w": 237.53875732421875,
+            "h": 432.3060607910156,
+            "pin": "sticky",
+            "mask": "none",
+            "vars": "--front-transform: translate3d(calc(-50% - 0px), 163.44px, 0) rotateZ(0deg) rotateY(0deg) scale(1.0310262529832936); --back-transform: translate3d(calc(-50% + 6px), 166.44px, -12px) rotateZ(0deg) rotateY(0deg) scale(1.0310262529832936); --intro-y: -120px; --intro-alpha: 0; --spec-alpha: 0; --color-alpha: 1; --phase-a: 1; --phase-b: 0; --exit-clip: none; --exit-alpha: 1;",
+            "scrollWidth": 1280
+          },
+          "reverse": true
+        },
+        {
+          "id": "#pausa-cafe",
+          "center": {
+            "y": 3600,
+            "progress": 0.5,
+            "transform": "matrix3d(0.987357, 0.0871557, -0.132405, 0, -0.0863825, 0.996195, 0.0115839, 0, 0.13291, 0, 0.991128, 0, -13.3898, 11.1448, 15.204, 1)",
+            "opacity": [
+              "0",
+              "1",
+              "0"
+            ],
+            "x": 844.6947021484375,
+            "top": 184.4036407470703,
+            "w": 239.720703125,
+            "h": 321.55487060546875,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 380svh; --wash: 1.0000; --build: 0.3801; --mask: 0.0000;",
+            "scrollWidth": 1280
+          },
+          "reverse": true
+        },
+        {
+          "id": "#error-404",
+          "center": {
+            "y": 6480,
+            "progress": 0.5,
+            "transform": "matrix3d(0.997766, -0.0348995, 0.05697, 0, 0.0348427, 0.999391, 0.00198944, 0, -0.0570047, 0, 0.998374, 0, 0, 0, 0, 1)",
+            "opacity": [
+              "0",
+              "1",
+              "0"
+            ],
+            "x": 757.8643798828125,
+            "top": 181.85165405273438,
+            "w": 265.23638916015625,
+            "h": 404.2865295410156,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 420svh; --turn: -3.2679; --land: 1.0000; --travel: 0.3226; --mask: 0.0000;",
+            "scrollWidth": 1280
+          },
+          "reverse": true
+        },
+        {
+          "id": "#metodo",
+          "center": {
+            "y": 10516,
+            "progress": 0.49986049107142855,
+            "transform": "matrix(1, 0, 0, 1, -467.195, 0)",
+            "opacity": [],
+            "x": 172.8046875,
+            "top": 165.609375,
+            "w": 934.390625,
+            "h": 518.390625,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 520svh; --dock: 1.0000; --brief: 1.0000; --sent: 1.0000; --wait: 0.5070; --review: 0.0000; --result: 0.0000; --mask: 0.0000;",
+            "text": "Brief¿Cómo presentar una cafetería de barrio y su oferta de desayuno?Revisión humanaAplicaciónUna identidad y un cartel para una cafetería ficticia.",
+            "scrollWidth": 1280
+          },
+          "reverse": true
+        },
+        {
+          "id": "#archivo",
+          "center": {
+            "y": 14116,
+            "progress": 0.49984580592105265,
+            "transform": "matrix(0.94, 0, 0, 0.94, -129.594, -201.477)",
+            "opacity": [],
+            "x": 543.775634765625,
+            "top": 170.61203002929688,
+            "w": 243.63623046875,
+            "h": 378.7759094238281,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 480svh; --open: 1.0000; --detail: 1.0000; --expand: 0.0000; --mask: 0.0000;",
+            "scrollWidth": 1280
+          },
+          "reverse": true
+        },
+        {
+          "id": "#perfil",
+          "center": {
+            "y": 17074,
+            "progress": 0.4987847222222222,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacity": [],
+            "x": 582.40625,
+            "top": 167.265625,
+            "w": 115.1875,
+            "h": 115.1875,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 150svh; --arrive: 1.0000; --call: 0.9907; --mask: 0.0000;",
+            "scrollWidth": 1280
+          },
+          "reverse": true
+        }
+      ],
+      "reduce": true,
+      "html": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "errors": [],
+      "chapters": [
+        {
+          "id": ".scene",
+          "center": {
+            "y": 1331,
+            "progress": 0.5,
+            "transform": "matrix(1.19, 0, 0, 1.19, -104, 174.08)",
+            "opacity": [
+              "1",
+              "0"
+            ],
+            "x": 260.239990234375,
+            "top": 138.11805725097656,
+            "w": 247.52001953125,
+            "h": 450.4708251953125,
+            "pin": "sticky",
+            "mask": "none",
+            "vars": "--front-transform: translate3d(calc(-50% - 0px), 174.08000000000004px, 0) rotateZ(0deg) rotateY(0deg) scale(1.19); --back-transform: translate3d(calc(-50% + 6px), 177.08000000000004px, -12px) rotateZ(0deg) rotateY(0deg) scale(1.19); --intro-y: -120px; --intro-alpha: 0; --spec-alpha: 0; --color-alpha: 1; --phase-a: 1; --phase-b: 0; --exit-clip: none; --exit-alpha: 1;",
+            "scrollWidth": 768
+          },
+          "reverse": true
+        },
+        {
+          "id": "#pausa-cafe",
+          "center": {
+            "y": 5120,
+            "progress": 0.5000381496337635,
+            "transform": "matrix3d(0.987362, 0.0871557, -0.132367, 0, -0.0863829, 0.996195, 0.0115806, 0, 0.132872, 0, 0.991133, 0, -10.7894, 8.9379, 15.208, 1)",
+            "opacity": [
+              "0",
+              "1",
+              "0"
+            ],
+            "x": 363.3876953125,
+            "top": 231.01858520507812,
+            "w": 193.52703857421875,
+            "h": 258.0236511230469,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 380svh; --wash: 1.0000; --build: 0.3802; --mask: 0.0000;",
+            "scrollWidth": 768
+          },
+          "reverse": true
+        },
+        {
+          "id": "#error-404",
+          "center": {
+            "y": 9216,
+            "progress": 0.49997615959719255,
+            "transform": "matrix3d(0.997766, -0.0348995, 0.0569613, 0, 0.0348428, 0.999391, 0.00198913, 0, -0.056996, 0, 0.998374, 0, 0, 0, 0, 1)",
+            "opacity": [
+              "0",
+              "1",
+              "0"
+            ],
+            "x": 228.89242553710938,
+            "top": 460.5839538574219,
+            "w": 312.6252746582031,
+            "h": 478.3982238769531,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 420svh; --turn: -3.2674; --land: 1.0000; --travel: 0.3225; --mask: 0.0000;",
+            "scrollWidth": 768
+          },
+          "reverse": true
+        },
+        {
+          "id": "#metodo",
+          "center": {
+            "y": 14729,
+            "progress": 0.5000290630086026,
+            "transform": "matrix(1, 0, 0, 1, -368, 0)",
+            "opacity": [],
+            "x": 16,
+            "top": 225.296875,
+            "w": 736,
+            "h": 747.515625,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 520svh; --dock: 1.0000; --brief: 1.0000; --sent: 1.0000; --wait: 0.4985; --review: 0.0000; --result: 0.0000; --mask: 0.0000;",
+            "text": "Brief¿Cómo presentar una cafetería de barrio y su oferta de desayuno?Revisión humanaAplicaciónUna identidad y un cartel para una cafetería ficticia.",
+            "scrollWidth": 768
+          },
+          "reverse": true
+        },
+        {
+          "id": "#archivo",
+          "center": {
+            "y": 19849,
+            "progress": 0.5000843292212799,
+            "transform": "matrix(0.94, 0, 0, 0.94, -176, -254.32)",
+            "opacity": [],
+            "x": 218.55999755859375,
+            "top": 231.97015380859375,
+            "w": 330.8800048828125,
+            "h": 478.1221923828125,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 480svh; --open: 1.0000; --detail: 1.0000; --expand: 0.0000; --mask: 0.0000;",
+            "scrollWidth": 768
+          },
+          "reverse": true
+        },
+        {
+          "id": "#perfil",
+          "center": {
+            "y": 23740,
+            "progress": 0.500579833984375,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacity": [],
+            "x": 348,
+            "top": 351.96875,
+            "w": 72,
+            "h": 72,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 150svh; --arrive: 1.0000; --call: 0.9913; --mask: 0.0000;",
+            "scrollWidth": 768
+          },
+          "reverse": true
+        }
+      ],
+      "reduce": true,
+      "html": true
+    },
+    {
+      "width": 320,
+      "height": 720,
+      "errors": [],
+      "chapters": [
+        {
+          "id": ".scene",
+          "center": {
+            "y": 936,
+            "progress": 0.5,
+            "transform": "matrix(1.19, 0, 0, 1.19, -84, 122.4)",
+            "opacity": [
+              "1",
+              "0"
+            ],
+            "x": 60.03999328613281,
+            "top": 93.35372924804688,
+            "w": 199.9199981689453,
+            "h": 363.842529296875,
+            "pin": "sticky",
+            "mask": "none",
+            "vars": "--front-transform: translate3d(calc(-50% - 0px), 122.39999999999998px, 0) rotateZ(0deg) rotateY(0deg) scale(1.19); --back-transform: translate3d(calc(-50% + 6px), 125.39999999999998px, -12px) rotateZ(0deg) rotateY(0deg) scale(1.19); --intro-y: -120px; --intro-alpha: 0; --spec-alpha: 0; --color-alpha: 1; --phase-a: 1; --phase-b: 0; --exit-clip: none; --exit-alpha: 1;",
+            "scrollWidth": 320
+          },
+          "reverse": true
+        },
+        {
+          "id": "#pausa-cafe",
+          "center": {
+            "y": 3600,
+            "progress": 0.5,
+            "transform": "matrix3d(0.987357, 0.0871557, -0.132405, 0, -0.0863825, 0.996195, 0.0115839, 0, 0.13291, 0, 0.991128, 0, -9.46122, 7.81074, 15.204, 1)",
+            "opacity": [
+              "0",
+              "1",
+              "0"
+            ],
+            "x": 88.82470703125,
+            "top": 154.8209228515625,
+            "w": 170.90399169921875,
+            "h": 225.50701904296875,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 380svh; --wash: 1.0000; --build: 0.3801; --mask: 0.0000;",
+            "scrollWidth": 320
+          },
+          "reverse": true
+        },
+        {
+          "id": "#error-404",
+          "center": {
+            "y": 6480,
+            "progress": 0.5,
+            "transform": "matrix3d(0.997766, -0.0348995, 0.05697, 0, 0.0348427, 0.999391, 0.00198944, 0, -0.0570047, 0, 0.998374, 0, 0, 0, 0, 1)",
+            "opacity": [
+              "0",
+              "1",
+              "0"
+            ],
+            "x": 51.166873931884766,
+            "top": 326.5010681152344,
+            "w": 218.85528564453125,
+            "h": 331.7723693847656,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 420svh; --turn: -3.2679; --land: 1.0000; --travel: 0.3226; --mask: 0.0000;",
+            "scrollWidth": 320
+          },
+          "reverse": true
+        },
+        {
+          "id": "#metodo",
+          "center": {
+            "y": 10490,
+            "progress": 0.5000775049603174,
+            "transform": "matrix(1, 0, 0, 1, -144, 0)",
+            "opacity": [],
+            "x": 16,
+            "top": 158.40625,
+            "w": 288,
+            "h": 525.59375,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 520svh; --dock: 1.0000; --brief: 1.0000; --sent: 1.0000; --wait: 0.4961; --review: 0.0000; --result: 0.0000; --mask: 0.0000;",
+            "text": "Brief¿Cómo presentar una cafetería de barrio y su oferta de desayuno?Revisión humanaAplicaciónUna identidad y un cartel para una cafetería ficticia.",
+            "scrollWidth": 320
+          },
+          "reverse": true
+        },
+        {
+          "id": "#archivo",
+          "center": {
+            "y": 14090,
+            "progress": 0.500085663377193,
+            "transform": "matrix(0.94, 0, 0, 0.94, -104, -176.305)",
+            "opacity": [],
+            "x": 62.23999786376953,
+            "top": 165.46109008789062,
+            "w": 195.52001953125,
+            "h": 331.45281982421875,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 480svh; --open: 1.0000; --detail: 1.0000; --expand: 0.0000; --mask: 0.0000;",
+            "scrollWidth": 320
+          },
+          "reverse": true
+        },
+        {
+          "id": "#perfil",
+          "center": {
+            "y": 17624,
+            "progress": 0.5006076388888889,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacity": [],
+            "x": 124,
+            "top": 214.90625,
+            "w": 72,
+            "h": 72,
+            "pin": "sticky",
+            "mask": "inset(0%)",
+            "vars": "--span: 150svh; --arrive: 1.0000; --call: 0.9913; --mask: 0.0000;",
+            "scrollWidth": 320
+          },
+          "reverse": true
+        }
+      ],
+      "reduce": true,
+      "html": true
+    }
+  ],
+  "publicFiles": [
+    "_astro",
+    "index.html",
+    "licenses",
+    "trabajos",
+    "trabajos/calculated-motion",
+    "trabajos/error-404",
+    "trabajos/estrategia",
+    "trabajos/identidad-dg",
+    "trabajos/pausa-cafe",
+    "trabajos/videocurriculum",
+    "trabajos/videocurriculum/index.html",
+    "trabajos/pausa-cafe/index.html",
+    "trabajos/identidad-dg/index.html",
+    "trabajos/estrategia/index.html",
+    "trabajos/error-404/index.html",
+    "trabajos/calculated-motion/index.html",
+    "licenses/dm-sans.txt",
+    "licenses/inter.txt",
+    "licenses/lenis.txt",
+    "_astro/Base.C-IZEFzn.css",
+    "_astro/dg-mark.DEJhL4QL.webp",
+    "_astro/dm-sans-latin-ext-wght-normal.BOFOeGcA.woff2",
+    "_astro/dm-sans-latin-wght-normal.Xz1IZZA0.woff2",
+    "_astro/index.D9e9lz9B.css",
+    "_astro/index.astro_astro_type_script_index_0_lang.DQd-e5Q8.js",
+    "_astro/inter-cyrillic-ext-wght-normal.BOeWTOD4.woff2",
+    "_astro/inter-cyrillic-wght-normal.DqGufNeO.woff2",
+    "_astro/inter-greek-ext-wght-normal.DlzME5K_.woff2",
+    "_astro/inter-greek-wght-normal.CkhJZR-_.woff2",
+    "_astro/inter-latin-ext-wght-normal.DO1Apj_S.woff2",
+    "_astro/inter-latin-wght-normal.Dx4kXJAl.woff2",
+    "_astro/inter-vietnamese-wght-normal.CBcvBZtf.woff2"
+  ]
+}

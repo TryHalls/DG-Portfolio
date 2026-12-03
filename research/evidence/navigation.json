@@ -1,0 +1,38 @@
+{
+  "links": [
+    [
+      "",
+      "/es"
+    ],
+    [
+      "Inicio",
+      "/es"
+    ],
+    [
+      "Artículos",
+      "/es/articulos"
+    ],
+    [
+      "Soporte",
+      "/es/soporte"
+    ],
+    [
+      "Nosotros",
+      "/es/quienes-somos"
+    ],
+    [
+      "Empleo",
+      "/es/empleo"
+    ],
+    [
+      "Descargar",
+      "/download"
+    ]
+  ],
+  "forward": [
+    "https://symmetry.club/es/quienes-somos",
+    "Symmetry: app de gimnasio gratis con rutinas creadas por IA",
+    true
+  ],
+  "back": "https://symmetry.club/es"
+}

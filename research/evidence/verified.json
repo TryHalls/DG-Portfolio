@@ -1,0 +1,22 @@
+[
+  {
+    "label": "1440x900",
+    "width": 1440,
+    "height": 900,
+    "duration": 110,
+    "decoded": 11,
+    "bytes": 18886640,
+    "samples": 32,
+    "shots": 25
+  },
+  {
+    "label": "390x844",
+    "width": 390,
+    "height": 844,
+    "duration": 78.2,
+    "decoded": 17,
+    "bytes": 8579478,
+    "samples": 32,
+    "shots": 26
+  }
+]

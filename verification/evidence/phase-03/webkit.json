@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-30T17:17:10.766Z",
+  "engine": "WebKit",
+  "version": "27.2",
+  "views": [
+    {
+      "width": 1440,
+      "height": 900,
+      "errors": [],
+      "chapters": []
+    }
+  ],
+  "failure": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:4322/\", waiting until \"load\"\u001b[22m\n"
+}

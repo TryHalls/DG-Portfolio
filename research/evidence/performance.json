@@ -1,0 +1,3726 @@
+[
+  {
+    "date": "2026-11-27T10:36:43.897Z",
+    "viewport": [
+      1440,
+      900
+    ],
+    "initial": {
+      "nav": {
+        "name": "https://symmetry.club/es",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 2300.7000000476837,
+        "navigationId": 4232,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "h2",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "br",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.6000000238418579,
+        "domainLookupStart": 5.799999952316284,
+        "domainLookupEnd": 52.39999997615814,
+        "connectStart": 52.39999997615814,
+        "secureConnectionStart": 59.799999952316284,
+        "connectEnd": 155.20000004768372,
+        "requestStart": 155.79999995231628,
+        "responseStart": 388.10000002384186,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 388.10000002384186,
+        "responseEnd": 538.5,
+        "transferSize": 40791,
+        "encodedBodySize": 40491,
+        "decodedBodySize": 272132,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 2004,
+        "domContentLoadedEventStart": 2246.899999976158,
+        "domContentLoadedEventEnd": 2247.399999976158,
+        "domComplete": 2296.5,
+        "loadEventStart": 2296.7999999523163,
+        "loadEventEnd": 2300.7000000476837,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "probes": {
+        "paint": [
+          {
+            "t": 1780,
+            "d": 0,
+            "n": "first-paint"
+          },
+          {
+            "t": 1780,
+            "d": 0,
+            "n": "first-contentful-paint"
+          }
+        ],
+        "largest-contentful-paint": [
+          {
+            "t": 1780,
+            "d": 0,
+            "n": "",
+            "element": "H1"
+          }
+        ],
+        "longtask": [
+          {
+            "t": 826,
+            "d": 77,
+            "n": "self"
+          },
+          {
+            "t": 913.7000000476837,
+            "d": 528,
+            "n": "self"
+          },
+          {
+            "t": 1529.2000000476837,
+            "d": 58,
+            "n": "self"
+          },
+          {
+            "t": 2026.7999999523163,
+            "d": 227,
+            "n": "self"
+          },
+          {
+            "t": 2342.7000000476837,
+            "d": 67,
+            "n": "self"
+          },
+          {
+            "t": 2463.899999976158,
+            "d": 71,
+            "n": "self"
+          },
+          {
+            "t": 2957.399999976158,
+            "d": 201,
+            "n": "self"
+          },
+          {
+            "t": 3179,
+            "d": 76,
+            "n": "self"
+          },
+          {
+            "t": 3255.399999976158,
+            "d": 99,
+            "n": "self"
+          },
+          {
+            "t": 3418.600000023842,
+            "d": 114,
+            "n": "self"
+          },
+          {
+            "t": 3745.2000000476837,
+            "d": 307,
+            "n": "self"
+          }
+        ],
+        "layout-shift": [
+          {
+            "t": 1777.3999999761581,
+            "d": 0,
+            "n": "",
+            "v": 0.012119171217930168,
+            "input": false
+          }
+        ]
+      },
+      "resources": [
+        [
+          "script",
+          85240,
+          84940
+        ],
+        [
+          "link",
+          22045,
+          21745
+        ],
+        [
+          "other",
+          54220,
+          53920
+        ],
+        [
+          "other",
+          3066,
+          2766
+        ],
+        [
+          "other",
+          61538,
+          61238
+        ],
+        [
+          "other",
+          1394,
+          1094
+        ],
+        [
+          "other",
+          667,
+          367
+        ],
+        [
+          "other",
+          4189,
+          3889
+        ],
+        [
+          "other",
+          790,
+          490
+        ],
+        [
+          "other",
+          1365,
+          1065
+        ],
+        [
+          "other",
+          877,
+          577
+        ],
+        [
+          "other",
+          633,
+          333
+        ],
+        [
+          "other",
+          958,
+          658
+        ],
+        [
+          "other",
+          659,
+          359
+        ],
+        [
+          "img",
+          1826,
+          1526
+        ],
+        [
+          "img",
+          44244,
+          43944
+        ],
+        [
+          "img",
+          25582,
+          25282
+        ],
+        [
+          "img",
+          4466,
+          4166
+        ],
+        [
+          "img",
+          15989,
+          15689
+        ],
+        [
+          "img",
+          21952,
+          21652
+        ],
+        [
+          "img",
+          1506,
+          1206
+        ],
+        [
+          "img",
+          1294,
+          994
+        ],
+        [
+          "img",
+          1398,
+          1098
+        ],
+        [
+          "img",
+          2130,
+          1830
+        ],
+        [
+          "img",
+          1762,
+          1462
+        ],
+        [
+          "img",
+          1962,
+          1662
+        ],
+        [
+          "img",
+          1110,
+          810
+        ],
+        [
+          "img",
+          6638,
+          6338
+        ],
+        [
+          "img",
+          860,
+          560
+        ],
+        [
+          "img",
+          1790,
+          1490
+        ],
+        [
+          "img",
+          3488,
+          3188
+        ],
+        [
+          "img",
+          2952,
+          2652
+        ],
+        [
+          "img",
+          3524,
+          3224
+        ],
+        [
+          "img",
+          1002,
+          702
+        ],
+        [
+          "css",
+          10108,
+          9808
+        ],
+        [
+          "css",
+          10404,
+          10104
+        ],
+        [
+          "css",
+          15420,
+          15120
+        ],
+        [
+          "css",
+          633,
+          333
+        ],
+        [
+          "css",
+          1292,
+          992
+        ],
+        [
+          "css",
+          1222,
+          922
+        ],
+        [
+          "css",
+          1893,
+          1593
+        ],
+        [
+          "css",
+          1458,
+          1158
+        ],
+        [
+          "css",
+          451,
+          151
+        ],
+        [
+          "css",
+          603,
+          303
+        ],
+        [
+          "css",
+          835,
+          535
+        ],
+        [
+          "css",
+          1130,
+          830
+        ],
+        [
+          "css",
+          527,
+          227
+        ],
+        [
+          "css",
+          10432,
+          10132
+        ],
+        [
+          "css",
+          10376,
+          10076
+        ],
+        [
+          "css",
+          10444,
+          10144
+        ],
+        [
+          "css",
+          1868,
+          1568
+        ],
+        [
+          "css",
+          740,
+          440
+        ],
+        [
+          "css",
+          978,
+          678
+        ],
+        [
+          "css",
+          725,
+          425
+        ],
+        [
+          "css",
+          1293,
+          993
+        ],
+        [
+          "css",
+          1877,
+          1577
+        ],
+        [
+          "css",
+          1272,
+          972
+        ],
+        [
+          "css",
+          1180,
+          880
+        ],
+        [
+          "css",
+          1241,
+          941
+        ],
+        [
+          "css",
+          842,
+          542
+        ],
+        [
+          "css",
+          945,
+          645
+        ],
+        [
+          "css",
+          10188,
+          9888
+        ]
+      ],
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.4 Safari/537.36"
+    },
+    "intervals": [
+      116.69999999999982,
+      83.30000000000018,
+      183.30000000000018,
+      150,
+      133.29999999999927,
+      16.600000000000364,
+      250,
+      116.69999999999982,
+      150.10000000000036,
+      133.19999999999982,
+      100,
+      100.10000000000036,
+      83.29999999999927,
+      99.90000000000055,
+      100,
+      100,
+      133.39999999999964,
+      116.69999999999982,
+      133.20000000000073,
+      100.10000000000036,
+      116.59999999999854,
+      100,
+      16.700000000000728,
+      183.29999999999927,
+      83.40000000000146,
+      83.29999999999927,
+      83.29999999999927
+    ],
+    "end": {
+      "paint": [
+        {
+          "t": 1780,
+          "d": 0,
+          "n": "first-paint"
+        },
+        {
+          "t": 1780,
+          "d": 0,
+          "n": "first-contentful-paint"
+        }
+      ],
+      "largest-contentful-paint": [
+        {
+          "t": 1780,
+          "d": 0,
+          "n": "",
+          "element": "H1"
+        }
+      ],
+      "longtask": [
+        {
+          "t": 826,
+          "d": 77,
+          "n": "self"
+        },
+        {
+          "t": 913.7000000476837,
+          "d": 528,
+          "n": "self"
+        },
+        {
+          "t": 1529.2000000476837,
+          "d": 58,
+          "n": "self"
+        },
+        {
+          "t": 2026.7999999523163,
+          "d": 227,
+          "n": "self"
+        },
+        {
+          "t": 2342.7000000476837,
+          "d": 67,
+          "n": "self"
+        },
+        {
+          "t": 2463.899999976158,
+          "d": 71,
+          "n": "self"
+        },
+        {
+          "t": 2957.399999976158,
+          "d": 201,
+          "n": "self"
+        },
+        {
+          "t": 3179,
+          "d": 76,
+          "n": "self"
+        },
+        {
+          "t": 3255.399999976158,
+          "d": 99,
+          "n": "self"
+        },
+        {
+          "t": 3418.600000023842,
+          "d": 114,
+          "n": "self"
+        },
+        {
+          "t": 3745.2000000476837,
+          "d": 307,
+          "n": "self"
+        },
+        {
+          "t": 4759,
+          "d": 58,
+          "n": "self"
+        },
+        {
+          "t": 5582.399999976158,
+          "d": 90,
+          "n": "self"
+        },
+        {
+          "t": 5673.200000047684,
+          "d": 249,
+          "n": "self"
+        }
+      ],
+      "layout-shift": [
+        {
+          "t": 1777.3999999761581,
+          "d": 0,
+          "n": "",
+          "v": 0.012119171217930168,
+          "input": false
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-27T10:36:54.645Z",
+    "viewport": [
+      1440,
+      900
+    ],
+    "initial": {
+      "nav": {
+        "name": "https://symmetry.club/es",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 2476.9000000953674,
+        "navigationId": 2517,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "h2",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "br",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.30000007152557373,
+        "domainLookupStart": 9.900000095367432,
+        "domainLookupEnd": 525.5,
+        "connectStart": 525.5,
+        "secureConnectionStart": 554.8000000715256,
+        "connectEnd": 666.5,
+        "requestStart": 667.5,
+        "responseStart": 762.7000000476837,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 762.7000000476837,
+        "responseEnd": 895.7000000476837,
+        "transferSize": 40791,
+        "encodedBodySize": 40491,
+        "decodedBodySize": 272132,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 2251,
+        "domContentLoadedEventStart": 2454.3000000715256,
+        "domContentLoadedEventEnd": 2457.3000000715256,
+        "domComplete": 2475.9000000953674,
+        "loadEventStart": 2476.5,
+        "loadEventEnd": 2476.9000000953674,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "probes": {
+        "paint": [
+          {
+            "t": 1716,
+            "d": 0,
+            "n": "first-paint"
+          },
+          {
+            "t": 1716,
+            "d": 0,
+            "n": "first-contentful-paint"
+          }
+        ],
+        "largest-contentful-paint": [
+          {
+            "t": 1716,
+            "d": 0,
+            "n": "",
+            "element": "H1"
+          }
+        ],
+        "longtask": [
+          {
+            "t": 1207.9000000953674,
+            "d": 275,
+            "n": "self"
+          },
+          {
+            "t": 1489.9000000953674,
+            "d": 78,
+            "n": "self"
+          },
+          {
+            "t": 2245.100000023842,
+            "d": 218,
+            "n": "self"
+          },
+          {
+            "t": 2507.8000000715256,
+            "d": 73,
+            "n": "self"
+          },
+          {
+            "t": 3185.100000023842,
+            "d": 246,
+            "n": "self"
+          },
+          {
+            "t": 3457.5,
+            "d": 120,
+            "n": "self"
+          },
+          {
+            "t": 3577.600000023842,
+            "d": 163,
+            "n": "self"
+          },
+          {
+            "t": 3837.5,
+            "d": 159,
+            "n": "self"
+          },
+          {
+            "t": 4247.600000023842,
+            "d": 413,
+            "n": "self"
+          },
+          {
+            "t": 4773,
+            "d": 66,
+            "n": "self"
+          },
+          {
+            "t": 4846.900000095367,
+            "d": 222,
+            "n": "self"
+          }
+        ],
+        "layout-shift": [
+          {
+            "t": 1651.2000000476837,
+            "d": 0,
+            "n": "",
+            "v": 0.00022272942520790468,
+            "input": false
+          },
+          {
+            "t": 1974.2000000476837,
+            "d": 0,
+            "n": "",
+            "v": 0.011160504979263117,
+            "input": false
+          }
+        ]
+      },
+      "resources": [
+        [
+          "script",
+          85240,
+          84940
+        ],
+        [
+          "link",
+          22068,
+          21768
+        ],
+        [
+          "other",
+          54240,
+          53940
+        ],
+        [
+          "other",
+          3051,
+          2751
+        ],
+        [
+          "other",
+          61504,
+          61204
+        ],
+        [
+          "other",
+          1356,
+          1056
+        ],
+        [
+          "other",
+          667,
+          367
+        ],
+        [
+          "other",
+          4187,
+          3887
+        ],
+        [
+          "other",
+          790,
+          490
+        ],
+        [
+          "other",
+          1365,
+          1065
+        ],
+        [
+          "other",
+          844,
+          544
+        ],
+        [
+          "other",
+          633,
+          333
+        ],
+        [
+          "other",
+          958,
+          658
+        ],
+        [
+          "other",
+          659,
+          359
+        ],
+        [
+          "img",
+          1826,
+          1526
+        ],
+        [
+          "img",
+          44244,
+          43944
+        ],
+        [
+          "img",
+          25582,
+          25282
+        ],
+        [
+          "img",
+          4466,
+          4166
+        ],
+        [
+          "img",
+          15989,
+          15689
+        ],
+        [
+          "img",
+          21952,
+          21652
+        ],
+        [
+          "img",
+          1506,
+          1206
+        ],
+        [
+          "img",
+          1294,
+          994
+        ],
+        [
+          "img",
+          1398,
+          1098
+        ],
+        [
+          "img",
+          2130,
+          1830
+        ],
+        [
+          "img",
+          1762,
+          1462
+        ],
+        [
+          "img",
+          1962,
+          1662
+        ],
+        [
+          "img",
+          1110,
+          810
+        ],
+        [
+          "img",
+          6638,
+          6338
+        ],
+        [
+          "img",
+          860,
+          560
+        ],
+        [
+          "img",
+          1790,
+          1490
+        ],
+        [
+          "img",
+          3488,
+          3188
+        ],
+        [
+          "img",
+          2952,
+          2652
+        ],
+        [
+          "img",
+          3524,
+          3224
+        ],
+        [
+          "img",
+          1002,
+          702
+        ],
+        [
+          "css",
+          10108,
+          9808
+        ],
+        [
+          "css",
+          10404,
+          10104
+        ],
+        [
+          "css",
+          633,
+          333
+        ],
+        [
+          "css",
+          15420,
+          15120
+        ],
+        [
+          "css",
+          10432,
+          10132
+        ],
+        [
+          "css",
+          1292,
+          992
+        ],
+        [
+          "css",
+          1222,
+          922
+        ],
+        [
+          "css",
+          1893,
+          1593
+        ],
+        [
+          "css",
+          1420,
+          1120
+        ],
+        [
+          "css",
+          451,
+          151
+        ],
+        [
+          "css",
+          603,
+          303
+        ],
+        [
+          "css",
+          835,
+          535
+        ],
+        [
+          "css",
+          1130,
+          830
+        ],
+        [
+          "css",
+          527,
+          227
+        ],
+        [
+          "css",
+          10376,
+          10076
+        ],
+        [
+          "css",
+          10444,
+          10144
+        ],
+        [
+          "css",
+          1868,
+          1568
+        ],
+        [
+          "css",
+          740,
+          440
+        ],
+        [
+          "css",
+          978,
+          678
+        ],
+        [
+          "css",
+          725,
+          425
+        ],
+        [
+          "css",
+          1293,
+          993
+        ],
+        [
+          "css",
+          1853,
+          1553
+        ],
+        [
+          "css",
+          1243,
+          943
+        ],
+        [
+          "css",
+          1180,
+          880
+        ],
+        [
+          "css",
+          1241,
+          941
+        ],
+        [
+          "css",
+          842,
+          542
+        ],
+        [
+          "css",
+          945,
+          645
+        ],
+        [
+          "css",
+          10188,
+          9888
+        ]
+      ],
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.4 Safari/537.36"
+    },
+    "intervals": [
+      150,
+      116.69999999999982,
+      33.30000000000018,
+      266.60000000000036,
+      116.69999999999982,
+      16.699999999999818,
+      100.00000000000091,
+      216.59999999999854,
+      100.10000000000036,
+      200,
+      149.89999999999964,
+      133.40000000000146,
+      100,
+      66.59999999999854,
+      100.10000000000036,
+      83.30000000000109,
+      16.599999999998545,
+      100,
+      133.3000000000011,
+      100,
+      83.39999999999964,
+      16.600000000000364,
+      166.6999999999989,
+      83.30000000000109,
+      83.29999999999927,
+      83.39999999999964,
+      100,
+      99.90000000000146
+    ],
+    "end": {
+      "paint": [
+        {
+          "t": 1716,
+          "d": 0,
+          "n": "first-paint"
+        },
+        {
+          "t": 1716,
+          "d": 0,
+          "n": "first-contentful-paint"
+        }
+      ],
+      "largest-contentful-paint": [
+        {
+          "t": 1716,
+          "d": 0,
+          "n": "",
+          "element": "H1"
+        }
+      ],
+      "longtask": [
+        {
+          "t": 1207.9000000953674,
+          "d": 275,
+          "n": "self"
+        },
+        {
+          "t": 1489.9000000953674,
+          "d": 78,
+          "n": "self"
+        },
+        {
+          "t": 2245.100000023842,
+          "d": 218,
+          "n": "self"
+        },
+        {
+          "t": 2507.8000000715256,
+          "d": 73,
+          "n": "self"
+        },
+        {
+          "t": 3185.100000023842,
+          "d": 246,
+          "n": "self"
+        },
+        {
+          "t": 3457.5,
+          "d": 120,
+          "n": "self"
+        },
+        {
+          "t": 3577.600000023842,
+          "d": 163,
+          "n": "self"
+        },
+        {
+          "t": 3837.5,
+          "d": 159,
+          "n": "self"
+        },
+        {
+          "t": 4247.600000023842,
+          "d": 413,
+          "n": "self"
+        },
+        {
+          "t": 4773,
+          "d": 66,
+          "n": "self"
+        },
+        {
+          "t": 4846.900000095367,
+          "d": 222,
+          "n": "self"
+        },
+        {
+          "t": 5556.700000047684,
+          "d": 117,
+          "n": "self"
+        },
+        {
+          "t": 5948.700000047684,
+          "d": 300,
+          "n": "self"
+        },
+        {
+          "t": 6733.5,
+          "d": 127,
+          "n": "self"
+        }
+      ],
+      "layout-shift": [
+        {
+          "t": 1651.2000000476837,
+          "d": 0,
+          "n": "",
+          "v": 0.00022272942520790468,
+          "input": false
+        },
+        {
+          "t": 1974.2000000476837,
+          "d": 0,
+          "n": "",
+          "v": 0.011160504979263117,
+          "input": false
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-27T10:37:03.535Z",
+    "viewport": [
+      1440,
+      900
+    ],
+    "initial": {
+      "nav": {
+        "name": "https://symmetry.club/es",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 1634.8999999761581,
+        "navigationId": 9405,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "h2",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "br",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.19999992847442627,
+        "domainLookupStart": 5,
+        "domainLookupEnd": 45.199999928474426,
+        "connectStart": 45.199999928474426,
+        "secureConnectionStart": 50.5,
+        "connectEnd": 127.19999992847443,
+        "requestStart": 127.5,
+        "responseStart": 196.29999995231628,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 196.29999995231628,
+        "responseEnd": 385.7999999523163,
+        "transferSize": 40791,
+        "encodedBodySize": 40491,
+        "decodedBodySize": 272132,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 1329.8999999761581,
+        "domContentLoadedEventStart": 1633.6000000238419,
+        "domContentLoadedEventEnd": 1633.7999999523163,
+        "domComplete": 1633.7999999523163,
+        "loadEventStart": 1634.2999999523163,
+        "loadEventEnd": 1634.8999999761581,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "probes": {
+        "paint": [
+          {
+            "t": 1100,
+            "d": 0,
+            "n": "first-paint"
+          },
+          {
+            "t": 1100,
+            "d": 0,
+            "n": "first-contentful-paint"
+          }
+        ],
+        "largest-contentful-paint": [
+          {
+            "t": 1100,
+            "d": 0,
+            "n": "",
+            "element": "H1"
+          }
+        ],
+        "longtask": [
+          {
+            "t": 521.2999999523163,
+            "d": 389,
+            "n": "self"
+          },
+          {
+            "t": 1443.1999999284744,
+            "d": 192,
+            "n": "self"
+          },
+          {
+            "t": 1656.8999999761581,
+            "d": 53,
+            "n": "self"
+          },
+          {
+            "t": 1720.2999999523163,
+            "d": 99,
+            "n": "self"
+          },
+          {
+            "t": 2502.600000023842,
+            "d": 214,
+            "n": "self"
+          },
+          {
+            "t": 2757.100000023842,
+            "d": 100,
+            "n": "self"
+          },
+          {
+            "t": 2934.6999999284744,
+            "d": 217,
+            "n": "self"
+          },
+          {
+            "t": 3226.2999999523163,
+            "d": 230,
+            "n": "self"
+          },
+          {
+            "t": 3646.1999999284744,
+            "d": 56,
+            "n": "self"
+          }
+        ],
+        "layout-shift": [
+          {
+            "t": 1291.2999999523163,
+            "d": 0,
+            "n": "",
+            "v": 0.012119171217930168,
+            "input": false
+          }
+        ]
+      },
+      "resources": [
+        [
+          "script",
+          85205,
+          84905
+        ],
+        [
+          "link",
+          22057,
+          21757
+        ],
+        [
+          "other",
+          54167,
+          53867
+        ],
+        [
+          "other",
+          3066,
+          2766
+        ],
+        [
+          "other",
+          61485,
+          61185
+        ],
+        [
+          "other",
+          1356,
+          1056
+        ],
+        [
+          "other",
+          667,
+          367
+        ],
+        [
+          "other",
+          4203,
+          3903
+        ],
+        [
+          "other",
+          790,
+          490
+        ],
+        [
+          "other",
+          1365,
+          1065
+        ],
+        [
+          "other",
+          869,
+          569
+        ],
+        [
+          "other",
+          633,
+          333
+        ],
+        [
+          "other",
+          958,
+          658
+        ],
+        [
+          "other",
+          659,
+          359
+        ],
+        [
+          "img",
+          1826,
+          1526
+        ],
+        [
+          "img",
+          44244,
+          43944
+        ],
+        [
+          "img",
+          25582,
+          25282
+        ],
+        [
+          "img",
+          4466,
+          4166
+        ],
+        [
+          "img",
+          15989,
+          15689
+        ],
+        [
+          "img",
+          21952,
+          21652
+        ],
+        [
+          "img",
+          1506,
+          1206
+        ],
+        [
+          "img",
+          1294,
+          994
+        ],
+        [
+          "img",
+          1398,
+          1098
+        ],
+        [
+          "img",
+          2130,
+          1830
+        ],
+        [
+          "img",
+          1762,
+          1462
+        ],
+        [
+          "img",
+          1962,
+          1662
+        ],
+        [
+          "img",
+          1110,
+          810
+        ],
+        [
+          "img",
+          6638,
+          6338
+        ],
+        [
+          "img",
+          860,
+          560
+        ],
+        [
+          "img",
+          1752,
+          1452
+        ],
+        [
+          "img",
+          3488,
+          3188
+        ],
+        [
+          "img",
+          2952,
+          2652
+        ],
+        [
+          "img",
+          3524,
+          3224
+        ],
+        [
+          "img",
+          1002,
+          702
+        ],
+        [
+          "css",
+          10108,
+          9808
+        ],
+        [
+          "css",
+          10404,
+          10104
+        ],
+        [
+          "css",
+          15420,
+          15120
+        ],
+        [
+          "css",
+          0,
+          25282
+        ],
+        [
+          "css",
+          633,
+          333
+        ],
+        [
+          "css",
+          1292,
+          992
+        ],
+        [
+          "css",
+          1222,
+          922
+        ],
+        [
+          "css",
+          1893,
+          1593
+        ],
+        [
+          "css",
+          1458,
+          1158
+        ],
+        [
+          "css",
+          451,
+          151
+        ],
+        [
+          "css",
+          603,
+          303
+        ],
+        [
+          "css",
+          835,
+          535
+        ],
+        [
+          "css",
+          1130,
+          830
+        ],
+        [
+          "css",
+          527,
+          227
+        ],
+        [
+          "css",
+          10432,
+          10132
+        ],
+        [
+          "css",
+          10376,
+          10076
+        ],
+        [
+          "css",
+          10444,
+          10144
+        ],
+        [
+          "css",
+          1831,
+          1531
+        ],
+        [
+          "css",
+          740,
+          440
+        ],
+        [
+          "css",
+          978,
+          678
+        ],
+        [
+          "css",
+          725,
+          425
+        ],
+        [
+          "css",
+          1293,
+          993
+        ],
+        [
+          "css",
+          1864,
+          1564
+        ],
+        [
+          "css",
+          1243,
+          943
+        ],
+        [
+          "css",
+          1180,
+          880
+        ],
+        [
+          "css",
+          1241,
+          941
+        ],
+        [
+          "css",
+          842,
+          542
+        ],
+        [
+          "css",
+          945,
+          645
+        ],
+        [
+          "css",
+          10188,
+          9888
+        ]
+      ],
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.4 Safari/537.36"
+    },
+    "intervals": [
+      133.30000000000018,
+      166.59999999999945,
+      16.800000000000182,
+      66.5,
+      316.8000000000002,
+      166.59999999999945,
+      183.30000000000018,
+      400,
+      216.69999999999982,
+      216.60000000000036,
+      33.399999999999636,
+      233.30000000000018,
+      350,
+      116.69999999999982,
+      116.60000000000036,
+      83.30000000000018,
+      83.30000000000018,
+      83.29999999999927,
+      83.39999999999964
+    ],
+    "end": {
+      "paint": [
+        {
+          "t": 1100,
+          "d": 0,
+          "n": "first-paint"
+        },
+        {
+          "t": 1100,
+          "d": 0,
+          "n": "first-contentful-paint"
+        }
+      ],
+      "largest-contentful-paint": [
+        {
+          "t": 1100,
+          "d": 0,
+          "n": "",
+          "element": "H1"
+        }
+      ],
+      "longtask": [
+        {
+          "t": 521.2999999523163,
+          "d": 389,
+          "n": "self"
+        },
+        {
+          "t": 1443.1999999284744,
+          "d": 192,
+          "n": "self"
+        },
+        {
+          "t": 1656.8999999761581,
+          "d": 53,
+          "n": "self"
+        },
+        {
+          "t": 1720.2999999523163,
+          "d": 99,
+          "n": "self"
+        },
+        {
+          "t": 2502.600000023842,
+          "d": 214,
+          "n": "self"
+        },
+        {
+          "t": 2757.100000023842,
+          "d": 100,
+          "n": "self"
+        },
+        {
+          "t": 2934.6999999284744,
+          "d": 217,
+          "n": "self"
+        },
+        {
+          "t": 3226.2999999523163,
+          "d": 230,
+          "n": "self"
+        },
+        {
+          "t": 3646.1999999284744,
+          "d": 56,
+          "n": "self"
+        },
+        {
+          "t": 4850.199999928474,
+          "d": 202,
+          "n": "self"
+        },
+        {
+          "t": 5296.699999928474,
+          "d": 52,
+          "n": "self"
+        },
+        {
+          "t": 5510.199999928474,
+          "d": 60,
+          "n": "self"
+        },
+        {
+          "t": 5593.199999928474,
+          "d": 106,
+          "n": "self"
+        },
+        {
+          "t": 6052.100000023842,
+          "d": 72,
+          "n": "self"
+        }
+      ],
+      "layout-shift": [
+        {
+          "t": 1291.2999999523163,
+          "d": 0,
+          "n": "",
+          "v": 0.012119171217930168,
+          "input": false
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-27T10:37:12.884Z",
+    "viewport": [
+      390,
+      844
+    ],
+    "initial": {
+      "nav": {
+        "name": "https://symmetry.club/es",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 1634.9000000953674,
+        "navigationId": 6997,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "h2",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "br",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 2.3000000715255737,
+        "domainLookupStart": 13.900000095367432,
+        "domainLookupEnd": 81.60000002384186,
+        "connectStart": 81.60000002384186,
+        "secureConnectionStart": 92.70000004768372,
+        "connectEnd": 326.2000000476837,
+        "requestStart": 326.60000002384186,
+        "responseStart": 380.10000002384186,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 380.10000002384186,
+        "responseEnd": 445.7000000476837,
+        "transferSize": 40791,
+        "encodedBodySize": 40491,
+        "decodedBodySize": 272132,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 675.2000000476837,
+        "domContentLoadedEventStart": 1630.1000000238419,
+        "domContentLoadedEventEnd": 1632.4000000953674,
+        "domComplete": 1632.6000000238419,
+        "loadEventStart": 1634.2000000476837,
+        "loadEventEnd": 1634.9000000953674,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "low"
+        }
+      },
+      "probes": {
+        "paint": [
+          {
+            "t": 1272,
+            "d": 0,
+            "n": "first-paint"
+          },
+          {
+            "t": 1272,
+            "d": 0,
+            "n": "first-contentful-paint"
+          }
+        ],
+        "largest-contentful-paint": [
+          {
+            "t": 1272,
+            "d": 0,
+            "n": "",
+            "element": "H1"
+          }
+        ],
+        "longtask": [
+          {
+            "t": 675.5,
+            "d": 450,
+            "n": "self"
+          },
+          {
+            "t": 1508.6000000238419,
+            "d": 128,
+            "n": "self"
+          },
+          {
+            "t": 1688.6000000238419,
+            "d": 63,
+            "n": "self"
+          },
+          {
+            "t": 2275.2000000476837,
+            "d": 183,
+            "n": "self"
+          },
+          {
+            "t": 2469.8000000715256,
+            "d": 277,
+            "n": "self"
+          },
+          {
+            "t": 2866.7000000476837,
+            "d": 143,
+            "n": "self"
+          },
+          {
+            "t": 3070.9000000953674,
+            "d": 159,
+            "n": "self"
+          },
+          {
+            "t": 3554.8000000715256,
+            "d": 85,
+            "n": "self"
+          },
+          {
+            "t": 3715,
+            "d": 65,
+            "n": "self"
+          }
+        ],
+        "layout-shift": [
+          {
+            "t": 1412.1000000238419,
+            "d": 0,
+            "n": "",
+            "v": 0.023904881533865607,
+            "input": true
+          }
+        ]
+      },
+      "resources": [
+        [
+          "script",
+          85205,
+          84905
+        ],
+        [
+          "link",
+          22068,
+          21768
+        ],
+        [
+          "other",
+          54167,
+          53867
+        ],
+        [
+          "other",
+          3066,
+          2766
+        ],
+        [
+          "other",
+          61504,
+          61204
+        ],
+        [
+          "other",
+          1356,
+          1056
+        ],
+        [
+          "other",
+          667,
+          367
+        ],
+        [
+          "other",
+          4203,
+          3903
+        ],
+        [
+          "other",
+          790,
+          490
+        ],
+        [
+          "other",
+          1365,
+          1065
+        ],
+        [
+          "other",
+          844,
+          544
+        ],
+        [
+          "other",
+          633,
+          333
+        ],
+        [
+          "other",
+          958,
+          658
+        ],
+        [
+          "other",
+          659,
+          359
+        ],
+        [
+          "img",
+          1826,
+          1526
+        ],
+        [
+          "img",
+          44244,
+          43944
+        ],
+        [
+          "img",
+          25582,
+          25282
+        ],
+        [
+          "img",
+          4466,
+          4166
+        ],
+        [
+          "img",
+          15989,
+          15689
+        ],
+        [
+          "img",
+          21952,
+          21652
+        ],
+        [
+          "img",
+          1506,
+          1206
+        ],
+        [
+          "img",
+          1294,
+          994
+        ],
+        [
+          "img",
+          1398,
+          1098
+        ],
+        [
+          "img",
+          2130,
+          1830
+        ],
+        [
+          "img",
+          1762,
+          1462
+        ],
+        [
+          "img",
+          1962,
+          1662
+        ],
+        [
+          "img",
+          1110,
+          810
+        ],
+        [
+          "img",
+          6638,
+          6338
+        ],
+        [
+          "img",
+          860,
+          560
+        ],
+        [
+          "img",
+          1790,
+          1490
+        ],
+        [
+          "img",
+          3488,
+          3188
+        ],
+        [
+          "img",
+          2952,
+          2652
+        ],
+        [
+          "img",
+          3524,
+          3224
+        ],
+        [
+          "img",
+          1002,
+          702
+        ],
+        [
+          "css",
+          10404,
+          10104
+        ],
+        [
+          "css",
+          15420,
+          15120
+        ],
+        [
+          "css",
+          10108,
+          9808
+        ],
+        [
+          "css",
+          633,
+          333
+        ],
+        [
+          "css",
+          1292,
+          992
+        ],
+        [
+          "css",
+          1222,
+          922
+        ],
+        [
+          "css",
+          1868,
+          1568
+        ],
+        [
+          "css",
+          1458,
+          1158
+        ],
+        [
+          "css",
+          451,
+          151
+        ],
+        [
+          "css",
+          603,
+          303
+        ],
+        [
+          "css",
+          835,
+          535
+        ],
+        [
+          "css",
+          1130,
+          830
+        ],
+        [
+          "css",
+          527,
+          227
+        ],
+        [
+          "css",
+          10432,
+          10132
+        ],
+        [
+          "css",
+          10376,
+          10076
+        ],
+        [
+          "css",
+          1868,
+          1568
+        ],
+        [
+          "css",
+          740,
+          440
+        ],
+        [
+          "css",
+          978,
+          678
+        ],
+        [
+          "css",
+          725,
+          425
+        ],
+        [
+          "css",
+          1293,
+          993
+        ],
+        [
+          "css",
+          1877,
+          1577
+        ],
+        [
+          "css",
+          1275,
+          975
+        ],
+        [
+          "css",
+          1180,
+          880
+        ],
+        [
+          "css",
+          1241,
+          941
+        ],
+        [
+          "css",
+          842,
+          542
+        ],
+        [
+          "css",
+          945,
+          645
+        ],
+        [
+          "css",
+          10188,
+          9888
+        ],
+        [
+          "css",
+          812,
+          512
+        ],
+        [
+          "css",
+          577,
+          277
+        ],
+        [
+          "css",
+          839,
+          539
+        ],
+        [
+          "css",
+          851,
+          551
+        ],
+        [
+          "css",
+          1071,
+          771
+        ],
+        [
+          "css",
+          954,
+          654
+        ]
+      ],
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.4 Safari/537.36"
+    },
+    "intervals": [
+      16.600000000000364,
+      16.699999999999818,
+      166.69999999999982,
+      16.699999999999818,
+      100,
+      16.600000000000364,
+      16.699999999999818,
+      16.600000000000364,
+      16.699999999999818,
+      16.699999999999818,
+      16.600000000000364,
+      33.29999999999927,
+      50,
+      150,
+      50,
+      33.400000000000546,
+      16.699999999999818,
+      16.600000000000364,
+      16.699999999999818,
+      16.699999999999818,
+      16.600000000000364,
+      16.699999999999818,
+      33.19999999999982,
+      166.80000000000018,
+      66.59999999999945,
+      33.30000000000018,
+      16.699999999999818,
+      133.30000000000018,
+      16.699999999999818,
+      16.700000000000728,
+      16.699999999999818,
+      49.899999999999636,
+      16.699999999999818,
+      16.700000000000728,
+      16.699999999999818,
+      16.599999999999454,
+      16.700000000000728,
+      16.699999999999818,
+      16.599999999999454,
+      16.600000000000364,
+      166.69999999999982,
+      100,
+      16.699999999999818,
+      16.600000000000364,
+      33.399999999999636,
+      16.700000000000728,
+      16.599999999999454,
+      16.699999999999818,
+      16.700000000000728,
+      300,
+      66.59999999999945,
+      16.699999999999818,
+      16.600000000000364,
+      83.39999999999964,
+      183.30000000000018,
+      66.69999999999982,
+      49.899999999999636,
+      16.700000000000728,
+      16.700000000000728,
+      16.599999999998545,
+      16.700000000000728,
+      16.700000000000728,
+      16.599999999998545,
+      333.40000000000146
+    ],
+    "end": {
+      "paint": [
+        {
+          "t": 1272,
+          "d": 0,
+          "n": "first-paint"
+        },
+        {
+          "t": 1272,
+          "d": 0,
+          "n": "first-contentful-paint"
+        }
+      ],
+      "largest-contentful-paint": [
+        {
+          "t": 1272,
+          "d": 0,
+          "n": "",
+          "element": "H1"
+        }
+      ],
+      "longtask": [
+        {
+          "t": 675.5,
+          "d": 450,
+          "n": "self"
+        },
+        {
+          "t": 1508.6000000238419,
+          "d": 128,
+          "n": "self"
+        },
+        {
+          "t": 1688.6000000238419,
+          "d": 63,
+          "n": "self"
+        },
+        {
+          "t": 2275.2000000476837,
+          "d": 183,
+          "n": "self"
+        },
+        {
+          "t": 2469.8000000715256,
+          "d": 277,
+          "n": "self"
+        },
+        {
+          "t": 2866.7000000476837,
+          "d": 143,
+          "n": "self"
+        },
+        {
+          "t": 3070.9000000953674,
+          "d": 159,
+          "n": "self"
+        },
+        {
+          "t": 3554.8000000715256,
+          "d": 85,
+          "n": "self"
+        },
+        {
+          "t": 3715,
+          "d": 65,
+          "n": "self"
+        },
+        {
+          "t": 4136.200000047684,
+          "d": 200,
+          "n": "self"
+        },
+        {
+          "t": 4615.900000095367,
+          "d": 81,
+          "n": "self"
+        },
+        {
+          "t": 4699,
+          "d": 63,
+          "n": "self"
+        },
+        {
+          "t": 4777.5,
+          "d": 262,
+          "n": "self"
+        },
+        {
+          "t": 5249.300000071526,
+          "d": 89,
+          "n": "self"
+        },
+        {
+          "t": 6085.100000023842,
+          "d": 57,
+          "n": "self"
+        },
+        {
+          "t": 7899.200000047684,
+          "d": 80,
+          "n": "self"
+        },
+        {
+          "t": 8391.800000071526,
+          "d": 117,
+          "n": "self"
+        },
+        {
+          "t": 8702.100000023842,
+          "d": 52,
+          "n": "self"
+        }
+      ],
+      "layout-shift": [
+        {
+          "t": 1412.1000000238419,
+          "d": 0,
+          "n": "",
+          "v": 0.023904881533865607,
+          "input": true
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-27T10:37:21.145Z",
+    "viewport": [
+      390,
+      844
+    ],
+    "initial": {
+      "nav": {
+        "name": "https://symmetry.club/es",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 1608.1999999284744,
+        "navigationId": 1618,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "h2",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "br",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.5999999046325684,
+        "domainLookupStart": 2.5,
+        "domainLookupEnd": 51,
+        "connectStart": 51,
+        "secureConnectionStart": 57.59999990463257,
+        "connectEnd": 247.89999997615814,
+        "requestStart": 249.09999990463257,
+        "responseStart": 311,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 311,
+        "responseEnd": 428.2999999523163,
+        "transferSize": 40791,
+        "encodedBodySize": 40491,
+        "decodedBodySize": 272132,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 582.6999999284744,
+        "domContentLoadedEventStart": 1607.1999999284744,
+        "domContentLoadedEventEnd": 1607.2999999523163,
+        "domComplete": 1607.5,
+        "loadEventStart": 1607.7999999523163,
+        "loadEventEnd": 1608.1999999284744,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "probes": {
+        "paint": [
+          {
+            "t": 1212,
+            "d": 0,
+            "n": "first-paint"
+          },
+          {
+            "t": 1212,
+            "d": 0,
+            "n": "first-contentful-paint"
+          }
+        ],
+        "largest-contentful-paint": [
+          {
+            "t": 1212,
+            "d": 0,
+            "n": "",
+            "element": "H1"
+          }
+        ],
+        "longtask": [
+          {
+            "t": 830.8999999761581,
+            "d": 265,
+            "n": "self"
+          },
+          {
+            "t": 1469,
+            "d": 140,
+            "n": "self"
+          },
+          {
+            "t": 1661.8999999761581,
+            "d": 65,
+            "n": "self"
+          },
+          {
+            "t": 1774.5999999046326,
+            "d": 61,
+            "n": "self"
+          },
+          {
+            "t": 2294.399999976158,
+            "d": 206,
+            "n": "self"
+          },
+          {
+            "t": 2511.899999976158,
+            "d": 172,
+            "n": "self"
+          },
+          {
+            "t": 2921.0999999046326,
+            "d": 93,
+            "n": "self"
+          },
+          {
+            "t": 3119,
+            "d": 95,
+            "n": "self"
+          },
+          {
+            "t": 3524.6999999284744,
+            "d": 155,
+            "n": "self"
+          }
+        ],
+        "layout-shift": [
+          {
+            "t": 1379.0999999046326,
+            "d": 0,
+            "n": "",
+            "v": 0.023904881533865607,
+            "input": true
+          }
+        ]
+      },
+      "resources": [
+        [
+          "script",
+          85240,
+          84940
+        ],
+        [
+          "link",
+          22057,
+          21757
+        ],
+        [
+          "other",
+          54167,
+          53867
+        ],
+        [
+          "other",
+          3098,
+          2798
+        ],
+        [
+          "other",
+          61504,
+          61204
+        ],
+        [
+          "other",
+          1356,
+          1056
+        ],
+        [
+          "other",
+          667,
+          367
+        ],
+        [
+          "other",
+          4203,
+          3903
+        ],
+        [
+          "other",
+          790,
+          490
+        ],
+        [
+          "other",
+          1365,
+          1065
+        ],
+        [
+          "other",
+          877,
+          577
+        ],
+        [
+          "other",
+          633,
+          333
+        ],
+        [
+          "other",
+          958,
+          658
+        ],
+        [
+          "other",
+          659,
+          359
+        ],
+        [
+          "img",
+          1826,
+          1526
+        ],
+        [
+          "img",
+          44244,
+          43944
+        ],
+        [
+          "img",
+          25582,
+          25282
+        ],
+        [
+          "img",
+          4466,
+          4166
+        ],
+        [
+          "img",
+          15989,
+          15689
+        ],
+        [
+          "img",
+          21952,
+          21652
+        ],
+        [
+          "img",
+          1506,
+          1206
+        ],
+        [
+          "img",
+          1294,
+          994
+        ],
+        [
+          "img",
+          1398,
+          1098
+        ],
+        [
+          "img",
+          2130,
+          1830
+        ],
+        [
+          "img",
+          1762,
+          1462
+        ],
+        [
+          "img",
+          1110,
+          810
+        ],
+        [
+          "img",
+          1962,
+          1662
+        ],
+        [
+          "img",
+          6638,
+          6338
+        ],
+        [
+          "img",
+          860,
+          560
+        ],
+        [
+          "img",
+          1790,
+          1490
+        ],
+        [
+          "img",
+          3488,
+          3188
+        ],
+        [
+          "img",
+          2952,
+          2652
+        ],
+        [
+          "img",
+          3524,
+          3224
+        ],
+        [
+          "img",
+          1002,
+          702
+        ],
+        [
+          "css",
+          10404,
+          10104
+        ],
+        [
+          "css",
+          15420,
+          15120
+        ],
+        [
+          "css",
+          10108,
+          9808
+        ],
+        [
+          "css",
+          633,
+          333
+        ],
+        [
+          "css",
+          1292,
+          992
+        ],
+        [
+          "css",
+          1222,
+          922
+        ],
+        [
+          "css",
+          1893,
+          1593
+        ],
+        [
+          "css",
+          1458,
+          1158
+        ],
+        [
+          "css",
+          451,
+          151
+        ],
+        [
+          "css",
+          603,
+          303
+        ],
+        [
+          "css",
+          835,
+          535
+        ],
+        [
+          "css",
+          1130,
+          830
+        ],
+        [
+          "css",
+          527,
+          227
+        ],
+        [
+          "css",
+          10432,
+          10132
+        ],
+        [
+          "css",
+          10376,
+          10076
+        ],
+        [
+          "css",
+          1868,
+          1568
+        ],
+        [
+          "css",
+          740,
+          440
+        ],
+        [
+          "css",
+          978,
+          678
+        ],
+        [
+          "css",
+          725,
+          425
+        ],
+        [
+          "css",
+          1293,
+          993
+        ],
+        [
+          "css",
+          1828,
+          1528
+        ],
+        [
+          "css",
+          1243,
+          943
+        ],
+        [
+          "css",
+          1180,
+          880
+        ],
+        [
+          "css",
+          1241,
+          941
+        ],
+        [
+          "css",
+          842,
+          542
+        ],
+        [
+          "css",
+          945,
+          645
+        ],
+        [
+          "css",
+          10188,
+          9888
+        ],
+        [
+          "css",
+          812,
+          512
+        ],
+        [
+          "css",
+          577,
+          277
+        ],
+        [
+          "css",
+          839,
+          539
+        ],
+        [
+          "css",
+          851,
+          551
+        ],
+        [
+          "css",
+          1071,
+          771
+        ],
+        [
+          "css",
+          954,
+          654
+        ]
+      ],
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.4 Safari/537.36"
+    },
+    "intervals": [
+      33.400000000000546,
+      33.399999999999636,
+      16.5,
+      16.699999999999818,
+      16.700000000000728,
+      16.699999999999818,
+      16.599999999999454,
+      16.700000000000728,
+      166.69999999999982,
+      83.30000000000018,
+      66.69999999999982,
+      16.699999999999818,
+      16.600000000000364,
+      16.699999999999818,
+      16.599999999999454,
+      16.700000000000728,
+      16.699999999999818,
+      16.599999999999454,
+      16.700000000000728,
+      16.599999999999454,
+      133.40000000000055,
+      16.699999999999818,
+      16.599999999999454,
+      183.30000000000018,
+      16.699999999999818,
+      16.600000000000364,
+      16.800000000000182,
+      16.599999999999454,
+      33.30000000000018,
+      150,
+      116.69999999999982,
+      50,
+      150,
+      116.70000000000073,
+      16.599999999999454,
+      16.699999999999818,
+      16.600000000000364,
+      33.399999999999636,
+      50,
+      233.30000000000018,
+      16.699999999999818,
+      16.600000000000364,
+      16.699999999999818,
+      16.699999999999818,
+      16.600000000000364,
+      16.699999999999818,
+      16.699999999999818,
+      33.30000000000018,
+      183.30000000000018,
+      66.69999999999982,
+      99.90000000000055,
+      66.69999999999982,
+      16.800000000000182,
+      16.599999999999454,
+      16.600000000000364,
+      350.09999999999945
+    ],
+    "end": {
+      "paint": [
+        {
+          "t": 1212,
+          "d": 0,
+          "n": "first-paint"
+        },
+        {
+          "t": 1212,
+          "d": 0,
+          "n": "first-contentful-paint"
+        }
+      ],
+      "largest-contentful-paint": [
+        {
+          "t": 1212,
+          "d": 0,
+          "n": "",
+          "element": "H1"
+        }
+      ],
+      "longtask": [
+        {
+          "t": 830.8999999761581,
+          "d": 265,
+          "n": "self"
+        },
+        {
+          "t": 1469,
+          "d": 140,
+          "n": "self"
+        },
+        {
+          "t": 1661.8999999761581,
+          "d": 65,
+          "n": "self"
+        },
+        {
+          "t": 1774.5999999046326,
+          "d": 61,
+          "n": "self"
+        },
+        {
+          "t": 2294.399999976158,
+          "d": 206,
+          "n": "self"
+        },
+        {
+          "t": 2511.899999976158,
+          "d": 172,
+          "n": "self"
+        },
+        {
+          "t": 2921.0999999046326,
+          "d": 93,
+          "n": "self"
+        },
+        {
+          "t": 3119,
+          "d": 95,
+          "n": "self"
+        },
+        {
+          "t": 3524.6999999284744,
+          "d": 155,
+          "n": "self"
+        },
+        {
+          "t": 4321.099999904633,
+          "d": 110,
+          "n": "self"
+        },
+        {
+          "t": 7857.399999976158,
+          "d": 59,
+          "n": "self"
+        }
+      ],
+      "layout-shift": [
+        {
+          "t": 1379.0999999046326,
+          "d": 0,
+          "n": "",
+          "v": 0.023904881533865607,
+          "input": true
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-27T10:37:29.689Z",
+    "viewport": [
+      390,
+      844
+    ],
+    "initial": {
+      "nav": {
+        "name": "https://symmetry.club/es",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 1675.5,
+        "navigationId": 1776,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "h2",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "br",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.2999999523162842,
+        "domainLookupStart": 2.5,
+        "domainLookupEnd": 55.89999997615814,
+        "connectStart": 55.89999997615814,
+        "secureConnectionStart": 63.799999952316284,
+        "connectEnd": 301,
+        "requestStart": 302.89999997615814,
+        "responseStart": 472.59999990463257,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 472.59999990463257,
+        "responseEnd": 694.7999999523163,
+        "transferSize": 40791,
+        "encodedBodySize": 40491,
+        "decodedBodySize": 272132,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 972,
+        "domContentLoadedEventStart": 1600.5999999046326,
+        "domContentLoadedEventEnd": 1600.5999999046326,
+        "domComplete": 1674.8999999761581,
+        "loadEventStart": 1675.1999999284744,
+        "loadEventEnd": 1675.5,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "probes": {
+        "paint": [
+          {
+            "t": 1460,
+            "d": 0,
+            "n": "first-paint"
+          },
+          {
+            "t": 1460,
+            "d": 0,
+            "n": "first-contentful-paint"
+          }
+        ],
+        "largest-contentful-paint": [
+          {
+            "t": 1460,
+            "d": 0,
+            "n": "",
+            "element": "H1"
+          }
+        ],
+        "longtask": [
+          {
+            "t": 1196,
+            "d": 157,
+            "n": "self"
+          },
+          {
+            "t": 1403.3999999761581,
+            "d": 197,
+            "n": "self"
+          },
+          {
+            "t": 1796.8999999761581,
+            "d": 69,
+            "n": "self"
+          },
+          {
+            "t": 1893.8999999761581,
+            "d": 50,
+            "n": "self"
+          },
+          {
+            "t": 2333.6999999284744,
+            "d": 197,
+            "n": "self"
+          },
+          {
+            "t": 2553,
+            "d": 244,
+            "n": "self"
+          },
+          {
+            "t": 2890.399999976158,
+            "d": 68,
+            "n": "self"
+          },
+          {
+            "t": 3050.0999999046326,
+            "d": 128,
+            "n": "self"
+          },
+          {
+            "t": 3310.5,
+            "d": 253,
+            "n": "self"
+          }
+        ],
+        "layout-shift": [
+          {
+            "t": 1705.3999999761581,
+            "d": 0,
+            "n": "",
+            "v": 0.023904881533865607,
+            "input": true
+          }
+        ]
+      },
+      "resources": [
+        [
+          "script",
+          85240,
+          84940
+        ],
+        [
+          "link",
+          22068,
+          21768
+        ],
+        [
+          "other",
+          54238,
+          53938
+        ],
+        [
+          "other",
+          3066,
+          2766
+        ],
+        [
+          "other",
+          61504,
+          61204
+        ],
+        [
+          "other",
+          1356,
+          1056
+        ],
+        [
+          "other",
+          667,
+          367
+        ],
+        [
+          "other",
+          4190,
+          3890
+        ],
+        [
+          "other",
+          790,
+          490
+        ],
+        [
+          "other",
+          1365,
+          1065
+        ],
+        [
+          "other",
+          866,
+          566
+        ],
+        [
+          "other",
+          633,
+          333
+        ],
+        [
+          "other",
+          958,
+          658
+        ],
+        [
+          "other",
+          659,
+          359
+        ],
+        [
+          "img",
+          1826,
+          1526
+        ],
+        [
+          "img",
+          44244,
+          43944
+        ],
+        [
+          "img",
+          25582,
+          25282
+        ],
+        [
+          "img",
+          4466,
+          4166
+        ],
+        [
+          "img",
+          15989,
+          15689
+        ],
+        [
+          "img",
+          21952,
+          21652
+        ],
+        [
+          "img",
+          1506,
+          1206
+        ],
+        [
+          "img",
+          1294,
+          994
+        ],
+        [
+          "img",
+          1398,
+          1098
+        ],
+        [
+          "img",
+          2130,
+          1830
+        ],
+        [
+          "img",
+          1762,
+          1462
+        ],
+        [
+          "img",
+          1962,
+          1662
+        ],
+        [
+          "img",
+          1110,
+          810
+        ],
+        [
+          "img",
+          6638,
+          6338
+        ],
+        [
+          "img",
+          860,
+          560
+        ],
+        [
+          "img",
+          3488,
+          3188
+        ],
+        [
+          "img",
+          1790,
+          1490
+        ],
+        [
+          "img",
+          2952,
+          2652
+        ],
+        [
+          "img",
+          3524,
+          3224
+        ],
+        [
+          "img",
+          1002,
+          702
+        ],
+        [
+          "css",
+          10404,
+          10104
+        ],
+        [
+          "css",
+          15420,
+          15120
+        ],
+        [
+          "css",
+          10108,
+          9808
+        ],
+        [
+          "css",
+          633,
+          333
+        ],
+        [
+          "css",
+          1292,
+          992
+        ],
+        [
+          "css",
+          1222,
+          922
+        ],
+        [
+          "css",
+          1893,
+          1593
+        ],
+        [
+          "css",
+          1458,
+          1158
+        ],
+        [
+          "css",
+          451,
+          151
+        ],
+        [
+          "css",
+          603,
+          303
+        ],
+        [
+          "css",
+          835,
+          535
+        ],
+        [
+          "css",
+          1130,
+          830
+        ],
+        [
+          "css",
+          527,
+          227
+        ],
+        [
+          "css",
+          10432,
+          10132
+        ],
+        [
+          "css",
+          10376,
+          10076
+        ],
+        [
+          "css",
+          1868,
+          1568
+        ],
+        [
+          "css",
+          740,
+          440
+        ],
+        [
+          "css",
+          978,
+          678
+        ],
+        [
+          "css",
+          725,
+          425
+        ],
+        [
+          "css",
+          1293,
+          993
+        ],
+        [
+          "css",
+          1877,
+          1577
+        ],
+        [
+          "css",
+          1243,
+          943
+        ],
+        [
+          "css",
+          1180,
+          880
+        ],
+        [
+          "css",
+          1241,
+          941
+        ],
+        [
+          "css",
+          842,
+          542
+        ],
+        [
+          "css",
+          945,
+          645
+        ],
+        [
+          "css",
+          10188,
+          9888
+        ],
+        [
+          "css",
+          812,
+          512
+        ],
+        [
+          "css",
+          577,
+          277
+        ],
+        [
+          "css",
+          839,
+          539
+        ],
+        [
+          "css",
+          851,
+          551
+        ],
+        [
+          "css",
+          1071,
+          771
+        ],
+        [
+          "css",
+          954,
+          654
+        ]
+      ],
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.4 Safari/537.36"
+    },
+    "intervals": [
+      49.899999999999636,
+      16.700000000000728,
+      166.69999999999982,
+      50,
+      16.599999999999454,
+      50,
+      16.700000000000728,
+      66.69999999999982,
+      50,
+      33.30000000000018,
+      16.699999999999818,
+      16.599999999999454,
+      16.700000000000728,
+      16.699999999999818,
+      16.599999999999454,
+      16.600000000000364,
+      16.800000000000182,
+      150,
+      16.699999999999818,
+      133.30000000000018,
+      16.599999999999454,
+      16.700000000000728,
+      33.29999999999927,
+      16.700000000000728,
+      16.599999999999454,
+      16.800000000000182,
+      16.600000000000364,
+      16.599999999999454,
+      16.699999999999818,
+      16.700000000000728,
+      33.29999999999927,
+      16.700000000000728,
+      133.19999999999982,
+      200.09999999999945,
+      33.400000000000546,
+      16.599999999999454,
+      16.600000000000364,
+      16.699999999999818,
+      33.30000000000018,
+      16.699999999999818,
+      150,
+      50.100000000000364,
+      16.599999999999454,
+      33.30000000000018,
+      33.30000000000018,
+      16.699999999999818,
+      16.699999999999818,
+      16.700000000000728,
+      16.599999999999454,
+      16.600000000000364,
+      16.699999999999818,
+      16.699999999999818,
+      16.699999999999818,
+      16.600000000000364,
+      16.699999999999818,
+      16.699999999999818,
+      16.700000000000728,
+      16.599999999999454,
+      16.699999999999818,
+      16.600000000000364,
+      16.699999999999818,
+      16.699999999999818,
+      33.30000000000018,
+      316.60000000000036,
+      16.699999999999818,
+      16.699999999999818,
+      16.600000000000364,
+      16.699999999999818,
+      16.600000000000364,
+      133.39999999999964,
+      16.699999999999818,
+      183.30000000000018,
+      83.29999999999927
+    ],
+    "end": {
+      "paint": [
+        {
+          "t": 1460,
+          "d": 0,
+          "n": "first-paint"
+        },
+        {
+          "t": 1460,
+          "d": 0,
+          "n": "first-contentful-paint"
+        }
+      ],
+      "largest-contentful-paint": [
+        {
+          "t": 1460,
+          "d": 0,
+          "n": "",
+          "element": "H1"
+        }
+      ],
+      "longtask": [
+        {
+          "t": 1196,
+          "d": 157,
+          "n": "self"
+        },
+        {
+          "t": 1403.3999999761581,
+          "d": 197,
+          "n": "self"
+        },
+        {
+          "t": 1796.8999999761581,
+          "d": 69,
+          "n": "self"
+        },
+        {
+          "t": 1893.8999999761581,
+          "d": 50,
+          "n": "self"
+        },
+        {
+          "t": 2333.6999999284744,
+          "d": 197,
+          "n": "self"
+        },
+        {
+          "t": 2553,
+          "d": 244,
+          "n": "self"
+        },
+        {
+          "t": 2890.399999976158,
+          "d": 68,
+          "n": "self"
+        },
+        {
+          "t": 3050.0999999046326,
+          "d": 128,
+          "n": "self"
+        },
+        {
+          "t": 3310.5,
+          "d": 253,
+          "n": "self"
+        },
+        {
+          "t": 4144,
+          "d": 143,
+          "n": "self"
+        },
+        {
+          "t": 4594.899999976158,
+          "d": 94,
+          "n": "self"
+        },
+        {
+          "t": 5287,
+          "d": 63,
+          "n": "self"
+        }
+      ],
+      "layout-shift": [
+        {
+          "t": 1705.3999999761581,
+          "d": 0,
+          "n": "",
+          "v": 0.023904881533865607,
+          "input": true
+        }
+      ]
+    }
+  }
+]

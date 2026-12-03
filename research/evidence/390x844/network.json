@@ -1,0 +1,1122 @@
+{
+  "responses": [
+    {
+      "url": "https://symmetry.club/es",
+      "status": 200,
+      "type": "Document",
+      "mime": "text/html",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 41527
+    },
+    {
+      "url": "https://symmetry.club/assets/index-xxrZor44.css",
+      "status": 200,
+      "type": "Stylesheet",
+      "mime": "text/css",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 21978
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/symmetric.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 44119
+    },
+    {
+      "url": "https://symmetry.club/images/home/guided-front-squat-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 6438
+    },
+    {
+      "url": "https://symmetry.club/images/home/app-store-badge-es.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 4949
+    },
+    {
+      "url": "https://symmetry.club/images/home/google-play-badge-es.png",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/png",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 15885
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/diamond-2.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 25401
+    },
+    {
+      "url": "https://symmetry.club/images/brand/symmetry-wordmark-283.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 1617
+    },
+    {
+      "url": "https://symmetry.club/images/home/preview-exercise-2-76.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 1094
+    },
+    {
+      "url": "https://symmetry.club/images/home/guided-strip-full-4-76.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 900
+    },
+    {
+      "url": "https://symmetry.club/images/home/preview-cover-480.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 22432
+    },
+    {
+      "url": "https://symmetry.club/images/home/preview-exercise-1-76.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 1374
+    },
+    {
+      "url": "https://symmetry.club/assets/flame-DHpjuB9R.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 848
+    },
+    {
+      "url": "https://symmetry.club/images/home/guided-strip-full-2-76.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 1576
+    },
+    {
+      "url": "https://symmetry.club/images/team/diego-moreno-96.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 3279
+    },
+    {
+      "url": "https://symmetry.club/images/home/guided-strip-full-3-76.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 1753
+    },
+    {
+      "url": "https://symmetry.club/assets/logo-DcYmGEka.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 650
+    },
+    {
+      "url": "https://symmetry.club/assets/sparkles-Bs1B3-Qt.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 1592
+    },
+    {
+      "url": "https://symmetry.club/images/team/miguel-ortiz-96.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 3316
+    },
+    {
+      "url": "https://symmetry.club/images/home/guided-strip-full-1-76.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 1921
+    },
+    {
+      "url": "https://symmetry.club/images/home/preview-exercise-3-76.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 1198
+    },
+    {
+      "url": "https://symmetry.club/images/team/mauro-botanes-96.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 2744
+    },
+    {
+      "url": "https://symmetry.club/assets/back-CTXTzp0f.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 431
+    },
+    {
+      "url": "https://symmetry.club/assets/play-BDG2JrI8.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 911
+    },
+    {
+      "url": "https://symmetry.club/assets/chevron-BGAZBL7w.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 471
+    },
+    {
+      "url": "https://symmetry.club/assets/menu-dots-BsJBjIrs.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 1121
+    },
+    {
+      "url": "https://symmetry.club/assets/pencil-DUzNU-NI.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 945
+    },
+    {
+      "url": "https://symmetry.club/assets/replace-BtrulPGH.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 1282
+    },
+    {
+      "url": "https://symmetry.club/assets/stopwatch-CT2-2Nms.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 1013
+    },
+    {
+      "url": "https://symmetry.club/assets/device-DsfimU7a.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 458
+    },
+    {
+      "url": "https://symmetry.club/assets/index-qDymzU6J.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 4011
+    },
+    {
+      "url": "https://symmetry.club/assets/target-CyqIKM7_.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 1701
+    },
+    {
+      "url": "https://symmetry.club/assets/check-CQLbQMVC.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 318
+    },
+    {
+      "url": "https://symmetry.club/assets/replace-cycle-VCJcFmHG.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 630
+    },
+    {
+      "url": "https://symmetry.club/assets/CinematicHomePage-IdOiGdN4.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 54203
+    },
+    {
+      "url": "https://symmetry.club/assets/Footer-C_OKmUIk.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 2874
+    },
+    {
+      "url": "https://symmetry.club/assets/award-cdHnvn62.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 458
+    },
+    {
+      "url": "https://symmetry.club/assets/StoreDownloadLink-CKfx-vcr.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 1189
+    },
+    {
+      "url": "https://symmetry.club/assets/facts-DpXAChx-.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 1222
+    },
+    {
+      "url": "https://symmetry.club/assets/storeButtons-CecIwMT9.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 667
+    },
+    {
+      "url": "https://symmetry.club/assets/arrow-right-DaE84WJy.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 462
+    },
+    {
+      "url": "https://symmetry.club/assets/TrustBadge-BdolNkNx.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 750
+    },
+    {
+      "url": "https://symmetry.club/assets/index-DImcWVJp.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 85302
+    },
+    {
+      "url": "https://symmetry.club/assets/dm-sans-900-Bps1_O_i.woff2",
+      "status": 200,
+      "type": "Font",
+      "mime": "font/woff2",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 15241
+    },
+    {
+      "url": "https://symmetry.club/assets/albert-sans-600-BDkT3ReV.woff2",
+      "status": 200,
+      "type": "Font",
+      "mime": "font/woff2",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 10215
+    },
+    {
+      "url": "https://symmetry.club/assets/albert-sans-400-CMju5bjy.woff2",
+      "status": 200,
+      "type": "Font",
+      "mime": "font/woff2",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 9918
+    },
+    {
+      "url": "https://symmetry.club/assets/albert-sans-700-D_VJs8eY.woff2",
+      "status": 200,
+      "type": "Font",
+      "mime": "font/woff2",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 10879
+    },
+    {
+      "url": "https://symmetry.club/assets/albert-sans-500-B7rnu2LM.woff2",
+      "status": 200,
+      "type": "Font",
+      "mime": "font/woff2",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 10250
+    },
+    {
+      "url": "https://symmetry.club/assets/appStats-Baz9ILNg.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 588
+    },
+    {
+      "url": "https://symmetry.club/assets/RankFloat-DLvy7kNo.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 61687
+    },
+    {
+      "url": "https://symmetry.club/assets/search-CKD_E1f_.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 632
+    },
+    {
+      "url": "https://symmetry.club/assets/bell-D5Osvv5i.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 807
+    },
+    {
+      "url": "https://symmetry.club/assets/respect-fill-BklmsLfy.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 1678
+    },
+    {
+      "url": "https://symmetry.club/assets/comment-VuNLL6Jt.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 515
+    },
+    {
+      "url": "https://symmetry.club/assets/nav-ranks-BUGeJ-If.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 972
+    },
+    {
+      "url": "https://symmetry.club/assets/nav-library-rjWgbHgu.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 633
+    },
+    {
+      "url": "https://symmetry.club/assets/share-CbC3MQMz.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 1084
+    },
+    {
+      "url": "https://symmetry.club/assets/respect-CUDhlcnW.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 1692
+    },
+    {
+      "url": "https://symmetry.club/assets/nav-home-BYMl2HOe.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 1038
+    },
+    {
+      "url": "https://symmetry.club/assets/nav-profile-B1diUyhx.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 737
+    },
+    {
+      "url": "https://symmetry.club/assets/nav-train-DD0zqbvn.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 1032
+    },
+    {
+      "url": "https://symmetry.club/assets/plan-folder-p0LmHks4.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 611
+    },
+    {
+      "url": "https://symmetry.club/assets/plan-workout-YHasNWyo.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 1041
+    },
+    {
+      "url": "https://symmetry.club/assets/plan-level-Cot8YE7H.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 730
+    },
+    {
+      "url": "https://symmetry.club/assets/plan-equipment-CnsQLZqP.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 684
+    },
+    {
+      "url": "https://symmetry.club/assets/plan-duration-D_C33jMs.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 745
+    },
+    {
+      "url": "https://symmetry.club/assets/plan-workouts-sggeeov4.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 861
+    },
+    {
+      "url": "https://symmetry.club/assets/suse-mono-500-YsWhA1Dy.woff2",
+      "status": 200,
+      "type": "Font",
+      "mime": "font/woff2",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 10007
+    },
+    {
+      "url": "https://symmetry.club/assets/module-BpEDB_4E.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 79127
+    },
+    {
+      "url": "https://symmetry.club/assets/arrow-up-C_n3GVDj.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 669
+    },
+    {
+      "url": "https://symmetry.club/images/brand/symmetry-app-icon-320.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 2000
+    },
+    {
+      "url": "https://analytics.symmetry.club/array/phc_lfg2pEXRpx3CJ6zerDbHbwGiJoqyTpoQZsbTJL5CyxF/config.js",
+      "status": 200,
+      "type": "Script",
+      "mime": "application/javascript",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 1533
+    },
+    {
+      "url": "https://analytics.symmetry.club/flags/?v=2&compression=base64",
+      "status": 200,
+      "type": "Fetch",
+      "mime": "application/json",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 66105
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/emerald-2-128.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 4528
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/champion-2-128.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 5532
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/gold-2-128.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 3839
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/diamond-2-128.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 4769
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/silver-2-128.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 4103
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/ruby-2-128.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 4114
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/symmetric-128.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 7150
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/iron-2-128.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 3997
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/bronze-2-128.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 3423
+    },
+    {
+      "url": "https://symmetry.club/assets/streak-check-CmGasY27.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 985
+    },
+    {
+      "url": "https://symmetry.club/assets/streak-dumbbell-BnvIJ3xM.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 483
+    },
+    {
+      "url": "https://symmetry.club/assets/albert-sans-800-CQeRPhxB.woff2",
+      "status": 200,
+      "type": "Font",
+      "mime": "font/woff2",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 10285
+    },
+    {
+      "url": "https://symmetry.club/images/home/feed-mauro-botanes-400.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 12734
+    },
+    {
+      "url": "https://symmetry.club/images/home/feed-miguel-ortiz-400.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 13423
+    },
+    {
+      "url": "https://symmetry.club/assets/wordmark-CqMZIiBS.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 2066
+    },
+    {
+      "url": "https://symmetry.club/images/home/feed-diego-moreno-400.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 17080
+    },
+    {
+      "url": "https://symmetry.club/images/brand/google-play-icon-96.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 3774
+    },
+    {
+      "url": "https://symmetry.club/images/brand/app-store-icon-96.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 2292
+    },
+    {
+      "url": "https://symmetry.club/images/home/founder-miguel-96.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 2006
+    },
+    {
+      "url": "https://symmetry.club/images/home/founder-tonete-96.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 1857
+    },
+    {
+      "url": "https://symmetry.club/assets/si-compass-BZAY4yPN.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 1419
+    },
+    {
+      "url": "https://symmetry.club/assets/si-sparkle-BSJOExGt.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 1878
+    },
+    {
+      "url": "https://symmetry.club/assets/si-chat-aThCYo26.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 679
+    },
+    {
+      "url": "https://symmetry.club/assets/si-adaptive-B31F4mbP.svg",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/svg+xml",
+      "encoding": "br",
+      "protocol": "h2",
+      "wireBytes": 375
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-clasico-y-estetico-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 9176
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-full-body-en-gym-pequeno-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 9796
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-hipertrofia-con-calistenia-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 6789
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-upper-lower-estetico-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 9871
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-fuerza-con-equipo-basico-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 11250
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-estetica-en-gym-pequeno-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 11222
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-control-corporal-calistenico-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 7877
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-push-pull-legs-de-volumen-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 13964
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-upper-lower-de-fuerza-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 10074
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-session-1-116.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 2407
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-musculo-en-casa-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 6921
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-calistenia-extrema-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 4390
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-estetica-con-peso-corporal-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 8909
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-gluteos-y-pierna-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 8851
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-session-3-116.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 2693
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-session-2-116.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 2749
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-culturismo-clasico-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 11336
+    },
+    {
+      "url": "https://symmetry.club/images/home/feature-plan-720.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 37379
+    },
+    {
+      "url": "https://symmetry.club/images/home/feature-workout-720.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 31339
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/diamond-2.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 0
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/champion-2.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 29753
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/gold-2.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 21032
+    },
+    {
+      "url": "https://symmetry.club/images/home/plan-cuerpo-femenino-en-el-gym-360.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 11649
+    },
+    {
+      "url": "https://symmetry.club/images/brand/symmetry-app-icon-320.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 0
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/diamond-2.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 0
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/iron-3-128.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 4493
+    },
+    {
+      "url": "https://symmetry.club/images/ranks/badges/iron-1-128.webp",
+      "status": 200,
+      "type": "Image",
+      "mime": "image/webp",
+      "encoding": null,
+      "protocol": "h2",
+      "wireBytes": 2893
+    }
+  ],
+  "failed": [],
+  "errors": []
+}

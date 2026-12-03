@@ -1,0 +1,47 @@
+{
+  "checked": "2026-11-27",
+  "historicalDeck": {
+    "id": "1FvBJQwbtAK577SaafTVVfgxhR-Q6R29o",
+    "file": "Portfolio_Dylan_Gil_REDISENO_PROFESIONAL.pptx",
+    "pages": {
+      "4-5": "Pausa Café. Proyecto académico en equipo. Portada conceptual y referencia al original en Canva.",
+      "6-7": "Anuncio de bolígrafos. Grabación de clase con un teléfono; la fuente identifica fotogramas reales.",
+      "8-9": "Masterclass grupal sobre IA y marketing; ejemplo de Pausa Café. Esquema narrativo reconstruido.",
+      "16-17": "Marketing del futuro. Publicación exacta pendiente."
+    }
+  },
+  "historicalWeb": {
+    "id": "1vOzwumlgAmRqpSPkCVoN-Iw7fgA5X4Hf",
+    "file": "Portfolio_Dylan_Gil_WEB_RESPONSIVE.zip",
+    "selectedMembers": [
+      "assets/Anuncio_boligrafos__fotogramas_reales.png",
+      "assets/Masterclass_Pausa_Cafe__esquema_narrativo.png",
+      "assets/Videocurriculum__fotogramas_reales.png"
+    ]
+  },
+  "identity": {
+    "id": "1xbRKyvIItdhfLDXs-4nzLOXOi0SCgN6w",
+    "file": "Identidad_Dylan_Gil_DG_OPCION1_CORREGIDA.zip",
+    "member": "02_Monograma_DG_color_transparente.png",
+    "local": "dg/monograma-oficial.png"
+  },
+  "campaign": {
+    "canvaId": "DAHYiQfugms",
+    "view": "https://www.canva.com/d/ii_M1nKiE2mygqH",
+    "pages": [
+      {
+        "number": 1,
+        "w": 2000,
+        "h": 2000,
+        "observed": "Taza, platillo y denominación en marrón sobre fondo claro."
+      },
+      {
+        "number": 2,
+        "w": 794,
+        "h": 1123,
+        "observed": "Pieza vertical con oferta de café y tostada, logo y fotografía."
+      }
+    ],
+    "publicRights": "DESCONOCIDO"
+  }
+}
