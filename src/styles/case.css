@@ -1,0 +1,31 @@
+/* Evidence on case pages. Page typography lives in global.css. */
+.case-page__prose li + li { margin-top: .35rem; }
+.case-page__prose blockquote { margin: 1rem 0; padding-inline-start: 1.1rem; border-inline-start: 2px solid var(--champagne); color: var(--ink); }
+.case-media { margin-block: 2.5rem; scroll-margin-top: 6rem; }
+.case-media > h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin-bottom: .65rem; }
+.case-media > p { max-width: 42rem; color: var(--muted); }
+.case-media__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); align-items: start; gap: 1.5rem 1rem; margin-top: 1.2rem; }
+.case-media__item { display: grid; justify-items: center; align-content: start; gap: .65rem; min-width: 0; }
+.case-media__item.is-wide { grid-column: 1 / -1; }
+.case-media__item img, .case-media__item video {
+  width: 100%; height: auto; border: 1px solid var(--line); border-radius: .75rem; background: var(--surface);
+}
+.case-media__item video { max-height: 80svh; }
+.case-media__item--video:not(.is-wide) video { width: auto; max-width: 100%; }
+.case-media__item audio { width: 100%; max-width: 42rem; justify-self: start; }
+.case-media__item figcaption { display: grid; gap: .2rem; width: 100%; max-width: 42rem; color: var(--muted); font-size: .85rem; }
+.case-media__item--video:not(.is-wide) figcaption { text-align: center; }
+.case-media__item figcaption strong { color: var(--ink); }
+.case-media__item--audio figcaption { justify-self: start; }
+.table-scroll { overflow-x: auto; margin-block: 1.2rem; border: 1px solid var(--line); border-radius: .75rem; }
+.table-scroll table { width: 100%; border-collapse: collapse; font-size: .875rem; font-variant-numeric: tabular-nums; }
+.table-scroll caption { padding: .75rem; color: var(--champagne); font-weight: 700; text-align: start; }
+.table-scroll th, .table-scroll td { padding: .55rem .75rem; border-top: 1px solid var(--line); text-align: start; vertical-align: top; }
+.table-scroll thead th { color: var(--ink); background: var(--surface); }
+.table-scroll tbody th { color: var(--ink); font-weight: 600; }
+.table-scroll td:last-child { white-space: nowrap; text-align: end; }
+.table-scroll thead th:last-child { text-align: end; }
+@media (max-width: 479px) {
+  .table-scroll table { font-size: .78rem; }
+  .table-scroll th, .table-scroll td { padding: .45rem .4rem; }
+}

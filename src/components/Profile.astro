@@ -1,15 +1,29 @@
 ---
+import { Image } from 'astro:assets';
 import Chapter from './Chapter.astro';
 import Print from './Print.astro';
 import mark from '../assets/dg-mark.webp';
-const kinds = ['cafe','error','strategy','sound','profile','dg'] as const;
+import retrato from '../assets/trabajos/perfil/retrato.webp';
+import { piezas } from '../data/evidencia';
+import { contact } from '../data/home';
+
+const { cartel, planoT05, anuncio1, landing, planoT06, logo } = piezas;
+const orbit = [cartel, planoT05, anuncio1, landing, planoT06, logo];
 ---
 <Chapter id="perfil" span={150} label="Perfil de Dylan Gil">
   <div class="profile-stage">
     <div class="orbit" aria-hidden="true">
-      {kinds.map(kind=><div class="orbit-item"><Print kind={kind}/></div>)}
+      {orbit.map((piece) => <div class="orbit-item"><Print {...piece} width={160} alt="" /></div>)}
       <img src={mark.src} width={mark.width} height={mark.height} alt=""/>
     </div>
-    <div class="profile-copy"><p class="eyebrow">Perfil académico</p><h2>Dylan Gil</h2><p>Marketing Digital en Educar Sin Fronteras.</p><a class="button" href="/trabajos/videocurriculum/">Ficha del videocurrículum ↗</a></div>
+    <div class="profile-copy">
+      <Image class="profile-portrait" src={retrato} width={240} alt="Retrato de Dylan Gil" loading="eager" fetchpriority="low" decoding="async" />
+      <p class="eyebrow">Perfil académico</p><h2>Dylan Gil</h2><p>Marketing Digital en Educar Sin Fronteras.</p>
+      <a class="button" href="/trabajos/videocurriculum/">Ficha del videocurrículum ↗</a>
+      <ul class="profile-contact" aria-label="Contacto">
+        <li><a href={'mailto:' + contact.email}>{contact.email}</a></li>
+        <li><a href={contact.linkedin} rel="me noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </div>
   </div>
 </Chapter>

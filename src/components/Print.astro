@@ -1,14 +1,24 @@
 ---
+// A framed piece inside a chapter: course evidence, the official monogram or,
+// where no cover exists, the sound study drawn for this site.
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
 import mark from '../assets/dg-mark.webp';
-interface Props { kind: 'cafe'|'error'|'sound'|'strategy'|'dg'|'profile'; label?: string }
-const { kind, label } = Astro.props;
+
+type Props =
+  | { kind?: 'photo'; image: ImageMetadata; alt: string; width: number; position?: string; contain?: boolean; matte?: string }
+  | { kind: 'dg' | 'sound' };
+const props = Astro.props;
+const photo = 'image' in props ? props : undefined;
+const kind = photo ? 'photo' : props.kind!;
 ---
-<div class:list={['print', 'print--' + kind]} aria-hidden="true">
-  {kind === 'dg' ? <img src={mark.src} alt="" width={mark.width} height={mark.height}/> :
-    kind === 'cafe' ? <div class="coffeecup"><i></i></div> :
-    kind === 'error' ? <div class="passage"><i></i><b></b></div> :
-    kind === 'sound' ? <div class="grooves"><i></i></div> :
-    kind === 'strategy' ? <div class="plot"><i></i><b></b></div> :
-    <div class="iris"><i></i></div>}
-  {label && <span class="print__title">{label}</span>}
+<div
+  class:list={['print', 'print--' + kind]}
+  aria-hidden={photo?.alt ? undefined : 'true'}
+  style={photo && { '--position': photo.position, '--fit': photo.contain ? 'contain' : undefined, '--matte': photo.matte }}
+>
+  {/* Not lazy: clipped and transformed chapters would show empty frames mid-movement. */}
+  {photo ? <Image src={photo.image} alt={photo.alt} width={photo.width} loading="eager" fetchpriority="low" decoding="async" /> :
+    kind === 'dg' ? <img src={mark.src} alt="" width={mark.width} height={mark.height} /> :
+    <div class="grooves"><i></i></div>}
 </div>

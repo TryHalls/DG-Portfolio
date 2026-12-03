@@ -168,7 +168,9 @@ try {
       assert.ok(await staticPage.locator('.brief-review p').textContent());
       assert.equal(await staticPage.evaluate(()=>document.documentElement.scrollWidth),width);
       assert.equal(await staticPage.locator('.narration__step:visible').count(),6);
-      for(const link of await staticPage.locator('.case-list a,.record nav a,.profile-copy a').all()){
+      assert.deepEqual(await staticPage.locator('.profile-contact a').evaluateAll(es=>es.map(e=>e.getAttribute('href'))),
+        ['mailto:contacdylang@gmail.com','https://www.linkedin.com/in/dylan-gil-157029340']);
+      for(const link of await staticPage.locator('.case-list a,.record nav a,.profile-copy a[href^="/"]').all()){
         assert.equal((await ctx.request.get(base+await link.getAttribute('href'))).status(),200);
       }
       await staticPage.close();result[mode]=true;
@@ -178,9 +180,14 @@ try {
   }
   const dist=new URL('../dist/',import.meta.url);
   const files=await readdir(dist,{recursive:true});
-  assert.ok(files.every(f=>!/(\.webm|\.pdf|\.zip|\.mp[34]|\.docx|research\/|verification\/)/i.test(f)));
-  const html=await readFile(new URL('index.html',dist),'utf8');
-  assert.ok(!/drive.google|canva.com|symmetry.club|nutritracks|cursosai|umbral/i.test(html));
+  assert.ok(files.every(f=>!/(\.webm|\.mov|\.pdf|\.zip|\.docx|\.pptx|research\/|verification\/)/i.test(f)));
+  // Explicit allowlist: only the approved derivatives of phase 04 may be published as audio or video.
+  const media=files.filter(f=>/\.mp[34]$/i.test(f)).map(f=>f.replace(/^_astro\/([\w-]+)\.[\w-]+(\.mp[34])$/,'$1$2')).sort();
+  assert.deepEqual(media,['anuncio.mp4','calculated-motion.mp3','clip-espresso.mp4','masterclass-1.mp4','masterclass-2.mp4','masterclass-3.mp4']);
+  for(const file of files.filter(f=>/\.(html|js|css)$/.test(f))){
+    const text=await readFile(new URL(file,dist),'utf8');
+    assert.ok(!/drive\.google|canva\.com|symmetry\.club|nutritracks|cursosai|aprendo ia|umbral|mkopyebless|mkobless/i.test(text),file);
+  }
   results.publicFiles=files;await log();
 } catch(error) { results.failure=String(error);await log();throw error; }
 finally {await browser.close();}

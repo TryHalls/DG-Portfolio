@@ -1,21 +1,28 @@
 ---
 import Chapter from './Chapter.astro';
 import Print from './Print.astro';
-const prints = [
-  ['sound','Ritmo'],['strategy','Posición'],['dg',''],['profile','Encuadre'],['cafe','Pausa'],['error','404'],
-] as const;
+import { piezas } from '../data/evidencia';
+import { mediaUrl } from '../data/media';
+
+const { cartel, logo, landing, clip, planoT01, planoT05, planoT06, anuncio1, anuncio2, apertura, cierre } = piezas;
+// Decorative wall of the same evidence that each case page presents with its description.
+const prints = [cartel, planoT05, landing, anuncio1, logo, planoT01, apertura, clip, planoT06, anuncio2, cierre];
 ---
 <Chapter id="archivo" span={480} label="Archivo de producción">
   <div class="mosaic" aria-hidden="true"><div class="mosaic-plane">
     {Array.from({length:4}, (_,col)=><div class="mosaic-column" style={{'--side':col < 2 ? -1 : 1,'--depth':col%3===0 ? 1 : .65}}>
-      {Array.from({length:4},(_,row)=>{const [kind,label]=prints[(col*2+row*5)%prints.length];return <Print kind={kind} label={label}/>})}
+      {Array.from({length:4},(_,row)=><Print {...prints[(col*4+row)%prints.length]} width={360} alt="" />)}
     </div>)}
   </div></div>
   <div class="archive-title"><p class="eyebrow">Producción y estrategia</p><h2>El archivo<br/>de aula.</h2></div>
-  <div class="archive-detail"><h3>Calculated Motion</h3><p>Una pieza instrumental para trabajar la identidad sonora. El ejercicio atribuye la pista seleccionada a Gemini.</p></div>
+  <div class="archive-detail"><h3>Calculated Motion</h3><p>Pista instrumental de 1:02 para la identidad sonora de DG, generada con Gemini. El prompt pedía 115 BPM, bajo de sintetizador y efectos digitales.</p></div>
   <article class="record">
-    <Print kind="sound" label="Calculated Motion" />
-    <small>Carátula de estudio · maqueta DG</small>
+    <Print kind="sound" />
+    <div class="record-player">
+      <strong>Calculated Motion</strong>
+      <audio controls preload="none" src={mediaUrl('calculated-motion/calculated-motion.mp3')} aria-label="Calculated Motion, pista instrumental generada con Gemini"></audio>
+    </div>
+    <small>Música: Gemini · carátula: maqueta DG</small>
     <nav aria-label="Fichas del archivo">
       <a href="/trabajos/calculated-motion/">Branding sonoro <span>↗</span></a>
       <a href="/trabajos/anuncio-de-boligrafos/">Producción de anuncio <span>↗</span></a>

@@ -1,8 +1,10 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import Media from '../../components/Media.astro';
 import mark from '../../assets/dg-mark.webp';
 import { palette } from '../../data/home';
+import '../../styles/case.css';
 
 export async function getStaticPaths() {
   const entries = await getCollection('trabajos');
@@ -10,7 +12,7 @@ export async function getStaticPaths() {
 }
 const { entry } = Astro.props;
 const { Content } = await render(entry);
-const { title, summary, type, discipline } = entry.data;
+const { title, summary, type, discipline, contexto, reto, contribucion, entregables, aprendizajes, creditos, medios } = entry.data;
 ---
 <Base title={title + ' — Dylan Gil'} description={summary}>
   <main id="contenido" class="case-page" tabindex="-1">
@@ -32,7 +34,24 @@ const { title, summary, type, discipline } = entry.data;
         ))}
       </ul>
       </>}
-      <div class="case-page__prose"><Content /></div>
+      <div class="case-page__prose">
+        <h2>Contexto</h2><p>{contexto}</p>
+        {reto && <><h2>Reto</h2><p>{reto}</p></>}
+        <h2>Mi contribución</h2><p>{contribucion}</p>
+      </div>
+      {medios.map((group) => (
+        <section class="case-media" id={group.ancla} aria-label={group.titulo}>
+          <h2>{group.titulo}</h2>
+          {group.texto && <p>{group.texto}</p>}
+          <div class="case-media__grid">{group.piezas.map((piece) => <Media piece={piece} />)}</div>
+        </section>
+      ))}
+      <div class="case-page__prose">
+        <Content />
+        <h2>Entregables</h2><ul>{entregables.map((item) => <li>{item}</li>)}</ul>
+        {aprendizajes.length > 0 && <><h2>Aprendizajes</h2><ul>{aprendizajes.map((item) => <li>{item}</li>)}</ul></>}
+        <h2>Créditos</h2><ul>{creditos.map((item) => <li>{item}</li>)}</ul>
+      </div>
     </article>
     <a class="return-link" href="/#trabajo"><span aria-hidden="true">←</span> Volver al trabajo</a>
   </main>

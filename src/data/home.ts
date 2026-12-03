@@ -28,3 +28,9 @@ export const palette = [
 export function caseHref(id: string) {
   return '/trabajos/' + id + '/';
 }
+
+// Public channels confirmed by Dylan on 30/11/2026.
+export const contact = {
+  email: 'contacdylang@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/dylan-gil-157029340',
+};

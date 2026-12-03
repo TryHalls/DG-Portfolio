@@ -1,6 +1,7 @@
 ---
 import Chapter from './Chapter.astro';
 import Print from './Print.astro';
+import { piezas } from '../data/evidencia';
 ---
 <Chapter id="metodo" span={520} label="Método de la masterclass">
   <div class="method-title"><p class="eyebrow">Masterclass de IA · trabajo en equipo</p><h2>Del brief a la pieza.</h2></div>
@@ -10,7 +11,7 @@ import Print from './Print.astro';
       <div class="brief-prompt"><h3>Brief</h3><p>¿Cómo presentar una cafetería de barrio y su oferta de desayuno?</p></div>
       <div class="brief-wait" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="brief-review"><h3>Revisión humana</h3><p>Comprobar que la propuesta vincula el nombre, el producto y el momento de consumo.</p></div>
-      <div class="brief-result"><Print kind="cafe" /><div><h3>Aplicación</h3><p>Una identidad y un cartel para una cafetería ficticia.</p></div></div>
+      <div class="brief-result"><Print {...piezas.cartel} position="50% 100%" width={240} alt="" /><div><h3>Aplicación</h3><p>Una identidad y un cartel para una cafetería ficticia.</p></div></div>
     </div>
     <footer><span>Secuencia reconstruida</span><span class="brief-dots" aria-hidden="true">● ● ● ●</span></footer>
   </article>

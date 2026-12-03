@@ -2,6 +2,7 @@
 import Chapter from './Chapter.astro';
 import Narration from './Narration.astro';
 import Print from './Print.astro';
+import { piezas } from '../data/evidencia';
 ---
 <Chapter id="pausa-cafe" span={380} label="Pausa Café">
   <Narration title="Pausa Café · campaña de aula" states={[
@@ -11,11 +12,11 @@ import Print from './Print.astro';
   ]}><a class="button button--outline" href="/trabajos/pausa-cafe/">Ver la campaña ↗</a></Narration>
   <figure class="campaign-art">
     <div class="campaign-phases" aria-hidden="true">{['Idea','Identidad','Aplicación'].map(t=><span>{t}</span>)}</div>
-    <div class="campaign-sheets" aria-hidden="true">
-      <div class="campaign-sheet proof"><Print kind="cafe" label="Pausa Café" /></div>
-      <div class="campaign-sheet poster"><Print kind="cafe" label="Pausa Café" /></div>
+    <div class="campaign-sheets">
+      <div class="campaign-sheet proof"><Print {...piezas.logo} width={600} alt="Logotipo de Pausa Café: una taza con vapor sobre el nombre." /></div>
+      <div class="campaign-sheet poster"><Print {...piezas.cartel} position="50% 50%" width={700} alt="Cartel de la oferta ficticia: café y tostada por 4,50 €." /></div>
     </div>
     <div class="phase-name" aria-hidden="true">{['Idea','Identidad','Cartel'].map(t=><span data-rank>{t}</span>)}</div>
-    <figcaption>Estudio de composición · maqueta DG</figcaption>
+    <figcaption>Logotipo y cartel · trabajo en equipo</figcaption>
   </figure>
 </Chapter>

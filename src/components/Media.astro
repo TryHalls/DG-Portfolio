@@ -1,0 +1,33 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import { mediaUrl } from '../data/media';
+
+type Piece = CollectionEntry<'trabajos'>['data']['medios'][number]['piezas'][number];
+interface Props { piece: Piece }
+const { piece } = Astro.props;
+const frame = piece.tipo === 'imagen' ? piece.archivo : piece.tipo === 'video' ? piece.poster : undefined;
+const wide = !frame || frame.width / frame.height > 1.2;
+---
+<figure class:list={['case-media__item', 'case-media__item--' + piece.tipo, { 'is-wide': wide }]}>
+  {piece.tipo === 'imagen' ? (
+    <Image src={piece.archivo} alt={piece.alt} width={Math.min(piece.archivo.width, wide ? 1440 : 800)} loading="lazy" decoding="async" />
+  ) : piece.tipo === 'video' ? (
+    <video controls preload="none" playsinline src={mediaUrl(piece.archivo)} poster={piece.poster.src} width={piece.poster.width} height={piece.poster.height} aria-label={piece.alt}>
+      <a href={mediaUrl(piece.archivo)}>Descargar el vídeo</a>
+    </video>
+  ) : (
+    <audio controls preload="none" src={mediaUrl(piece.archivo)} aria-label={piece.pie}>
+      <a href={mediaUrl(piece.archivo)}>Descargar el audio</a>
+    </audio>
+  )}
+  <figcaption>
+    {piece.tipo === 'imagen' && piece.plano && <>
+      <strong>{piece.plano.numero} · {piece.plano.tiempo}</strong>
+      <span>Voz: «{piece.plano.voz}»</span>
+      <span>En pantalla: «{piece.plano.pantalla}»</span>
+    </>}
+    <span>{piece.pie}</span>
+    {piece.tipo !== 'imagen' && <span class="case-media__description">{piece.alt}</span>}
+  </figcaption>
+</figure>

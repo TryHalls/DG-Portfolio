@@ -2,9 +2,10 @@
 import '@fontsource-variable/dm-sans/wght.css';
 import '@fontsource-variable/inter/wght.css';
 import '../styles/global.css';
-import mark from '../assets/dg-mark.webp';
 import Header from '../components/Header.astro';
-import { home } from '../data/home';
+import { contact, home } from '../data/home';
+import favicon from '../assets/trabajos/identidad-dg/favicon-64.png';
+import touchIcon from '../assets/trabajos/identidad-dg/favicon-180.png';
 
 interface Props { title: string; description: string; isHome?: boolean }
 const { title, description, isHome = false } = Astro.props;
@@ -16,7 +17,8 @@ const { title, description, isHome = false } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="theme-color" content="#0C1115" />
-    <link rel="icon" href={mark.src} type="image/webp" />
+    <link rel="icon" href={favicon.src} type="image/png" sizes="64x64" />
+    <link rel="apple-touch-icon" href={touchIcon.src} />
     <title>{title}</title>
   </head>
   <body>
@@ -25,7 +27,17 @@ const { title, description, isHome = false } = Astro.props;
     <slot />
     <footer class="site-footer">
       <span>{home.name} · Marketing Digital</span>
+      <a href={'mailto:' + contact.email}>Correo</a>
+      <a href={contact.linkedin} rel="me noopener">LinkedIn <span aria-hidden="true">↗</span></a>
       <a href="/#contenido">Ir a la portada <span aria-hidden="true">↑</span></a>
     </footer>
+    <script>
+      // One player at a time: starting any audio or video pauses the others.
+      document.addEventListener('play', (event) => {
+        for (const media of document.querySelectorAll<HTMLMediaElement>('audio, video')) {
+          if (media !== event.target) media.pause();
+        }
+      }, true);
+    </script>
   </body>
 </html>

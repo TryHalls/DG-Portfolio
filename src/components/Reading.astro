@@ -1,9 +1,14 @@
 ---
 import { getEntry } from 'astro:content';
 import Print from './Print.astro';
+import { piezas } from '../data/evidencia';
 const { notes = false } = Astro.props;
-const cases = [['identidad-dg','dg'],['pausa-cafe','cafe'],['error-404','error']] as const;
-const entries = await Promise.all(cases.map(async ([id,kind])=>({work:(await getEntry('trabajos',id))!,kind})));
+const cases = [
+  ['identidad-dg', undefined],
+  ['pausa-cafe', { ...piezas.cartel, position: '50% 12%', alt: 'Cartel de Pausa Café con la oferta de café y tostada.' }],
+  ['error-404', { ...piezas.planoT05, position: '50% 34%', alt: 'Ilustración de Error 404: el protagonista ante un monstruo de píxeles.' }],
+] as const;
+const entries = await Promise.all(cases.map(async ([id,piece])=>({work:(await getEntry('trabajos',id))!,piece})));
 const lessons = [
   ['Identidad verbal', 'Una voz para la marca', 'El concepto de aprender, construir y compartir enlaza el monograma DG con la forma de presentar el trabajo.','identidad-dg'],
   ['Guion gráfico', 'Pensar en imágenes', 'En Error 404, el guion y la lista de planos permiten estudiar por separado lo que se cuenta y lo que entra en cuadro.','error-404'],
@@ -15,6 +20,6 @@ const lessons = [
     <p class="eyebrow">{notes ? 'Cuaderno de proceso' : 'Trabajos académicos'}</p>
     <h2 id={notes ? 'notes-title' : 'work-title'}>{notes ? 'Lo que enseña cada pieza.' : 'Tres casos de aula.'}</h2>
     {notes ? <ul class="note-list" tabindex="0" aria-label="Notas de proceso">{lessons.map(([source,title,body,id])=><li><small>{source}</small><h3>{title}</h3><p>{body}</p><a href={'/trabajos/'+id+'/'}>Leer la ficha ↗</a></li>)}</ul> :
-      <ul class="case-list">{entries.map(({work,kind})=><li><a href={'/trabajos/'+work.id+'/'}><Print kind={kind} /><div><small>{work.data.discipline}{kind !== 'dg' && ' · maqueta DG'}</small><h3>{work.data.title} ↗</h3><p>{work.data.summary}</p></div></a></li>)}</ul>}
+      <ul class="case-list">{entries.map(({work,piece})=><li><a href={'/trabajos/'+work.id+'/'}>{piece ? <Print {...piece} width={720} /> : <Print kind="dg" />}<div><small>{work.data.discipline}</small><h3>{work.data.title} ↗</h3><p>{work.data.summary}</p></div></a></li>)}</ul>}
   </div>
 </section>
