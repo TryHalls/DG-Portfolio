@@ -5,6 +5,14 @@ import Scene from '../components/Scene.astro';
 import IdentityPlates from '../components/IdentityPlates.astro';
 import { home, caseHref, palette } from '../data/home';
 import '../styles/identity-scene.css';
+import '../styles/journey.css';
+import '../styles/prints.css';
+import Campaign from '../components/Campaign.astro';
+import Story from '../components/Story.astro';
+import Method from '../components/Method.astro';
+import Archive from '../components/Archive.astro';
+import Profile from '../components/Profile.astro';
+import Reading from '../components/Reading.astro';
 
 const work = await getEntry('trabajos', home.caseId);
 if (!work) throw new Error('Falta el trabajo de portada: ' + home.caseId);
@@ -44,22 +52,16 @@ const href = caseHref(work.id);
         ))}
       </div>
     </Scene>
-    <section id="trabajo" class="case-lead" aria-labelledby="work-title" data-next-section>
-      <div class="case-lead__inner">
-        <div>
-          <p class="eyebrow">{work.data.type}</p>
-          <h2 id="work-title">{work.data.title}</h2>
-          <p>{work.data.summary}</p>
-          <a class="button" href={href}>Abrir ficha académica <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="case-lead__swatches" aria-hidden="true">
-          {palette.map(({ color }) => <span style={{ '--swatch': color }}></span>)}
-        </div>
-      </div>
-    </section>
+    <Campaign />
+    <Story />
+    <Reading notes />
+    <Method />
+    <Archive />
+    <Reading />
+    <Profile />
   </main>
 </Base>
 <script>
-  import { startIdentityScene } from '../scripts/identity-scene';
-  startIdentityScene();
+  import { startJourney } from '../scripts/journey';
+  startJourney();
 </script>

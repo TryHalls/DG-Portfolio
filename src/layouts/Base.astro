@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../lib/url';
 import '@fontsource-variable/dm-sans/wght.css';
 import '@fontsource-variable/inter/wght.css';
 import '../styles/global.css';
@@ -25,7 +26,7 @@ const { title, description, isHome = false } = Astro.props;
     <slot />
     <footer class="site-footer">
       <span>{home.name} · Marketing Digital</span>
-      <a href="/#contenido">Ir a la portada <span aria-hidden="true">↑</span></a>
+      <a href={withBase('/#contenido')}>Ir a la portada <span aria-hidden="true">↑</span></a>
     </footer>
   </body>
 </html>

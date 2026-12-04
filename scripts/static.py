@@ -8,7 +8,7 @@ from urllib.parse import urljoin
 import datetime, json, re
 
 URL = 'https://symmetry.club/es'
-OUT = Path(__file__).resolve().parents[1] / 'research/evidence'
+OUT = Path(__file__).resolve().parents[1] / 'docs/research/evidence'
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()

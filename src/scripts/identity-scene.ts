@@ -1,12 +1,6 @@
-import Lenis from 'lenis';
-import 'lenis/dist/lenis.css';
+import { clamp, ease, mix, ramp } from './progress';
 
-const clamp = (value: number) => Math.max(0, Math.min(value, 1));
-const ramp = (value: number, start: number, end: number) => clamp((value - start) / (end - start));
-const mix = (a: number, b: number, amount: number) => a + (b - a) * amount;
-const ease = (p: number) => p * p * (3 - 2 * p);
-
-export function startIdentityScene() {
+export function identityScene() {
   const scene = document.querySelector<HTMLElement>('[data-scene]');
   const pin = scene?.querySelector<HTMLElement>('[data-pin]');
   const intro = scene?.querySelector<HTMLElement>('[data-intro]');
@@ -14,17 +8,8 @@ export function startIdentityScene() {
   const front = scene?.querySelector<HTMLElement>('[data-front-plate]');
   const narrative = scene?.querySelector<HTMLElement>('.scene__narrative');
   const processAnchor = scene?.querySelector<HTMLElement>('[data-process-anchor]');
-  const next = document.querySelector<HTMLElement>('[data-next-section]');
-  if (!scene || !pin || !intro || !actions || !front || !next || !narrative || !processAnchor) return;
-
-  const motion = matchMedia('(prefers-reduced-motion: no-preference) and (min-height: 540px) and (min-width: 300px)');
-  const pointer = matchMedia('(pointer: fine)');
-  let lenis: Lenis | undefined;
-  let frame = 0;
-  let resize = false;
+  if (!scene || !pin || !intro || !actions || !front || !narrative || !processAnchor) throw new Error('Escena de identidad incompleta');
   let geometry = measure();
-  let lastY = window.scrollY;
-
   function measure() {
     const width = pin!.clientWidth;
     const height = pin!.clientHeight;
@@ -33,7 +18,6 @@ export function startIdentityScene() {
       width, height,
       start: scene!.getBoundingClientRect().top + window.scrollY,
       distance: Math.max(1, scene!.offsetHeight - height),
-      nextStart: next!.getBoundingClientRect().top + window.scrollY,
       introTop: Math.max(height * .575, intro!.offsetHeight + 26),
       mergedTop: height * (mobile ? .17 : .227),
       mergedScale: mobile ? Math.min(1.19, (height * .54) / front!.offsetHeight) : Math.min(1.06, (height * .60) / front!.offsetHeight),
@@ -42,7 +26,7 @@ export function startIdentityScene() {
   }
 
   function render(y: number) {
-    const { start, distance, height, shift, introTop, mergedTop, mergedScale, nextStart } = geometry;
+    const { start, distance, height, shift, introTop, mergedTop, mergedScale } = geometry;
     const p = clamp((y - start) / distance);
     const merge = ease(ramp(p, 0, .29));
     const settle = ease(ramp(p, .29, .48));
@@ -71,75 +55,16 @@ export function startIdentityScene() {
     }
     const inactive = introAlpha <= .15;
     if (actions!.inert !== inactive) actions!.inert = inactive;
-    const entering = ease(1 - clamp((nextStart - y) / height));
-    next!.style.setProperty('--enter-y', `${(1 - entering) * 28}px`);
-    next!.style.setProperty('--enter-alpha', String(.74 + entering * .26));
-    lastY = y;
   }
 
-  function update() {
-    frame = 0;
-    if (!scene!.classList.contains('scene--ready')) return;
-    if (resize) {
-      const previous = geometry;
-      geometry = measure();
-      resize = false;
-      const wasPinned = lastY > previous.start && lastY < previous.start + previous.distance;
-      if (wasPinned && previous.distance !== geometry.distance) {
-        const progress = (lastY - previous.start) / previous.distance;
-        const target = geometry.start + progress * geometry.distance;
-        lenis?.resize();
-        window.scrollTo({ top: target, behavior: 'instant' });
-        lenis?.scrollTo(target, { immediate: true, force: true });
-      }
-    }
-    render(window.scrollY);
-  }
-
-  function schedule() {
-    if (!frame) frame = requestAnimationFrame(update);
-  }
-
-  function scheduleLayout() {
-    resize = true;
-    schedule();
-  }
-
-  function configureMotion() {
-    const wasReady = scene!.classList.contains('scene--ready');
-    const offset = next!.getBoundingClientRect().top;
-    const previousProgress = ramp(lastY, geometry.start, geometry.start + geometry.distance);
-    lenis?.destroy();
-    lenis = undefined;
-    scene!.classList.toggle('scene--ready', motion.matches);
-    next!.classList.toggle('case-lead--ready', motion.matches);
-    processAnchor!.id = motion.matches ? 'proceso' : '';
-    narrative!.id = motion.matches ? '' : 'proceso';
-    if (!motion.matches) {
-      actions!.inert = false;
-      next!.style.removeProperty('--enter-y');
-      next!.style.removeProperty('--enter-alpha');
-      if (wasReady && offset <= geometry.height) {
-        window.scrollTo({ top: window.scrollY + next!.getBoundingClientRect().top - offset, behavior: 'instant' });
-      } else if (wasReady && previousProgress > .15) {
-        narrative!.scrollIntoView();
-      }
-      return;
-    }
-    geometry = measure();
-    if (pointer.matches) {
-      lenis = new Lenis({ autoRaf: true, lerp: .085, smoothWheel: true, syncTouch: false, allowNestedScroll: true });
-    }
-    render(window.scrollY);
-  }
-
-  configureMotion();
-  const observer = new ResizeObserver(scheduleLayout);
-  observer.observe(pin);
-  observer.observe(intro);
-  window.addEventListener('scroll', schedule, { passive: true });
-  window.addEventListener('resize', scheduleLayout, { passive: true });
-  window.addEventListener('pageshow', scheduleLayout);
-  motion.addEventListener('change', configureMotion);
-  pointer.addEventListener('change', configureMotion);
+  return {
+    measure() { geometry = measure(); },
+    render,
+    enable(active: boolean) {
+      scene.classList.toggle('scene--ready', active);
+      processAnchor.id = active ? 'proceso' : '';
+      narrative.id = active ? '' : 'proceso';
+      actions.inert = false;
+    },
+  };
 }

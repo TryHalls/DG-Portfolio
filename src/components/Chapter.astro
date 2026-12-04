@@ -1,0 +1,7 @@
+---
+interface Props { id: string; span: number; label: string }
+const { id, span, label } = Astro.props;
+---
+<section class:list={['chapter', id]} id={id} aria-label={label} data-chapter style={{'--span': span + 'svh'}}>
+  <div class="chapter__pin"><slot /></div>
+</section>

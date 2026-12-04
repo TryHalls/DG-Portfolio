@@ -1,0 +1,22 @@
+---
+import Chapter from './Chapter.astro';
+import Narration from './Narration.astro';
+import Print from './Print.astro';
+---
+<Chapter id="error-404" span={420} label="Error 404">
+  <Narration title="Error 404 · narrativa" states={[
+    ['Del guion al plano.', 'El proyecto reúne un cuento de diez capítulos, tres guiones y una lista de catorce planos.'],
+    ['Dentro del encuadre.', 'El storyboard distribuye la acción en imágenes. Esta maqueta recorre tres encuadres de una misma puerta.'],
+    ['El sentido del corte.', 'El paso del general al detalle cambia lo que el espectador puede ver antes de la siguiente imagen.'],
+  ]}>
+    <details class="story-note"><summary>Ver nota de montaje</summary><p>En esta maqueta, el marco de la puerta permanece en cuadro durante el corte para mantener la orientación.</p></details>
+  </Narration>
+  <figure class="story-art">
+    <div class="film-board">
+      <div class="film-header"><span>Error 404</span><i>Guion gráfico</i></div>
+      <div class="film-window"><div class="film-strip">{['General','Medio','Detalle'].map((s,i)=><div class="film-shot"><Print kind="error" /><div><b>{s}</b><small>{String(i+1).padStart(2,'0')} / 03</small></div></div>)}</div></div>
+      <div class="film-foot">Estudio de encuadre · maqueta DG</div>
+    </div>
+    <div class="film-notes" aria-hidden="true">{['Eje de cámara','Cambio de escala','Punto de corte'].map(s=><span>{s}</span>)}</div>
+  </figure>
+</Chapter>
