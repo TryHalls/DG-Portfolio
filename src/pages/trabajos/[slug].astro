@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../../lib/url';
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import mark from '../../assets/dg-mark.webp';
@@ -14,7 +15,7 @@ const { title, summary, type, discipline } = entry.data;
 ---
 <Base title={title + ' — Dylan Gil'} description={summary}>
   <main id="contenido" class="case-page" tabindex="-1">
-    <a class="return-link" href="/#trabajo"><span aria-hidden="true">←</span> Volver al trabajo</a>
+    <a class="return-link" href={withBase('/#trabajo')}><span aria-hidden="true">←</span> Volver al trabajo</a>
     <article>
       <header class="case-page__heading">
         <p class="eyebrow">{type}</p>
@@ -34,6 +35,6 @@ const { title, summary, type, discipline } = entry.data;
       </>}
       <div class="case-page__prose"><Content /></div>
     </article>
-    <a class="return-link" href="/#trabajo"><span aria-hidden="true">←</span> Volver al trabajo</a>
+    <a class="return-link" href={withBase('/#trabajo')}><span aria-hidden="true">←</span> Volver al trabajo</a>
   </main>
 </Base>

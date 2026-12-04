@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../lib/url';
 import Chapter from './Chapter.astro';
 import Print from './Print.astro';
 const prints = [
@@ -17,9 +18,9 @@ const prints = [
     <Print kind="sound" label="Calculated Motion" />
     <small>Carátula de estudio · maqueta DG</small>
     <nav aria-label="Fichas del archivo">
-      <a href="/trabajos/calculated-motion/">Branding sonoro <span>↗</span></a>
-      <a href="/trabajos/anuncio-de-boligrafos/">Producción de anuncio <span>↗</span></a>
-      <a href="/trabajos/estrategia/">Estrategia y posicionamiento <span>↗</span></a>
+      <a href={withBase('/trabajos/calculated-motion/')}>Branding sonoro <span>↗</span></a>
+      <a href={withBase('/trabajos/anuncio-de-boligrafos/')}>Producción de anuncio <span>↗</span></a>
+      <a href={withBase('/trabajos/estrategia/')}>Estrategia y posicionamiento <span>↗</span></a>
     </nav>
   </article>
 </Chapter>

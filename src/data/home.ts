@@ -1,3 +1,4 @@
+import { withBase } from '../lib/url';
 export const home = {
   name: 'Dylan Gil',
   heading: 'Aprendo, construyo y comparto el proceso.',
@@ -26,5 +27,5 @@ export const palette = [
 ] as const;
 
 export function caseHref(id: string) {
-  return '/trabajos/' + id + '/';
+  return withBase('/trabajos/' + id + '/');
 }

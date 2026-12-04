@@ -1,5 +1,5 @@
 node_modules/
 .astro/
 dist/
-research/evidence/
-verification/evidence/
+docs/research/evidence/
+docs/verification/evidence/

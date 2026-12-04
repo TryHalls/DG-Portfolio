@@ -5,8 +5,8 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const output = path.join(root, 'verification/evidence/phase-03');
-const ref = path.join(root, 'research/evidence');
+const output = path.join(root, 'docs/verification/evidence/phase-03');
+const ref = path.join(root, 'docs/research/evidence');
 const scenes = [
   ['.scene', 'training', [0,.14,.29,.5,.66,1]],
   ['#pausa-cafe','ranks',[0,.12,.24,.5,.84,1]],

@@ -3,8 +3,8 @@ import path from 'node:path';
 import { chromium } from 'playwright-core';
 
 const root = new URL('../', import.meta.url).pathname;
-const reference = path.join(root, 'research/evidence');
-const review = path.join(root, 'verification/evidence');
+const reference = path.join(root, 'docs/research/evidence');
+const review = path.join(root, 'docs/verification/evidence');
 const captures = [
   ['Arranque', '02-hero.jpg', 'hero-0.jpg'],
   ['Mitad del recorrido', 'training-0.5.jpg', 'hero-0.5.jpg'],

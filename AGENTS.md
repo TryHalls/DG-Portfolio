@@ -5,6 +5,6 @@
 - Identificar ejercicios individuales, marcas ficticias, simulaciones y colaboraciones. Describir el papel de Dylan con evidencia. Nunca convertir supuestos de clase en métricas reales ni atribuirle aportaciones de compañeros.
 - Usar la identidad oficial. Verificar cada recurso, autoría, derechos y permisos de difusión. Mantener privados los datos de compañeros y los documentos de trabajo. Publicar únicamente selecciones depuradas.
 - Symmetry es una referencia de comportamiento. Implementación independiente. Trabajar únicamente sobre recursos accesibles, respetar controles de acceso y licencias. Evitar copiar sus textos, imágenes, iconos, marcas, música o implementación.
-- Mantener research/, specification/, scripts/ y materiales de revisión fuera de la salida pública. Usar una lista explícita de recursos aprobados para compilar el sitio.
+- Mantener docs/research/, docs/specification/, scripts/ y materiales de revisión fuera de la salida pública. Usar una lista explícita de recursos aprobados para compilar el sitio.
 - Marcar hechos VERIFICADO, deducciones INFERIDO y preguntas abiertas DESCONOCIDO. Distinguir decisiones de diseño DG de hechos sobre Symmetry. Conservar viewport, fecha y método junto a las mediciones.
 - Validar a 1440 × 900 y 390 × 844, con teclado, gestos, retorno y movimiento reducido. Dar acceso al contenido en orden de lectura si falla JavaScript.

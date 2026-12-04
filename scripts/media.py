@@ -2,7 +2,7 @@
 import json, struct
 from urllib.request import urlopen
 from pathlib import Path
-evidence = Path(__file__).resolve().parents[1] / 'research/evidence'
+evidence = Path(__file__).resolve().parents[1] / 'docs/research/evidence'
 images = json.loads((evidence / '1440x900/images.json').read_text())
 rows = []
 for suffix in ('symmetric.webp','preview-cover-480.webp','guided-front-squat-360.webp','symmetry-wordmark-283.webp'):

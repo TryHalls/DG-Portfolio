@@ -4,10 +4,10 @@
 
 ## Contexto obligatorio
 
-- Consultar README.md y HANDOFF.md antes de implementar.
-- Consultar research/ y specification/ para comprender las decisiones existentes.
-- Las evidencias originales de REA están en research/evidence/.
-- Las pruebas visuales están en verification/evidence/.
+- Consultar README.md y docs/HANDOFF.md antes de implementar.
+- Consultar docs/research/ y docs/specification/ para comprender las decisiones existentes.
+- Las evidencias originales de REA están en docs/research/evidence/.
+- Las pruebas visuales están en docs/verification/evidence/.
 - No repetir investigaciones ya realizadas sin justificación.
 - Conservar las evidencias originales.
 - No modificar la dirección artística aprobada sin autorización.

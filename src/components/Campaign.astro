@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../lib/url';
 import Chapter from './Chapter.astro';
 import Narration from './Narration.astro';
 import Print from './Print.astro';
@@ -8,7 +9,7 @@ import Print from './Print.astro';
     ['Una pausa toma forma.', 'Una cafetería ficticia sirve de punto de partida para trabajar nombre, identidad y promoción.'],
     ['De la taza al nombre.', 'La taza vincula las dos piezas del ejercicio. El color cálido lleva la identidad al cartel.'],
     ['Una idea para llevar.', 'La promoción de café con tostada traduce la marca a una oferta concreta.'],
-  ]}><a class="button button--outline" href="/trabajos/pausa-cafe/">Ver la campaña ↗</a></Narration>
+  ]}><a class="button button--outline" href={withBase('/trabajos/pausa-cafe/')}>Ver la campaña ↗</a></Narration>
   <figure class="campaign-art">
     <div class="campaign-phases" aria-hidden="true">{['Idea','Identidad','Aplicación'].map(t=><span>{t}</span>)}</div>
     <div class="campaign-sheets" aria-hidden="true">

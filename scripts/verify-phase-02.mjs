@@ -5,7 +5,7 @@ import { pathToFileURL } from 'node:url';
 import { chromium } from 'playwright-core';
 
 const base = process.env.DG_PREVIEW_URL ?? 'http://127.0.0.1:4322';
-const output = new URL('../verification/evidence/', import.meta.url).pathname;
+const output = new URL('../docs/verification/evidence/', import.meta.url).pathname;
 const dist = new URL('../dist/', import.meta.url).pathname;
 const viewports = [[1440, 900], [390, 844], [1920, 1080], [1280, 720], [768, 1024], [320, 720]];
 const result = { checkedAt: new Date().toISOString(), base, viewports: [], checks: {} };

@@ -3,7 +3,7 @@ import { mkdir, writeFile, readdir, readFile } from 'node:fs/promises';
 import { chromium, webkit } from 'playwright-core';
 
 const base = process.env.DG_PREVIEW_URL || 'http://127.0.0.1:4322';
-const dir = new URL('../verification/evidence/phase-03/', import.meta.url);
+const dir = new URL('../docs/verification/evidence/phase-03/', import.meta.url);
 await mkdir(dir,{recursive:true});
 const wk = process.argv.includes('--webkit');
 const browser = wk ? await webkit.launch({executablePath:process.env.DG_WEBKIT_PATH}) : await chromium.launch();

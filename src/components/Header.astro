@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../lib/url';
 import mark from '../assets/dg-mark.webp';
 import { caseHref, home } from '../data/home';
 const { isHome } = Astro.props;
@@ -6,37 +7,37 @@ const workHref = caseHref(home.caseId);
 ---
 <header class="masthead">
   <div class="masthead__bar">
-    <a class="wordmark" href="/" aria-label="DG · Dylan Gil, inicio">
+    <a class="wordmark" href={withBase('/')} aria-label="DG · Dylan Gil, inicio">
       <img src={mark.src} alt="" width="29" height="24" />
       <span>Dylan Gil</span>
     </a>
     <nav class="masthead__desktop" aria-label="Navegación principal">
-      <a class:list={['nav-link', { current: isHome }]} href="/" aria-current={isHome ? 'page' : undefined}>Inicio</a>
+      <a class:list={['nav-link', { current: isHome }]} href={withBase('/')} aria-current={isHome ? 'page' : undefined}>Inicio</a>
       <details class="work-menu" data-disclosure>
         <summary class="nav-link">Trabajo <span class="chevron" aria-hidden="true"></span></summary>
         <div class="menu-panel">
-          <a href="/#trabajo">Trabajo académico</a>
+          <a href={withBase('/#trabajo')}>Trabajo académico</a>
           <a href={workHref}>Identidad DG</a>
-          <a href="/trabajos/pausa-cafe/">Pausa Café</a>
-          <a href="/trabajos/error-404/">Error 404</a>
+          <a href={withBase('/trabajos/pausa-cafe/')}>Pausa Café</a>
+          <a href={withBase('/trabajos/error-404/')}>Error 404</a>
         </div>
       </details>
-      <a class="nav-link" href="/#metodo">Método</a>
-      <a class="nav-link" href="/#perfil">Perfil</a>
+      <a class="nav-link" href={withBase('/#metodo')}>Método</a>
+      <a class="nav-link" href={withBase('/#perfil')}>Perfil</a>
     </nav>
     <a class="button button--compact masthead__case" href={workHref}>Ver ficha <span aria-hidden="true">↗</span></a>
     <details class="masthead__mobile" data-disclosure>
       <summary><span class="sr-only">Menú de navegación</span><span class="menu-icon" aria-hidden="true"></span></summary>
       <nav class="menu-panel" aria-label="Navegación principal">
-        <a href="/" aria-current={isHome ? 'page' : undefined}>Inicio</a>
-        <a href="/#metodo">Método</a>
-      <a class="nav-link" href="/#perfil">Perfil</a>
+        <a href={withBase('/')} aria-current={isHome ? 'page' : undefined}>Inicio</a>
+        <a href={withBase('/#metodo')}>Método</a>
+      <a class="nav-link" href={withBase('/#perfil')}>Perfil</a>
         <details data-disclosure>
           <summary>Trabajo <span class="chevron" aria-hidden="true"></span></summary>
-          <a href="/#trabajo">Trabajo académico</a>
+          <a href={withBase('/#trabajo')}>Trabajo académico</a>
           <a href={workHref}>Identidad DG</a>
-          <a href="/trabajos/pausa-cafe/">Pausa Café</a>
-          <a href="/trabajos/error-404/">Error 404</a>
+          <a href={withBase('/trabajos/pausa-cafe/')}>Pausa Café</a>
+          <a href={withBase('/trabajos/error-404/')}>Error 404</a>
         </details>
       </nav>
     </details>
